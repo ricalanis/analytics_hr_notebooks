@@ -1,0 +1,1601 @@
+id_colaborador,genero,departamento,nivel_puesto,antiguedad_meses,salario_mensual
+10001,F,Recursos Humanos,Profesional,27,34200
+10002,M,Ventas,Operativo,41,28700
+10003,F,Logística,Operativo,16,20070
+10004,F,Finanzas,Coordinación,27,46710
+10005,F,Operaciones,Operativo,79,23490
+10006,M,Servicio a Cliente,Profesional,14,31600
+10007,M,Recursos Humanos,Profesional,28,36500
+10008,M,Recursos Humanos,Profesional,29,27100
+10009,F,Operaciones,Gerencia,37,53190
+10010,F,Ventas,Profesional,69,25110
+10011,M,Manufactura,Gerencia,35,51400
+10012,F,Servicio a Cliente,Coordinación,34,30960
+10013,M,Tecnología,Operativo,34,23500
+10014,M,Logística,Operativo,44,34600
+10015,M,Ventas,Operativo,12,22800
+10016,M,Manufactura,Operativo,6,27100
+10017,M,Tecnología,Profesional,44,50100
+10018,F,Operaciones,Operativo,9,23220
+10019,M,Logística,Operativo,22,19400
+10020,F,Tecnología,Operativo,67,19980
+10021,M,Recursos Humanos,Profesional,23,35000
+10022,F,Manufactura,Profesional,192,34920
+10023,F,Servicio a Cliente,Gerencia,104,51570
+10024,M,Logística,Operativo,48,31100
+10025,F,Recursos Humanos,Operativo,76,29340
+10026,F,Operaciones,Gerencia,104,45720
+10027,M,Ventas,Profesional,1,29100
+10028,F,Operaciones,Profesional,59,30510
+10029,M,Operaciones,Profesional,61,40300
+10030,F,Finanzas,Operativo,11,27360
+10031,F,Finanzas,Gerencia,38,66510
+10032,F,Servicio a Cliente,Profesional,84,31500
+10033,M,Manufactura,Profesional,46,33600
+10034,M,Manufactura,Profesional,8,37900
+10035,F,Ventas,Operativo,37,18540
+10036,M,Operaciones,Operativo,56,24700
+10037,M,Operaciones,Coordinación,34,44000
+10038,M,Ventas,Profesional,17,19000
+10039,M,Manufactura,Operativo,66,26700
+10040,M,Tecnología,Operativo,26,23100
+10041,M,Ventas,Gerencia,50,65900
+10042,M,Logística,Operativo,36,24700
+10043,M,Finanzas,Profesional,25,27600
+10044,F,Manufactura,Profesional,126,34290
+10045,F,Logística,Coordinación,23,30150
+10046,M,Recursos Humanos,Profesional,39,28500
+10047,F,Ventas,Coordinación,36,45360
+10048,F,Manufactura,Operativo,42,21060
+10049,F,Finanzas,Gerencia,120,60210
+10050,F,Operaciones,Gerencia,56,42030
+10051,M,Operaciones,Profesional,25,195000
+10052,M,Operaciones,Profesional,96,35500
+10053,F,Recursos Humanos,Operativo,63,28440
+10054,F,Tecnología,Profesional,25,35280
+10055,F,Finanzas,Operativo,87,27720
+10056,F,Recursos Humanos,Operativo,11,29430
+10057,M,Ventas,Dirección,14,65400
+10058,M,Tecnología,Operativo,7,31300
+10059,M,Operaciones,Profesional,4,27900
+10060,M,Operaciones,Operativo,82,20200
+10061,M,Tecnología,Operativo,42,29400
+10062,M,Ventas,Operativo,8,14300
+10063,M,Tecnología,Operativo,35,28000
+10064,M,Recursos Humanos,Profesional,69,37700
+10065,F,Tecnología,Gerencia,19,56970
+10066,M,Tecnología,Profesional,28,34900
+10067,F,Tecnología,Gerencia,130,55980
+10068,F,Manufactura,Profesional,30,34560
+10069,No binario,Operaciones,Profesional,9,28576
+10070,M,Ventas,Operativo,24,19800
+10071,F,Manufactura,Operativo,7,23580
+10072,F,Ventas,Coordinación,59,42750
+10073,F,Logística,Profesional,17,29070
+10074,M,Manufactura,Profesional,17,34300
+10075,F,Operaciones,Coordinación,138,54720
+10076,M,Manufactura,Operativo,12,20900
+10077,M,Manufactura,Coordinación,10,42600
+10078,M,Tecnología,Operativo,14,13400
+10079,M,Tecnología,Gerencia,70,58900
+10080,F,Recursos Humanos,Operativo,54,26460
+10081,F,Tecnología,Operativo,23,26190
+10082,M,Ventas,Profesional,22,35600
+10083,F,Logística,Operativo,51,27900
+10084,F,Operaciones,Gerencia,43,56070
+10085,F,Operaciones,Profesional,32,37890
+10086,F,Operaciones,Operativo,55,28260
+10087,F,Finanzas,Operativo,13,29700
+10088,M,Ventas,Gerencia,17,55700
+10089,M,Operaciones,Profesional,57,28600
+10090,M,Ventas,Gerencia,46,62100
+10091,M,Operaciones,Operativo,37,29300
+10092,F,Finanzas,Gerencia,135,64350
+10093,M,Ventas,Profesional,64,44600
+10094,M,Ventas,Profesional,24,46800
+10095,F,Manufactura,Operativo,19,24840
+10096,M,Tecnología,Operativo,48,26500
+10097,F,Manufactura,Gerencia,82,46260
+10098,F,Operaciones,Dirección,6,62190
+10099,F,Operaciones,Operativo,45,19530
+10100,F,Servicio a Cliente,Gerencia,28,52650
+10101,F,Logística,Operativo,42,22680
+10102,M,Finanzas,Operativo,9,26200
+10103,M,Manufactura,Operativo,82,26100
+10104,F,Servicio a Cliente,Operativo,98,29700
+10105,M,Recursos Humanos,Operativo,60,9400
+10106,F,Finanzas,Operativo,111,26190
+10107,M,Ventas,Operativo,27,31400
+10108,F,Manufactura,Coordinación,44,52380
+10109,F,Operaciones,Coordinación,60,46890
+10110,M,Logística,Profesional,48,46300
+10111,M,Ventas,Operativo,30,25400
+10112,M,Manufactura,Coordinación,32,46500
+10113,M,Manufactura,Operativo,92,30300
+10114,M,Tecnología,Coordinación,36,46600
+10115,F,Operaciones,Profesional,79,29610
+10116,F,Logística,Operativo,35,19350
+10117,F,Recursos Humanos,Operativo,79,17910
+10118,F,Finanzas,Coordinación,39,44910
+10119,F,Ventas,Gerencia,57,52740
+10120,M,Tecnología,Profesional,21,32800
+10121,F,Tecnología,Gerencia,44,49140
+10122,M,Tecnología,Gerencia,21,60000
+10123,M,Operaciones,Operativo,26,28900
+10124,M,Ventas,Coordinación,28,39500
+10125,M,Operaciones,Operativo,32,16700
+10126,F,Ventas,Profesional,73,38700
+10127,F,Manufactura,Operativo,25,14310
+10128,M,Operaciones,Gerencia,41,61100
+10129,M,Operaciones,Coordinación,79,58300
+10130,F,Tecnología,Operativo,56,31680
+10131,F,Operaciones,Operativo,6,24930
+10132,M,Servicio a Cliente,Profesional,9,38700
+10133,M,Tecnología,Coordinación,49,60700
+10134,F,Manufactura,Gerencia,24,38790
+10135,F,Tecnología,Operativo,8,18540
+10136,M,Operaciones,Profesional,23,40100
+10137,F,Servicio a Cliente,Profesional,50,30780
+10138,M,Ventas,Operativo,28,31700
+10139,F,Recursos Humanos,Profesional,38,31950
+10140,M,Operaciones,Operativo,30,25100
+10141,F,Ventas,Operativo,20,20070
+10142,F,Ventas,Profesional,44,29520
+10143,M,Servicio a Cliente,Gerencia,7,53000
+10144,F,Tecnología,Operativo,18,22860
+10145,M,Ventas,Operativo,64,21200
+10146,F,Manufactura,Coordinación,9,45990
+10147,M,Manufactura,Gerencia,37,61600
+10148,M,Ventas,Profesional,26,41800
+10149,M,Ventas,Operativo,24,17300
+10150,F,Operaciones,Profesional,68,24210
+10151,M,Logística,Profesional,77,37400
+10152,M,Logística,Profesional,14,52000
+10153,M,Operaciones,Operativo,32,32000
+10154,F,Tecnología,Operativo,5,17910
+10155,F,Operaciones,Operativo,65,25650
+10156,F,Finanzas,Profesional,35,35910
+10157,M,Manufactura,Operativo,9,15200
+10158,M,Tecnología,Operativo,19,32100
+10159,F,Finanzas,Profesional,13,30240
+10160,M,Recursos Humanos,Coordinación,18,45300
+10161,M,Operaciones,Operativo,6,23400
+10162,F,Servicio a Cliente,Profesional,91,40500
+10163,F,Manufactura,Profesional,15,27090
+10164,M,Operaciones,Operativo,37,14400
+10165,M,Tecnología,Gerencia,50,60200
+10166,F,Manufactura,Gerencia,77,42480
+10167,M,Logística,Operativo,38,22900
+10168,M,Recursos Humanos,Operativo,29,31400
+10169,M,Manufactura,Operativo,39,28200
+10170,M,Servicio a Cliente,Operativo,14,29900
+10171,M,Manufactura,Profesional,15,38400
+10172,M,Ventas,Gerencia,29,71800
+10173,F,Manufactura,Coordinación,3,37440
+10174,M,Servicio a Cliente,Operativo,21,26300
+10175,F,Operaciones,Profesional,25,29250
+10176,M,Operaciones,Operativo,122,34200
+10177,F,Ventas,Profesional,84,33660
+10178,M,Servicio a Cliente,Operativo,50,35600
+10179,F,Logística,Gerencia,66,50220
+10180,F,Finanzas,Coordinación,15,48690
+10181,F,Logística,Operativo,40,25560
+10182,M,Logística,Profesional,61,36600
+10183,M,Ventas,Profesional,15,37900
+10184,F,Manufactura,Coordinación,9,42300
+10185,M,Recursos Humanos,Profesional,46,38200
+10186,M,Tecnología,Operativo,10,22200
+10187,F,Manufactura,Profesional,53,28980
+10188,M,Operaciones,Operativo,76,24400
+10189,F,Finanzas,Profesional,16,22140
+10190,F,Manufactura,Operativo,17,25920
+10191,M,Servicio a Cliente,Profesional,75,30000
+10192,F,Manufactura,Coordinación,38,40860
+10193,M,Operaciones,Operativo,68,29900
+10194,M,Logística,Profesional,30,40400
+10195,M,Operaciones,Coordinación,32,35800
+10196,M,Operaciones,Operativo,37,24100
+10197,M,Tecnología,Profesional,106,41500
+10198,No binario,Logística,Profesional,65,34968
+10199,F,Operaciones,Operativo,20,28800
+10200,F,Manufactura,Coordinación,42,37800
+10201,M,Recursos Humanos,Profesional,28,23000
+10202,F,Servicio a Cliente,Profesional,24,35910
+10203,F,Ventas,Operativo,52,19890
+10204,F,Operaciones,Operativo,45,13050
+10205,M,Operaciones,Operativo,16,22800
+10206,F,Manufactura,Gerencia,37,58500
+10207,F,Operaciones,Gerencia,23,44550
+10208,F,Finanzas,Coordinación,50,55170
+10209,F,Operaciones,Operativo,23,17100
+10210,M,Ventas,Profesional,32,36000
+10211,F,Finanzas,Coordinación,25,34920
+10212,M,Tecnología,Profesional,7,34600
+10213,M,Operaciones,Operativo,103,26800
+10214,F,Recursos Humanos,Gerencia,37,43830
+10215,M,Finanzas,Operativo,105,44700
+10216,M,Finanzas,Operativo,38,21700
+10217,M,Operaciones,Gerencia,59,55700
+10218,F,Operaciones,Profesional,21,36720
+10219,F,Servicio a Cliente,Operativo,22,31410
+10220,No binario,Ventas,Profesional,35,39762
+10221,M,Manufactura,Dirección,104,210000
+10222,M,Ventas,Operativo,16,25000
+10223,M,Tecnología,Coordinación,5,33900
+10224,F,Servicio a Cliente,Operativo,74,28530
+10225,M,Manufactura,Operativo,61,15900
+10226,F,Servicio a Cliente,Profesional,26,27360
+10227,M,Operaciones,Profesional,132,39900
+10228,F,Tecnología,Operativo,136,28620
+10229,F,Tecnología,Profesional,6,29430
+10230,M,Operaciones,Profesional,21,44100
+10231,M,Operaciones,Profesional,35,39900
+10232,M,Ventas,Coordinación,49,51100
+10233,F,Servicio a Cliente,Coordinación,44,35640
+10234,F,Tecnología,Profesional,37,41310
+10235,M,Servicio a Cliente,Profesional,14,29800
+10236,F,Recursos Humanos,Profesional,53,42120
+10237,F,Ventas,Profesional,55,43740
+10238,M,Recursos Humanos,Operativo,70,29200
+10239,F,Operaciones,Operativo,12,26730
+10240,M,Operaciones,Operativo,31,9000
+10241,F,Logística,Operativo,25,20700
+10242,M,Recursos Humanos,Gerencia,12,63200
+10243,M,Manufactura,Profesional,30,40900
+10244,M,Tecnología,Profesional,15,27400
+10245,M,Tecnología,Profesional,10,32700
+10246,F,Logística,Profesional,62,19440
+10247,M,Tecnología,Profesional,26,37600
+10248,M,Ventas,Profesional,20,23600
+10249,M,Manufactura,Profesional,82,44500
+10250,M,Ventas,Operativo,57,32700
+10251,M,Tecnología,Profesional,4,31300
+10252,M,Logística,Profesional,49,39300
+10253,M,Ventas,Coordinación,49,45900
+10254,F,Manufactura,Dirección,29,62820
+10255,M,Manufactura,Coordinación,29,39400
+10256,M,Finanzas,Profesional,8,38100
+10257,F,Logística,Operativo,131,17100
+10258,M,Operaciones,Profesional,30,24400
+10259,M,Operaciones,Coordinación,47,46400
+10260,F,Tecnología,Gerencia,32,50580
+10261,M,Operaciones,Coordinación,20,47500
+10262,M,Logística,Operativo,65,22000
+10263,M,Manufactura,Profesional,41,47200
+10264,F,Operaciones,Gerencia,31,52560
+10265,M,Servicio a Cliente,Profesional,47,37500
+10266,F,Operaciones,Profesional,34,33030
+10267,M,Manufactura,Profesional,110,45000
+10268,F,Operaciones,Profesional,64,36270
+10269,M,Operaciones,Operativo,52,28000
+10270,M,Operaciones,Operativo,9,27800
+10271,M,Operaciones,Coordinación,54,36500
+10272,M,Operaciones,Gerencia,53,47700
+10273,M,Operaciones,Coordinación,15,45200
+10274,M,Tecnología,Operativo,8,22200
+10275,F,Finanzas,Operativo,62,26370
+10276,M,Ventas,Operativo,67,26100
+10277,M,Manufactura,Coordinación,22,49500
+10278,No binario,Ventas,Profesional,21,25850
+10279,M,Logística,Gerencia,40,57700
+10280,M,Logística,Operativo,26,16100
+10281,M,Operaciones,Profesional,8,36700
+10282,M,Operaciones,Coordinación,15,34400
+10283,F,Manufactura,Operativo,46,24480
+10284,M,Manufactura,Gerencia,16,47900
+10285,M,Tecnología,Profesional,70,34800
+10286,M,Ventas,Operativo,52,30700
+10287,M,Operaciones,Operativo,47,26500
+10288,F,Manufactura,Gerencia,40,43110
+10289,F,Ventas,Profesional,19,27720
+10290,M,Operaciones,Coordinación,57,38600
+10291,F,Logística,Coordinación,19,32130
+10292,F,Operaciones,Profesional,73,34200
+10293,F,Servicio a Cliente,Coordinación,99,47520
+10294,M,Operaciones,Gerencia,41,60500
+10295,M,Logística,Operativo,90,30700
+10296,F,Logística,Coordinación,15,41040
+10297,F,Servicio a Cliente,Operativo,52,21330
+10298,M,Recursos Humanos,Operativo,36,18200
+10299,F,Recursos Humanos,Profesional,63,30780
+10300,M,Tecnología,Coordinación,5,37300
+10301,M,Recursos Humanos,Operativo,60,20600
+10302,F,Operaciones,Profesional,21,31950
+10303,M,Tecnología,Profesional,37,35000
+10304,F,Ventas,Operativo,129,42480
+10305,F,Logística,Coordinación,54,35460
+10306,M,Ventas,Gerencia,49,57500
+10307,M,Ventas,Operativo,46,16500
+10308,M,Tecnología,Operativo,78,24200
+10309,F,Manufactura,Gerencia,64,51120
+10310,F,Operaciones,Operativo,46,27090
+10311,M,Ventas,Operativo,42,22200
+10312,M,Ventas,Gerencia,40,56700
+10313,No binario,Manufactura,Gerencia,34,51606
+10314,F,Manufactura,Profesional,12,23490
+10315,M,Manufactura,Profesional,53,32500
+10316,M,Manufactura,Gerencia,23,54700
+10317,M,Manufactura,Profesional,31,35800
+10318,F,Finanzas,Profesional,67,36360
+10319,M,Manufactura,Coordinación,35,45200
+10320,F,Servicio a Cliente,Profesional,33,30600
+10321,M,Servicio a Cliente,Profesional,41,25500
+10322,M,Ventas,Operativo,28,27500
+10323,M,Manufactura,Profesional,128,35600
+10324,M,Tecnología,Profesional,116,43700
+10325,M,Logística,Operativo,114,36000
+10326,M,Tecnología,Profesional,46,34900
+10327,M,Recursos Humanos,Coordinación,22,39900
+10328,M,Tecnología,Profesional,69,37000
+10329,F,Tecnología,Operativo,28,23760
+10330,M,Manufactura,Operativo,73,24400
+10331,M,Finanzas,Operativo,21,20600
+10332,M,Manufactura,Coordinación,49,50600
+10333,M,Finanzas,Profesional,80,40600
+10334,M,Logística,Operativo,30,22300
+10335,F,Operaciones,Coordinación,30,32760
+10336,M,Tecnología,Operativo,9,26100
+10337,F,Operaciones,Operativo,21,17370
+10338,F,Finanzas,Coordinación,45,43470
+10339,F,Operaciones,Profesional,51,33480
+10340,F,Servicio a Cliente,Coordinación,56,32580
+10341,F,Operaciones,Coordinación,6,41220
+10342,M,Servicio a Cliente,Gerencia,28,60300
+10343,F,Recursos Humanos,Operativo,10,24570
+10344,M,Tecnología,Coordinación,44,47700
+10345,F,Recursos Humanos,Profesional,8,20250
+10346,M,Recursos Humanos,Operativo,14,31300
+10347,M,Servicio a Cliente,Gerencia,63,61300
+10348,F,Manufactura,Profesional,23,25020
+10349,M,Tecnología,Gerencia,90,55300
+10350,M,Operaciones,Profesional,57,38000
+10351,M,Tecnología,Profesional,30,39400
+10352,F,Operaciones,Operativo,70,20880
+10353,M,Tecnología,Gerencia,32,62400
+10354,M,Tecnología,Profesional,61,26000
+10355,F,Ventas,Operativo,20,15840
+10356,M,Ventas,Operativo,73,13900
+10357,F,Recursos Humanos,Coordinación,8,36000
+10358,M,Recursos Humanos,Operativo,14,32700
+10359,F,Ventas,Profesional,16,42390
+10360,F,Tecnología,Profesional,22,32760
+10361,No binario,Servicio a Cliente,Operativo,47,20022
+10362,M,Operaciones,Profesional,37,34300
+10363,M,Operaciones,Operativo,61,28600
+10364,M,Operaciones,Gerencia,81,50300
+10365,F,Tecnología,Coordinación,7,37710
+10366,F,Ventas,Operativo,87,31950
+10367,F,Recursos Humanos,Profesional,31,26190
+10368,M,Finanzas,Profesional,113,34600
+10369,F,Manufactura,Gerencia,20,51300
+10370,M,Logística,Operativo,5,24900
+10371,F,Recursos Humanos,Profesional,57,29520
+10372,F,Manufactura,Gerencia,55,53010
+10373,F,Manufactura,Operativo,14,24570
+10374,F,Manufactura,Profesional,15,41760
+10375,F,Operaciones,Operativo,65,22680
+10376,M,Operaciones,Profesional,48,35900
+10377,F,Servicio a Cliente,Operativo,29,30150
+10378,M,Ventas,Gerencia,52,55000
+10379,M,Ventas,Profesional,45,28100
+10380,M,Finanzas,Operativo,17,25300
+10381,M,Tecnología,Coordinación,68,54500
+10382,F,Servicio a Cliente,Coordinación,59,44820
+10383,F,Recursos Humanos,Profesional,37,31590
+10384,F,Ventas,Coordinación,65,35280
+10385,M,Manufactura,Operativo,122,28100
+10386,M,Servicio a Cliente,Profesional,15,42100
+10387,F,Finanzas,Operativo,30,15210
+10388,F,Servicio a Cliente,Operativo,31,20610
+10389,M,Operaciones,Gerencia,64,56600
+10390,M,Logística,Coordinación,22,41800
+10391,M,Tecnología,Operativo,61,27200
+10392,M,Operaciones,Operativo,24,26700
+10393,M,Tecnología,Gerencia,14,59200
+10394,M,Finanzas,Operativo,39,18900
+10395,F,Operaciones,Operativo,24,12780
+10396,F,Ventas,Operativo,42,23850
+10397,M,Logística,Operativo,49,22200
+10398,M,Manufactura,Operativo,8,34400
+10399,F,Ventas,Gerencia,26,61650
+10400,M,Ventas,Operativo,39,36700
+10401,F,Manufactura,Profesional,65,28170
+10402,M,Servicio a Cliente,Coordinación,60,51100
+10403,F,Recursos Humanos,Profesional,18,36000
+10404,M,Operaciones,Coordinación,32,51000
+10405,M,Servicio a Cliente,Profesional,51,34200
+10406,F,Logística,Profesional,31,38790
+10407,F,Manufactura,Profesional,20,31410
+10408,M,Logística,Coordinación,35,47300
+10409,F,Operaciones,Profesional,48,24210
+10410,F,Servicio a Cliente,Coordinación,17,44640
+10411,M,Tecnología,Operativo,55,23900
+10412,F,Tecnología,Profesional,41,34740
+10413,F,Operaciones,Coordinación,57,44100
+10414,F,Logística,Operativo,35,23130
+10415,M,Operaciones,Coordinación,110,49700
+10416,F,Manufactura,Operativo,47,26820
+10417,F,Operaciones,Operativo,61,22140
+10418,F,Recursos Humanos,Coordinación,55,34830
+10419,F,Operaciones,Operativo,32,25110
+10420,F,Servicio a Cliente,Profesional,44,27990
+10421,F,Tecnología,Operativo,23,14490
+10422,F,Operaciones,Gerencia,105,49140
+10423,F,Operaciones,Profesional,51,34200
+10424,M,Operaciones,Profesional,19,34300
+10425,F,Tecnología,Coordinación,89,32580
+10426,F,Recursos Humanos,Profesional,33,29880
+10427,M,Manufactura,Gerencia,67,66000
+10428,M,Logística,Coordinación,8,42700
+10429,M,Operaciones,Profesional,79,36600
+10430,F,Recursos Humanos,Gerencia,49,58050
+10431,F,Servicio a Cliente,Profesional,18,35640
+10432,F,Recursos Humanos,Operativo,49,28170
+10433,F,Finanzas,Operativo,98,9720
+10434,F,Logística,Profesional,23,40860
+10435,M,Operaciones,Operativo,23,27900
+10436,F,Manufactura,Profesional,32,45180
+10437,M,Operaciones,Operativo,39,20100
+10438,F,Ventas,Profesional,70,23940
+10439,F,Finanzas,Operativo,51,22770
+10440,M,Tecnología,Coordinación,32,44800
+10441,M,Logística,Operativo,45,28900
+10442,F,Operaciones,Operativo,109,30960
+10443,M,Finanzas,Profesional,58,36100
+10444,F,Operaciones,Profesional,34,30690
+10445,F,Manufactura,Profesional,31,34650
+10446,M,Finanzas,Profesional,44,34400
+10447,F,Servicio a Cliente,Operativo,70,21690
+10448,F,Tecnología,Coordinación,20,46890
+10449,M,Operaciones,Profesional,63,44400
+10450,F,Tecnología,Operativo,34,27900
+10451,F,Operaciones,Coordinación,38,41130
+10452,F,Logística,Profesional,166,25740
+10453,M,Finanzas,Profesional,59,35800
+10454,M,Operaciones,Profesional,25,30600
+10455,F,Operaciones,Profesional,49,31860
+10456,F,Operaciones,Profesional,72,29880
+10457,M,Servicio a Cliente,Operativo,59,25500
+10458,F,Ventas,Operativo,4,15210
+10459,M,Recursos Humanos,Dirección,36,60900
+10460,M,Tecnología,Profesional,51,43600
+10461,F,Tecnología,Profesional,48,27270
+10462,F,Operaciones,Operativo,26,21780
+10463,F,Servicio a Cliente,Coordinación,60,48060
+10464,F,Manufactura,Operativo,79,28800
+10465,F,Tecnología,Operativo,8,25290
+10466,M,Finanzas,Operativo,7,25100
+10467,F,Tecnología,Coordinación,49,46350
+10468,M,Servicio a Cliente,Profesional,63,45100
+10469,M,Operaciones,Operativo,23,26600
+10470,F,Ventas,Operativo,4,10980
+10471,F,Ventas,Profesional,37,29250
+10472,F,Ventas,Profesional,49,36360
+10473,M,Operaciones,Profesional,30,31600
+10474,F,Operaciones,Operativo,73,32400
+10475,M,Manufactura,Coordinación,46,46700
+10476,M,Manufactura,Gerencia,21,57500
+10477,M,Ventas,Profesional,23,41800
+10478,No binario,Tecnología,Operativo,37,22184
+10479,M,Tecnología,Profesional,28,36300
+10480,M,Ventas,Operativo,7,28700
+10481,M,Ventas,Operativo,44,16100
+10482,M,Manufactura,Operativo,24,22400
+10483,M,Tecnología,Gerencia,27,62200
+10484,M,Manufactura,Profesional,15,35100
+10485,M,Operaciones,Coordinación,100,58300
+10486,M,Ventas,Profesional,57,27100
+10487,M,Ventas,Profesional,116,29100
+10488,M,Manufactura,Operativo,30,29000
+10489,F,Tecnología,Profesional,59,37620
+10490,M,Tecnología,Operativo,44,23800
+10491,M,Finanzas,Profesional,22,37400
+10492,M,Tecnología,Operativo,29,28800
+10493,F,Tecnología,Operativo,56,18540
+10494,M,Manufactura,Profesional,15,30400
+10495,M,Recursos Humanos,Operativo,74,27500
+10496,M,Tecnología,Operativo,42,30300
+10497,M,Ventas,Dirección,67,63000
+10498,M,Tecnología,Operativo,49,24000
+10499,M,Manufactura,Operativo,8,21900
+10500,F,Ventas,Operativo,36,24390
+10501,M,Finanzas,Operativo,75,26300
+10502,F,Logística,Profesional,41,29340
+10503,M,Servicio a Cliente,Operativo,37,32200
+10504,M,Ventas,Profesional,41,32600
+10505,F,Ventas,Profesional,6,29250
+10506,F,Recursos Humanos,Operativo,80,15390
+10507,F,Manufactura,Gerencia,3,46710
+10508,M,Logística,Gerencia,91,63200
+10509,M,Ventas,Operativo,28,26200
+10510,F,Operaciones,Operativo,51,26010
+10511,M,Operaciones,Operativo,6,26600
+10512,F,Logística,Operativo,63,34560
+10513,M,Operaciones,Profesional,56,32000
+10514,F,Manufactura,Profesional,54,24030
+10515,F,Manufactura,Profesional,5,25110
+10516,F,Operaciones,Operativo,19,17640
+10517,M,Manufactura,Operativo,49,19400
+10518,F,Finanzas,Dirección,78,63990
+10519,M,Operaciones,Gerencia,17,64300
+10520,M,Logística,Operativo,17,33000
+10521,F,Logística,Profesional,47,35190
+10522,F,Manufactura,Profesional,157,48510
+10523,F,Operaciones,Profesional,22,29610
+10524,M,Tecnología,Profesional,28,25500
+10525,F,Operaciones,Gerencia,24,57060
+10526,No binario,Manufactura,Operativo,34,12690
+10527,F,Servicio a Cliente,Operativo,83,19980
+10528,F,Servicio a Cliente,Dirección,35,64530
+10529,F,Recursos Humanos,Operativo,166,26910
+10530,F,Manufactura,Operativo,40,21330
+10531,M,Finanzas,Coordinación,88,41900
+10532,M,Finanzas,Coordinación,29,46200
+10533,F,Ventas,Profesional,12,36540
+10534,M,Tecnología,Coordinación,35,46700
+10535,M,Operaciones,Profesional,54,31400
+10536,M,Manufactura,Operativo,20,16400
+10537,M,Ventas,Profesional,79,32700
+10538,M,Operaciones,Coordinación,25,48500
+10539,M,Operaciones,Coordinación,15,47700
+10540,M,Logística,Operativo,146,24800
+10541,M,Servicio a Cliente,Operativo,19,10600
+10542,M,Tecnología,Coordinación,25,48600
+10543,F,Logística,Operativo,60,18270
+10544,M,Servicio a Cliente,Operativo,29,28400
+10545,M,Operaciones,Coordinación,16,41200
+10546,F,Ventas,Profesional,23,26190
+10547,M,Ventas,Operativo,121,29400
+10548,M,Operaciones,Operativo,55,39600
+10549,F,Recursos Humanos,Operativo,63,27270
+10550,M,Ventas,Coordinación,45,47800
+10551,M,Ventas,Profesional,51,38400
+10552,M,Operaciones,Operativo,27,13700
+10553,F,Operaciones,Operativo,41,16290
+10554,F,Logística,Operativo,5,9000
+10555,M,Operaciones,Operativo,71,36600
+10556,F,Manufactura,Operativo,27,30060
+10557,F,Manufactura,Profesional,13,33210
+10558,F,Ventas,Operativo,43,23130
+10559,F,Tecnología,Operativo,32,13590
+10560,M,Ventas,Profesional,70,35800
+10561,M,Operaciones,Profesional,36,46400
+10562,M,Manufactura,Operativo,22,24800
+10563,M,Logística,Operativo,36,21200
+10564,F,Tecnología,Operativo,95,15030
+10565,F,Tecnología,Operativo,71,31050
+10566,F,Finanzas,Profesional,55,32490
+10567,F,Recursos Humanos,Operativo,73,14130
+10568,F,Operaciones,Coordinación,58,37890
+10569,F,Manufactura,Profesional,18,24390
+10570,F,Tecnología,Operativo,64,22590
+10571,F,Manufactura,Operativo,79,25020
+10572,M,Logística,Operativo,82,23700
+10573,M,Ventas,Operativo,14,28300
+10574,M,Recursos Humanos,Profesional,25,35600
+10575,M,Logística,Operativo,22,30400
+10576,M,Ventas,Coordinación,29,44200
+10577,F,Logística,Profesional,51,49140
+10578,M,Tecnología,Coordinación,42,43500
+10579,F,Logística,Coordinación,42,37350
+10580,F,Manufactura,Profesional,11,25470
+10581,F,Ventas,Gerencia,24,50220
+10582,F,Tecnología,Dirección,86,54540
+10583,F,Operaciones,Operativo,79,25470
+10584,M,Ventas,Operativo,35,13100
+10585,M,Servicio a Cliente,Operativo,64,26900
+10586,M,Tecnología,Operativo,48,17100
+10587,M,Operaciones,Profesional,69,34800
+10588,M,Manufactura,Operativo,66,29600
+10589,F,Operaciones,Profesional,37,44550
+10590,M,Operaciones,Coordinación,56,41100
+10591,M,Servicio a Cliente,Operativo,50,24300
+10592,F,Ventas,Profesional,38,28260
+10593,F,Manufactura,Operativo,32,17280
+10594,M,Tecnología,Coordinación,110,45700
+10595,M,Operaciones,Profesional,38,40700
+10596,M,Manufactura,Operativo,61,22800
+10597,M,Finanzas,Profesional,105,52200
+10598,F,Tecnología,Operativo,56,25200
+10599,M,Servicio a Cliente,Coordinación,54,41400
+10600,F,Tecnología,Profesional,38,30150
+10601,F,Ventas,Profesional,51,28350
+10602,M,Recursos Humanos,Profesional,30,40200
+10603,F,Logística,Coordinación,180,38970
+10604,M,Finanzas,Coordinación,11,37400
+10605,F,Servicio a Cliente,Profesional,34,28800
+10606,M,Recursos Humanos,Coordinación,56,51600
+10607,M,Logística,Profesional,54,43800
+10608,M,Operaciones,Coordinación,30,54600
+10609,M,Finanzas,Coordinación,8,48500
+10610,M,Ventas,Operativo,13,23100
+10611,M,Tecnología,Operativo,44,29700
+10612,M,Tecnología,Operativo,5,16400
+10613,M,Servicio a Cliente,Operativo,59,14600
+10614,F,Servicio a Cliente,Operativo,84,26460
+10615,F,Manufactura,Operativo,66,17910
+10616,F,Finanzas,Profesional,75,33300
+10617,F,Finanzas,Operativo,6,21600
+10618,F,Manufactura,Operativo,31,23310
+10619,F,Operaciones,Profesional,16,36270
+10620,M,Operaciones,Operativo,9,28400
+10621,F,Recursos Humanos,Profesional,26,32670
+10622,M,Ventas,Coordinación,103,47000
+10623,F,Servicio a Cliente,Dirección,122,65790
+10624,M,Ventas,Profesional,18,31200
+10625,F,Servicio a Cliente,Operativo,40,21240
+10626,M,Ventas,Operativo,51,41000
+10627,F,Recursos Humanos,Gerencia,31,52650
+10628,M,Operaciones,Profesional,88,40700
+10629,F,Tecnología,Coordinación,27,37800
+10630,M,Recursos Humanos,Profesional,23,41200
+10631,F,Servicio a Cliente,Operativo,19,25560
+10632,M,Logística,Profesional,31,40000
+10633,F,Operaciones,Coordinación,2,41760
+10634,M,Manufactura,Coordinación,32,52600
+10635,M,Operaciones,Operativo,42,32500
+10636,F,Operaciones,Profesional,44,33930
+10637,F,Finanzas,Operativo,16,20700
+10638,F,Finanzas,Gerencia,43,56970
+10639,F,Recursos Humanos,Operativo,43,17550
+10640,No binario,Logística,Coordinación,43,40044
+10641,F,Finanzas,Operativo,67,188000
+10642,F,Recursos Humanos,Profesional,15,21780
+10643,M,Operaciones,Profesional,32,40400
+10644,F,Manufactura,Operativo,7,15750
+10645,F,Tecnología,Coordinación,63,40500
+10646,M,Logística,Gerencia,17,55500
+10647,M,Operaciones,Coordinación,74,48600
+10648,M,Ventas,Operativo,76,24400
+10649,M,Finanzas,Coordinación,34,46100
+10650,M,Operaciones,Profesional,33,35100
+10651,F,Ventas,Profesional,10,28620
+10652,No binario,Logística,Profesional,39,29234
+10653,M,Finanzas,Profesional,67,43500
+10654,M,Manufactura,Operativo,47,12500
+10655,F,Logística,Profesional,95,33300
+10656,F,Manufactura,Operativo,29,19350
+10657,M,Logística,Operativo,29,26800
+10658,M,Manufactura,Operativo,18,15100
+10659,M,Tecnología,Operativo,137,26200
+10660,M,Ventas,Coordinación,10,44800
+10661,M,Manufactura,Profesional,63,43300
+10662,F,Logística,Operativo,68,25290
+10663,F,Operaciones,Coordinación,66,36810
+10664,F,Operaciones,Gerencia,20,48600
+10665,F,Manufactura,Gerencia,34,56520
+10666,F,Finanzas,Coordinación,57,36360
+10667,M,Recursos Humanos,Dirección,23,67600
+10668,M,Servicio a Cliente,Profesional,30,35300
+10669,M,Manufactura,Gerencia,24,54800
+10670,F,Ventas,Gerencia,41,66600
+10671,M,Operaciones,Operativo,39,22300
+10672,M,Tecnología,Coordinación,106,52500
+10673,M,Servicio a Cliente,Coordinación,58,43000
+10674,M,Finanzas,Coordinación,13,48800
+10675,M,Tecnología,Gerencia,14,61900
+10676,M,Ventas,Operativo,64,22400
+10677,M,Servicio a Cliente,Profesional,39,35400
+10678,M,Ventas,Profesional,132,34600
+10679,F,Operaciones,Coordinación,131,39600
+10680,F,Manufactura,Coordinación,18,46800
+10681,F,Operaciones,Coordinación,48,39420
+10682,M,Manufactura,Coordinación,14,31100
+10683,M,Operaciones,Gerencia,63,69400
+10684,M,Ventas,Operativo,116,23400
+10685,F,Tecnología,Gerencia,43,50850
+10686,F,Manufactura,Operativo,28,30690
+10687,M,Ventas,Profesional,52,35500
+10688,F,Servicio a Cliente,Operativo,73,22770
+10689,M,Recursos Humanos,Profesional,73,29900
+10690,F,Tecnología,Operativo,28,13050
+10691,M,Manufactura,Operativo,23,23000
+10692,M,Logística,Profesional,46,38200
+10693,M,Manufactura,Coordinación,30,48200
+10694,F,Manufactura,Operativo,88,21690
+10695,M,Logística,Profesional,29,35400
+10696,M,Ventas,Operativo,41,13800
+10697,M,Finanzas,Operativo,51,28100
+10698,M,Tecnología,Operativo,11,24500
+10699,F,Tecnología,Profesional,25,42300
+10700,M,Manufactura,Coordinación,128,50800
+10701,F,Manufactura,Profesional,71,28350
+10702,F,Manufactura,Coordinación,29,41400
+10703,M,Operaciones,Profesional,64,34900
+10704,M,Logística,Coordinación,87,51500
+10705,F,Manufactura,Gerencia,33,51840
+10706,F,Tecnología,Operativo,68,16650
+10707,F,Recursos Humanos,Operativo,62,14400
+10708,F,Recursos Humanos,Operativo,14,22680
+10709,M,Ventas,Profesional,33,43800
+10710,F,Ventas,Profesional,108,35370
+10711,M,Servicio a Cliente,Operativo,125,33500
+10712,F,Finanzas,Gerencia,71,58770
+10713,F,Logística,Gerencia,24,52830
+10714,M,Logística,Operativo,4,18300
+10715,F,Recursos Humanos,Operativo,21,22590
+10716,F,Operaciones,Operativo,12,27720
+10717,M,Tecnología,Operativo,113,31300
+10718,M,Operaciones,Coordinación,7,49800
+10719,M,Tecnología,Profesional,14,31900
+10720,F,Servicio a Cliente,Operativo,45,21420
+10721,M,Ventas,Profesional,39,35000
+10722,No binario,Ventas,Operativo,104,25756
+10723,M,Operaciones,Profesional,59,43700
+10724,F,Servicio a Cliente,Profesional,35,19350
+10725,F,Operaciones,Profesional,89,34380
+10726,F,Operaciones,Profesional,28,31320
+10727,F,Manufactura,Coordinación,110,37530
+10728,M,Operaciones,Operativo,19,27900
+10729,F,Ventas,Coordinación,38,38160
+10730,F,Ventas,Operativo,5,18990
+10731,F,Manufactura,Operativo,73,33660
+10732,M,Operaciones,Coordinación,44,53000
+10733,F,Operaciones,Profesional,110,38160
+10734,F,Ventas,Operativo,32,24030
+10735,F,Operaciones,Profesional,10,30150
+10736,M,Finanzas,Coordinación,54,59400
+10737,F,Manufactura,Gerencia,25,55710
+10738,M,Manufactura,Profesional,66,32500
+10739,F,Ventas,Operativo,19,13950
+10740,F,Ventas,Profesional,97,37620
+10741,F,Operaciones,Operativo,41,22050
+10742,F,Operaciones,Operativo,35,14400
+10743,F,Logística,Profesional,93,36720
+10744,M,Operaciones,Coordinación,74,46700
+10745,M,Ventas,Operativo,22,27200
+10746,F,Ventas,Coordinación,73,45810
+10747,F,Manufactura,Profesional,63,29880
+10748,M,Ventas,Coordinación,36,50400
+10749,F,Recursos Humanos,Operativo,69,20790
+10750,F,Logística,Operativo,97,22320
+10751,F,Manufactura,Operativo,37,19350
+10752,F,Manufactura,Operativo,37,28350
+10753,M,Manufactura,Operativo,36,22900
+10754,No binario,Ventas,Operativo,21,30268
+10755,No binario,Finanzas,Operativo,37,33276
+10756,M,Manufactura,Operativo,34,20100
+10757,F,Manufactura,Gerencia,32,35910
+10758,F,Servicio a Cliente,Coordinación,32,47430
+10759,F,Operaciones,Operativo,14,19440
+10760,F,Ventas,Gerencia,79,48960
+10761,F,Finanzas,Operativo,25,18540
+10762,F,Operaciones,Profesional,101,32490
+10763,F,Operaciones,Coordinación,17,48150
+10764,F,Operaciones,Profesional,116,36180
+10765,F,Servicio a Cliente,Operativo,30,28890
+10766,M,Operaciones,Operativo,73,29300
+10767,F,Operaciones,Profesional,43,30690
+10768,M,Operaciones,Profesional,13,32200
+10769,F,Operaciones,Profesional,13,34200
+10770,M,Tecnología,Profesional,23,40000
+10771,F,Manufactura,Operativo,28,27180
+10772,M,Tecnología,Profesional,38,34100
+10773,F,Tecnología,Operativo,50,23670
+10774,F,Logística,Coordinación,34,45000
+10775,M,Operaciones,Coordinación,48,44900
+10776,F,Logística,Profesional,54,26640
+10777,F,Tecnología,Coordinación,33,37440
+10778,M,Operaciones,Operativo,62,24300
+10779,F,Recursos Humanos,Operativo,72,27180
+10780,M,Logística,Profesional,55,44000
+10781,M,Manufactura,Profesional,57,28400
+10782,F,Servicio a Cliente,Coordinación,45,39060
+10783,F,Ventas,Gerencia,84,51840
+10784,F,Tecnología,Operativo,39,26550
+10785,M,Servicio a Cliente,Operativo,23,20900
+10786,F,Manufactura,Profesional,40,29880
+10787,F,Logística,Operativo,13,13590
+10788,F,Manufactura,Operativo,11,23760
+10789,M,Recursos Humanos,Gerencia,72,58300
+10790,M,Tecnología,Coordinación,102,45700
+10791,M,Manufactura,Gerencia,30,55800
+10792,M,Ventas,Operativo,73,33000
+10793,M,Manufactura,Operativo,6,17200
+10794,M,Operaciones,Profesional,55,31400
+10795,M,Operaciones,Gerencia,39,65300
+10796,M,Manufactura,Operativo,113,28500
+10797,F,Operaciones,Operativo,35,25740
+10798,M,Operaciones,Operativo,16,26100
+10799,M,Finanzas,Coordinación,10,45200
+10800,F,Finanzas,Coordinación,40,40230
+10801,F,Finanzas,Profesional,45,36900
+10802,F,Manufactura,Operativo,33,28350
+10803,M,Logística,Coordinación,74,54800
+10804,F,Tecnología,Profesional,95,28080
+10805,M,Operaciones,Operativo,30,32200
+10806,F,Operaciones,Operativo,7,19080
+10807,M,Finanzas,Profesional,49,31700
+10808,F,Operaciones,Operativo,85,23220
+10809,M,Ventas,Gerencia,30,62300
+10810,M,Servicio a Cliente,Profesional,57,39800
+10811,F,Operaciones,Operativo,15,19890
+10812,F,Operaciones,Profesional,48,37080
+10813,F,Servicio a Cliente,Profesional,58,33660
+10814,F,Tecnología,Operativo,49,19620
+10815,M,Operaciones,Profesional,133,35700
+10816,M,Logística,Operativo,101,30000
+10817,M,Logística,Operativo,65,25400
+10818,M,Tecnología,Profesional,80,29300
+10819,F,Tecnología,Profesional,47,37080
+10820,M,Manufactura,Operativo,38,21800
+10821,M,Operaciones,Operativo,28,33800
+10822,F,Tecnología,Profesional,15,23670
+10823,M,Manufactura,Operativo,104,26600
+10824,F,Tecnología,Gerencia,136,52110
+10825,M,Logística,Profesional,40,29900
+10826,M,Operaciones,Coordinación,41,43900
+10827,M,Tecnología,Operativo,60,36300
+10828,F,Manufactura,Coordinación,35,42660
+10829,M,Logística,Operativo,17,19000
+10830,F,Manufactura,Operativo,12,11340
+10831,M,Tecnología,Operativo,133,18700
+10832,F,Tecnología,Operativo,8,18090
+10833,M,Ventas,Gerencia,50,54400
+10834,M,Finanzas,Profesional,10,33100
+10835,F,Finanzas,Profesional,36,19800
+10836,F,Tecnología,Profesional,30,31320
+10837,M,Recursos Humanos,Profesional,11,40700
+10838,F,Servicio a Cliente,Profesional,61,41850
+10839,F,Ventas,Coordinación,16,30960
+10840,F,Ventas,Profesional,10,26640
+10841,F,Operaciones,Coordinación,66,38520
+10842,M,Recursos Humanos,Operativo,30,25200
+10843,M,Ventas,Gerencia,21,49600
+10844,F,Ventas,Operativo,69,32580
+10845,F,Operaciones,Operativo,15,21510
+10846,F,Logística,Gerencia,7,50040
+10847,F,Ventas,Operativo,90,32940
+10848,M,Finanzas,Operativo,121,28300
+10849,F,Operaciones,Operativo,36,24300
+10850,M,Servicio a Cliente,Profesional,35,31100
+10851,M,Operaciones,Gerencia,71,51000
+10852,M,Operaciones,Coordinación,84,45100
+10853,M,Logística,Profesional,17,47900
+10854,F,Servicio a Cliente,Gerencia,31,55080
+10855,F,Manufactura,Profesional,47,34020
+10856,F,Ventas,Coordinación,69,37980
+10857,M,Finanzas,Operativo,64,31300
+10858,M,Logística,Profesional,57,28400
+10859,F,Manufactura,Operativo,84,15660
+10860,F,Ventas,Operativo,38,19260
+10861,F,Finanzas,Profesional,105,45450
+10862,M,Finanzas,Operativo,25,35500
+10863,M,Recursos Humanos,Profesional,64,34200
+10864,M,Tecnología,Profesional,28,31200
+10865,M,Operaciones,Operativo,36,14800
+10866,F,Logística,Profesional,40,32670
+10867,M,Logística,Profesional,27,36200
+10868,M,Recursos Humanos,Gerencia,87,64700
+10869,F,Operaciones,Operativo,29,26820
+10870,M,Manufactura,Gerencia,39,56600
+10871,F,Finanzas,Coordinación,59,45900
+10872,M,Operaciones,Profesional,171,37500
+10873,M,Servicio a Cliente,Operativo,61,29000
+10874,M,Manufactura,Profesional,42,32800
+10875,M,Finanzas,Coordinación,6,48000
+10876,F,Logística,Operativo,35,24120
+10877,M,Ventas,Dirección,23,68400
+10878,M,Manufactura,Gerencia,31,62200
+10879,M,Tecnología,Profesional,28,25800
+10880,M,Tecnología,Coordinación,59,41300
+10881,F,Ventas,Profesional,35,30600
+10882,M,Tecnología,Coordinación,19,37200
+10883,M,Servicio a Cliente,Coordinación,74,45900
+10884,F,Ventas,Operativo,14,19260
+10885,M,Operaciones,Operativo,40,32700
+10886,M,Manufactura,Operativo,36,25500
+10887,M,Ventas,Gerencia,51,64500
+10888,M,Operaciones,Operativo,85,28600
+10889,F,Operaciones,Gerencia,188,55080
+10890,No binario,Finanzas,Profesional,41,34404
+10891,F,Manufactura,Operativo,23,25560
+10892,M,Servicio a Cliente,Gerencia,21,64100
+10893,M,Manufactura,Profesional,21,34200
+10894,M,Operaciones,Operativo,50,15400
+10895,M,Recursos Humanos,Operativo,5,12900
+10896,M,Logística,Operativo,13,21600
+10897,M,Manufactura,Operativo,50,11200
+10898,F,Manufactura,Operativo,76,33480
+10899,M,Operaciones,Profesional,76,41000
+10900,M,Ventas,Operativo,43,21100
+10901,F,Ventas,Operativo,69,17460
+10902,M,Manufactura,Operativo,86,33000
+10903,M,Operaciones,Profesional,29,28600
+10904,M,Ventas,Dirección,80,64500
+10905,M,Servicio a Cliente,Operativo,9,18800
+10906,F,Tecnología,Operativo,12,21780
+10907,M,Ventas,Profesional,30,39100
+10908,F,Operaciones,Gerencia,8,57150
+10909,F,Manufactura,Coordinación,60,48600
+10910,M,Manufactura,Coordinación,26,46200
+10911,F,Recursos Humanos,Gerencia,36,57330
+10912,F,Logística,Profesional,37,28440
+10913,M,Logística,Dirección,30,57400
+10914,F,Servicio a Cliente,Operativo,21,17910
+10915,F,Servicio a Cliente,Coordinación,58,38520
+10916,F,Servicio a Cliente,Coordinación,25,38070
+10917,M,Operaciones,Gerencia,36,51900
+10918,F,Operaciones,Profesional,51,30150
+10919,M,Manufactura,Coordinación,85,52500
+10920,M,Tecnología,Operativo,81,36900
+10921,F,Operaciones,Profesional,27,22410
+10922,M,Logística,Operativo,20,16200
+10923,F,Tecnología,Profesional,97,30240
+10924,F,Tecnología,Profesional,25,35730
+10925,F,Operaciones,Operativo,56,21870
+10926,M,Manufactura,Operativo,7,19000
+10927,F,Operaciones,Operativo,4,24750
+10928,M,Logística,Profesional,41,41600
+10929,F,Tecnología,Profesional,33,31860
+10930,M,Finanzas,Coordinación,66,43100
+10931,F,Manufactura,Operativo,21,23040
+10932,F,Manufactura,Coordinación,49,41220
+10933,F,Ventas,Profesional,64,31860
+10934,M,Recursos Humanos,Operativo,22,20900
+10935,F,Recursos Humanos,Operativo,30,26910
+10936,M,Manufactura,Profesional,15,36200
+10937,M,Servicio a Cliente,Operativo,68,32300
+10938,No binario,Operaciones,Operativo,58,31584
+10939,F,Logística,Operativo,61,25650
+10940,M,Operaciones,Operativo,33,21400
+10941,M,Manufactura,Operativo,57,31800
+10942,M,Logística,Operativo,35,27400
+10943,No binario,Operaciones,Coordinación,108,61570
+10944,M,Ventas,Profesional,39,37600
+10945,M,Ventas,Profesional,78,41700
+10946,M,Manufactura,Profesional,33,37200
+10947,F,Finanzas,Profesional,94,33840
+10948,M,Logística,Operativo,20,22300
+10949,M,Logística,Operativo,53,27200
+10950,M,Manufactura,Operativo,23,27200
+10951,M,Tecnología,Profesional,47,43000
+10952,F,Manufactura,Profesional,25,33300
+10953,F,Manufactura,Operativo,39,19800
+10954,F,Operaciones,Profesional,28,29970
+10955,M,Servicio a Cliente,Gerencia,62,50900
+10956,F,Logística,Operativo,55,31860
+10957,M,Recursos Humanos,Profesional,23,31800
+10958,M,Ventas,Profesional,22,40800
+10959,M,Ventas,Profesional,19,36500
+10960,F,Ventas,Coordinación,16,42750
+10961,M,Tecnología,Coordinación,65,47200
+10962,F,Ventas,Operativo,18,17190
+10963,M,Operaciones,Profesional,50,30400
+10964,F,Operaciones,Coordinación,26,50850
+10965,F,Servicio a Cliente,Operativo,76,24390
+10966,F,Ventas,Dirección,126,71460
+10967,M,Servicio a Cliente,Operativo,1,31400
+10968,F,Operaciones,Profesional,20,29160
+10969,M,Tecnología,Profesional,26,37700
+10970,M,Manufactura,Profesional,34,35800
+10971,M,Manufactura,Coordinación,32,39500
+10972,F,Operaciones,Operativo,12,20160
+10973,F,Operaciones,Profesional,127,38880
+10974,F,Servicio a Cliente,Profesional,33,29250
+10975,F,Manufactura,Coordinación,55,40950
+10976,M,Tecnología,Profesional,56,35500
+10977,F,Ventas,Gerencia,10,62190
+10978,F,Ventas,Coordinación,30,31770
+10979,F,Tecnología,Operativo,65,26010
+10980,M,Operaciones,Coordinación,98,47900
+10981,F,Servicio a Cliente,Gerencia,30,205000
+10982,M,Logística,Operativo,12,21900
+10983,F,Finanzas,Profesional,24,35190
+10984,M,Ventas,Operativo,29,28700
+10985,M,Operaciones,Profesional,28,36400
+10986,F,Servicio a Cliente,Operativo,19,27360
+10987,F,Manufactura,Coordinación,10,47790
+10988,F,Operaciones,Profesional,15,35640
+10989,F,Manufactura,Profesional,24,28620
+10990,F,Recursos Humanos,Operativo,64,25920
+10991,M,Tecnología,Profesional,82,40700
+10992,M,Recursos Humanos,Profesional,42,31000
+10993,F,Recursos Humanos,Profesional,15,22770
+10994,M,Manufactura,Operativo,26,12000
+10995,F,Servicio a Cliente,Operativo,5,21240
+10996,M,Ventas,Profesional,99,40200
+10997,F,Tecnología,Gerencia,22,44910
+10998,M,Operaciones,Operativo,51,31600
+10999,M,Servicio a Cliente,Profesional,78,38400
+11000,F,Manufactura,Operativo,117,32760
+11001,F,Operaciones,Profesional,69,35370
+11002,F,Ventas,Operativo,28,16110
+11003,M,Operaciones,Profesional,56,39300
+11004,M,Operaciones,Operativo,114,32200
+11005,M,Tecnología,Operativo,22,20700
+11006,M,Ventas,Operativo,10,14800
+11007,M,Servicio a Cliente,Operativo,19,24500
+11008,M,Manufactura,Profesional,54,30400
+11009,M,Finanzas,Gerencia,29,64000
+11010,M,Ventas,Profesional,36,33200
+11011,F,Tecnología,Gerencia,60,62100
+11012,M,Tecnología,Profesional,18,22100
+11013,F,Ventas,Operativo,35,22860
+11014,F,Servicio a Cliente,Operativo,25,29430
+11015,M,Manufactura,Profesional,111,33700
+11016,F,Operaciones,Operativo,68,22590
+11017,F,Finanzas,Coordinación,29,39510
+11018,F,Logística,Profesional,28,28080
+11019,M,Operaciones,Profesional,120,40900
+11020,M,Ventas,Profesional,113,31300
+11021,F,Logística,Operativo,53,22230
+11022,F,Finanzas,Profesional,38,34920
+11023,M,Servicio a Cliente,Operativo,12,22200
+11024,M,Tecnología,Operativo,19,17900
+11025,F,Tecnología,Operativo,12,26730
+11026,M,Manufactura,Operativo,80,31000
+11027,M,Servicio a Cliente,Profesional,13,28300
+11028,F,Manufactura,Operativo,27,14850
+11029,M,Finanzas,Operativo,6,17600
+11030,M,Ventas,Gerencia,9,59700
+11031,M,Tecnología,Dirección,62,71400
+11032,F,Finanzas,Profesional,48,36810
+11033,M,Ventas,Profesional,39,33800
+11034,M,Logística,Coordinación,28,40700
+11035,M,Ventas,Operativo,8,28900
+11036,No binario,Tecnología,Profesional,25,29892
+11037,M,Manufactura,Operativo,33,25600
+11038,M,Ventas,Profesional,59,27400
+11039,M,Ventas,Dirección,77,67000
+11040,F,Operaciones,Coordinación,63,48510
+11041,F,Operaciones,Dirección,48,58410
+11042,F,Tecnología,Coordinación,38,46440
+11043,M,Tecnología,Profesional,44,22000
+11044,F,Tecnología,Coordinación,23,38430
+11045,M,Operaciones,Profesional,41,34800
+11046,F,Manufactura,Profesional,33,41310
+11047,F,Operaciones,Operativo,152,20520
+11048,M,Recursos Humanos,Profesional,45,40100
+11049,F,Logística,Operativo,4,26550
+11050,M,Manufactura,Profesional,26,30800
+11051,F,Tecnología,Operativo,30,19890
+11052,M,Operaciones,Profesional,70,38000
+11053,F,Manufactura,Operativo,49,14670
+11054,No binario,Operaciones,Operativo,47,21056
+11055,M,Manufactura,Profesional,92,45800
+11056,F,Finanzas,Operativo,114,28170
+11057,F,Servicio a Cliente,Gerencia,62,52020
+11058,F,Manufactura,Profesional,28,32310
+11059,M,Tecnología,Operativo,29,27800
+11060,M,Finanzas,Operativo,84,31400
+11061,F,Servicio a Cliente,Coordinación,29,38700
+11062,F,Tecnología,Profesional,36,40320
+11063,M,Manufactura,Profesional,26,43100
+11064,M,Tecnología,Operativo,15,27700
+11065,M,Manufactura,Coordinación,144,46400
+11066,M,Servicio a Cliente,Gerencia,36,51500
+11067,M,Ventas,Operativo,100,25500
+11068,No binario,Finanzas,Operativo,29,23218
+11069,F,Operaciones,Operativo,22,12060
+11070,F,Ventas,Operativo,58,25740
+11071,F,Logística,Coordinación,77,50580
+11072,M,Tecnología,Dirección,80,74100
+11073,F,Ventas,Dirección,33,57960
+11074,M,Servicio a Cliente,Coordinación,63,43100
+11075,M,Logística,Operativo,25,25900
+11076,M,Manufactura,Gerencia,40,56900
+11077,M,Tecnología,Operativo,30,27000
+11078,F,Ventas,Operativo,27,25020
+11079,M,Tecnología,Profesional,41,42400
+11080,F,Manufactura,Operativo,14,15120
+11081,M,Manufactura,Coordinación,73,49600
+11082,M,Servicio a Cliente,Dirección,27,66000
+11083,M,Servicio a Cliente,Coordinación,70,47600
+11084,M,Logística,Coordinación,17,51000
+11085,F,Servicio a Cliente,Operativo,27,27090
+11086,M,Finanzas,Operativo,14,32000
+11087,M,Recursos Humanos,Coordinación,14,48200
+11088,M,Recursos Humanos,Profesional,20,34200
+11089,F,Ventas,Gerencia,18,49770
+11090,F,Ventas,Operativo,15,11970
+11091,M,Manufactura,Operativo,38,32700
+11092,F,Tecnología,Operativo,58,21330
+11093,M,Manufactura,Profesional,60,39700
+11094,M,Manufactura,Coordinación,7,49400
+11095,M,Tecnología,Gerencia,30,49900
+11096,F,Ventas,Operativo,28,16830
+11097,M,Manufactura,Profesional,93,47500
+11098,F,Logística,Operativo,31,23490
+11099,M,Logística,Operativo,36,21100
+11100,M,Operaciones,Operativo,10,22700
+11101,F,Operaciones,Profesional,19,37260
+11102,F,Manufactura,Profesional,10,36090
+11103,F,Recursos Humanos,Operativo,40,14400
+11104,M,Logística,Profesional,95,48100
+11105,M,Operaciones,Coordinación,20,51700
+11106,F,Recursos Humanos,Operativo,31,21150
+11107,F,Operaciones,Operativo,18,15030
+11108,M,Ventas,Profesional,23,41400
+11109,F,Servicio a Cliente,Coordinación,41,44730
+11110,M,Operaciones,Coordinación,125,41900
+11111,M,Operaciones,Operativo,92,25700
+11112,M,Ventas,Profesional,110,57700
+11113,M,Tecnología,Gerencia,71,59300
+11114,M,Servicio a Cliente,Operativo,31,19900
+11115,M,Servicio a Cliente,Profesional,28,29200
+11116,F,Operaciones,Dirección,20,70650
+11117,F,Operaciones,Operativo,31,26550
+11118,M,Recursos Humanos,Profesional,96,46800
+11119,F,Manufactura,Coordinación,95,45720
+11120,M,Logística,Operativo,156,37500
+11121,M,Tecnología,Profesional,43,30800
+11122,M,Operaciones,Profesional,12,35500
+11123,F,Logística,Coordinación,55,44280
+11124,M,Operaciones,Gerencia,126,70000
+11125,M,Ventas,Coordinación,104,51600
+11126,F,Tecnología,Operativo,25,18360
+11127,M,Ventas,Coordinación,14,46000
+11128,M,Finanzas,Gerencia,13,46500
+11129,M,Tecnología,Profesional,21,21000
+11130,M,Servicio a Cliente,Profesional,24,40100
+11131,F,Servicio a Cliente,Operativo,29,19890
+11132,M,Ventas,Coordinación,60,46100
+11133,M,Operaciones,Operativo,29,29300
+11134,F,Finanzas,Operativo,39,29790
+11135,F,Servicio a Cliente,Gerencia,9,53640
+11136,F,Manufactura,Gerencia,20,61650
+11137,F,Ventas,Dirección,19,63810
+11138,M,Ventas,Profesional,7,36100
+11139,F,Operaciones,Operativo,28,23130
+11140,M,Finanzas,Profesional,9,26700
+11141,F,Manufactura,Operativo,26,26910
+11142,M,Recursos Humanos,Coordinación,41,32200
+11143,F,Logística,Profesional,97,31320
+11144,M,Logística,Profesional,18,34900
+11145,F,Ventas,Operativo,40,18090
+11146,M,Manufactura,Profesional,22,32300
+11147,F,Finanzas,Coordinación,8,50760
+11148,F,Recursos Humanos,Profesional,97,40500
+11149,M,Ventas,Operativo,43,20800
+11150,M,Logística,Operativo,53,22600
+11151,M,Operaciones,Operativo,108,20200
+11152,F,Logística,Operativo,26,25560
+11153,F,Operaciones,Gerencia,12,49500
+11154,M,Operaciones,Profesional,18,23000
+11155,M,Tecnología,Operativo,11,24100
+11156,F,Operaciones,Coordinación,80,46080
+11157,M,Operaciones,Operativo,129,34600
+11158,M,Operaciones,Operativo,41,24400
+11159,M,Ventas,Profesional,61,34500
+11160,F,Recursos Humanos,Operativo,73,34380
+11161,F,Operaciones,Profesional,113,35190
+11162,F,Tecnología,Coordinación,126,49500
+11163,M,Logística,Gerencia,6,53000
+11164,F,Operaciones,Operativo,23,25380
+11165,M,Operaciones,Profesional,37,26900
+11166,M,Logística,Operativo,20,21100
+11167,M,Logística,Profesional,30,28100
+11168,F,Tecnología,Operativo,51,19530
+11169,F,Logística,Profesional,50,39420
+11170,M,Operaciones,Operativo,71,22500
+11171,M,Ventas,Gerencia,38,62000
+11172,M,Finanzas,Gerencia,3,65200
+11173,F,Manufactura,Operativo,28,21690
+11174,M,Recursos Humanos,Coordinación,47,53100
+11175,F,Ventas,Operativo,75,26640
+11176,F,Recursos Humanos,Coordinación,68,43920
+11177,F,Ventas,Operativo,34,26100
+11178,M,Manufactura,Operativo,21,35000
+11179,F,Manufactura,Profesional,35,28620
+11180,F,Manufactura,Profesional,7,25740
+11181,M,Recursos Humanos,Profesional,23,28900
+11182,M,Operaciones,Profesional,84,43700
+11183,F,Operaciones,Operativo,35,28260
+11184,F,Operaciones,Operativo,49,19800
+11185,M,Operaciones,Profesional,10,21600
+11186,F,Logística,Profesional,74,29970
+11187,F,Ventas,Operativo,33,25020
+11188,M,Servicio a Cliente,Operativo,47,24700
+11189,F,Operaciones,Profesional,55,33840
+11190,M,Tecnología,Profesional,73,34100
+11191,F,Ventas,Coordinación,42,47700
+11192,F,Ventas,Profesional,34,33840
+11193,F,Logística,Profesional,13,34290
+11194,F,Servicio a Cliente,Profesional,9,31860
+11195,F,Logística,Operativo,42,25200
+11196,F,Operaciones,Operativo,48,25110
+11197,M,Manufactura,Operativo,53,19800
+11198,M,Tecnología,Coordinación,18,48000
+11199,F,Manufactura,Operativo,23,25920
+11200,M,Finanzas,Profesional,41,42800
+11201,M,Tecnología,Profesional,26,37700
+11202,M,Tecnología,Operativo,164,24600
+11203,F,Logística,Coordinación,23,37080
+11204,F,Finanzas,Profesional,50,30240
+11205,F,Operaciones,Operativo,66,24390
+11206,F,Operaciones,Coordinación,69,42660
+11207,F,Tecnología,Profesional,26,25560
+11208,M,Ventas,Operativo,55,18700
+11209,M,Manufactura,Coordinación,50,34700
+11210,F,Ventas,Profesional,57,16020
+11211,F,Recursos Humanos,Operativo,41,21690
+11212,F,Logística,Dirección,67,75510
+11213,M,Tecnología,Profesional,44,46800
+11214,M,Ventas,Profesional,11,28600
+11215,F,Manufactura,Operativo,43,23220
+11216,M,Ventas,Operativo,47,16300
+11217,M,Manufactura,Profesional,63,29000
+11218,M,Tecnología,Profesional,42,28700
+11219,M,Finanzas,Profesional,115,37800
+11220,M,Operaciones,Coordinación,34,45400
+11221,F,Operaciones,Operativo,24,23040
+11222,F,Manufactura,Profesional,92,37890
+11223,M,Logística,Coordinación,34,44500
+11224,F,Tecnología,Coordinación,39,42300
+11225,M,Operaciones,Coordinación,47,40600
+11226,F,Logística,Gerencia,44,44910
+11227,F,Ventas,Operativo,57,14940
+11228,F,Ventas,Profesional,61,36540
+11229,M,Servicio a Cliente,Gerencia,23,55000
+11230,F,Operaciones,Profesional,14,21060
+11231,F,Manufactura,Operativo,15,20970
+11232,F,Tecnología,Dirección,85,56970
+11233,M,Operaciones,Operativo,32,34400
+11234,No binario,Finanzas,Operativo,66,21150
+11235,F,Manufactura,Operativo,62,26910
+11236,M,Operaciones,Profesional,39,42300
+11237,F,Manufactura,Profesional,18,26190
+11238,M,Ventas,Profesional,63,37300
+11239,F,Operaciones,Gerencia,38,54900
+11240,M,Operaciones,Profesional,13,35300
+11241,M,Logística,Profesional,26,37300
+11242,M,Manufactura,Gerencia,9,48400
+11243,F,Manufactura,Coordinación,27,44550
+11244,M,Operaciones,Operativo,40,21900
+11245,M,Manufactura,Operativo,35,26700
+11246,F,Manufactura,Profesional,32,36900
+11247,M,Tecnología,Coordinación,40,50800
+11248,M,Manufactura,Profesional,54,38500
+11249,F,Logística,Operativo,69,27000
+11250,M,Servicio a Cliente,Coordinación,76,52600
+11251,F,Operaciones,Profesional,21,39510
+11252,M,Operaciones,Profesional,81,37400
+11253,F,Operaciones,Coordinación,38,42930
+11254,F,Tecnología,Coordinación,29,46710
+11255,M,Operaciones,Profesional,16,31800
+11256,M,Logística,Profesional,52,28300
+11257,M,Recursos Humanos,Profesional,50,39200
+11258,No binario,Logística,Profesional,24,31772
+11259,F,Ventas,Profesional,25,25110
+11260,F,Servicio a Cliente,Profesional,34,34650
+11261,F,Operaciones,Profesional,29,39510
+11262,M,Ventas,Profesional,20,25100
+11263,M,Manufactura,Operativo,14,29800
+11264,M,Servicio a Cliente,Profesional,82,22500
+11265,M,Tecnología,Profesional,26,32800
+11266,F,Recursos Humanos,Operativo,50,32670
+11267,F,Operaciones,Operativo,57,21240
+11268,M,Servicio a Cliente,Operativo,52,25900
+11269,M,Ventas,Gerencia,59,63200
+11270,F,Ventas,Coordinación,51,33300
+11271,F,Servicio a Cliente,Profesional,22,31860
+11272,F,Ventas,Profesional,30,32130
+11273,F,Ventas,Coordinación,80,53820
+11274,M,Tecnología,Profesional,25,27700
+11275,F,Operaciones,Gerencia,38,49860
+11276,M,Manufactura,Operativo,54,19900
+11277,M,Operaciones,Operativo,100,21300
+11278,M,Operaciones,Profesional,75,44100
+11279,F,Logística,Operativo,17,21510
+11280,F,Tecnología,Profesional,49,29610
+11281,F,Manufactura,Coordinación,45,39510
+11282,F,Ventas,Operativo,30,18900
+11283,F,Ventas,Profesional,39,29610
+11284,M,Tecnología,Profesional,22,27400
+11285,F,Servicio a Cliente,Coordinación,33,40410
+11286,F,Servicio a Cliente,Profesional,26,29700
+11287,F,Ventas,Operativo,41,18270
+11288,M,Manufactura,Profesional,29,36200
+11289,M,Ventas,Profesional,105,40200
+11290,M,Tecnología,Coordinación,42,43600
+11291,M,Ventas,Profesional,36,34800
+11292,M,Tecnología,Operativo,32,37400
+11293,M,Tecnología,Coordinación,29,59000
+11294,F,Manufactura,Profesional,13,25470
+11295,M,Manufactura,Operativo,66,20500
+11296,M,Manufactura,Profesional,92,31800
+11297,F,Operaciones,Gerencia,25,57150
+11298,M,Operaciones,Profesional,80,35200
+11299,M,Finanzas,Operativo,163,31800
+11300,M,Ventas,Profesional,126,51700
+11301,F,Manufactura,Operativo,89,24210
+11302,M,Tecnología,Profesional,15,38900
+11303,M,Recursos Humanos,Profesional,14,37800
+11304,F,Manufactura,Operativo,59,19890
+11305,F,Logística,Operativo,38,27990
+11306,F,Servicio a Cliente,Gerencia,5,45990
+11307,F,Tecnología,Operativo,28,29070
+11308,No binario,Tecnología,Coordinación,57,41360
+11309,M,Operaciones,Profesional,34,32700
+11310,F,Servicio a Cliente,Profesional,38,26280
+11311,F,Ventas,Operativo,14,199000
+11312,No binario,Servicio a Cliente,Operativo,27,20398
+11313,F,Tecnología,Operativo,59,9990
+11314,M,Operaciones,Profesional,26,33800
+11315,F,Operaciones,Gerencia,84,51030
+11316,F,Finanzas,Coordinación,39,46350
+11317,M,Tecnología,Operativo,51,27800
+11318,F,Operaciones,Operativo,58,19260
+11319,M,Finanzas,Operativo,57,22800
+11320,F,Logística,Gerencia,17,49860
+11321,M,Ventas,Operativo,20,32800
+11322,M,Ventas,Operativo,5,18300
+11323,M,Operaciones,Profesional,30,31000
+11324,F,Recursos Humanos,Profesional,18,25200
+11325,M,Manufactura,Operativo,26,15300
+11326,No binario,Logística,Profesional,32,35062
+11327,F,Manufactura,Operativo,43,23580
+11328,F,Tecnología,Operativo,34,28980
+11329,M,Manufactura,Operativo,34,30800
+11330,F,Operaciones,Operativo,49,35640
+11331,M,Recursos Humanos,Gerencia,37,57200
+11332,M,Ventas,Profesional,69,35500
+11333,F,Tecnología,Coordinación,37,35010
+11334,M,Servicio a Cliente,Operativo,100,31700
+11335,M,Servicio a Cliente,Profesional,16,35400
+11336,F,Logística,Gerencia,29,55080
+11337,M,Operaciones,Operativo,22,17200
+11338,F,Tecnología,Dirección,44,63990
+11339,F,Logística,Profesional,16,32400
+11340,M,Manufactura,Coordinación,10,46300
+11341,F,Operaciones,Operativo,19,17820
+11342,M,Logística,Profesional,11,41600
+11343,F,Ventas,Profesional,33,43020
+11344,M,Tecnología,Gerencia,43,51300
+11345,F,Servicio a Cliente,Gerencia,9,54630
+11346,M,Tecnología,Operativo,28,9000
+11347,M,Ventas,Gerencia,75,63400
+11348,M,Manufactura,Gerencia,90,48800
+11349,No binario,Ventas,Profesional,62,31584
+11350,M,Operaciones,Operativo,3,15300
+11351,M,Recursos Humanos,Operativo,40,23500
+11352,M,Logística,Operativo,81,31700
+11353,M,Manufactura,Operativo,26,13000
+11354,M,Manufactura,Gerencia,13,54400
+11355,M,Logística,Operativo,77,23400
+11356,F,Operaciones,Profesional,85,42570
+11357,M,Ventas,Profesional,37,38300
+11358,M,Ventas,Profesional,13,27500
+11359,F,Finanzas,Operativo,8,18450
+11360,F,Operaciones,Profesional,47,40950
+11361,M,Tecnología,Profesional,23,39300
+11362,F,Manufactura,Profesional,35,27090
+11363,F,Tecnología,Operativo,32,20520
+11364,F,Operaciones,Coordinación,18,39960
+11365,F,Ventas,Operativo,7,18090
+11366,M,Ventas,Profesional,26,24900
+11367,M,Manufactura,Profesional,41,31800
+11368,No binario,Operaciones,Operativo,42,31208
+11369,M,Operaciones,Coordinación,21,43700
+11370,M,Manufactura,Operativo,84,26200
+11371,F,Operaciones,Gerencia,15,51750
+11372,M,Servicio a Cliente,Gerencia,71,72500
+11373,F,Ventas,Operativo,40,22410
+11374,F,Recursos Humanos,Operativo,27,27720
+11375,M,Servicio a Cliente,Operativo,52,21800
+11376,M,Operaciones,Gerencia,31,55800
+11377,F,Tecnología,Profesional,10,31050
+11378,M,Logística,Operativo,14,19000
+11379,M,Tecnología,Profesional,30,34100
+11380,F,Ventas,Operativo,24,26460
+11381,F,Ventas,Profesional,70,29070
+11382,F,Operaciones,Profesional,23,31500
+11383,M,Tecnología,Operativo,22,28200
+11384,F,Servicio a Cliente,Coordinación,20,36900
+11385,M,Servicio a Cliente,Operativo,18,30400
+11386,F,Operaciones,Profesional,19,31770
+11387,M,Finanzas,Profesional,12,33500
+11388,M,Manufactura,Gerencia,41,45800
+11389,M,Logística,Profesional,33,33200
+11390,F,Operaciones,Gerencia,32,53730
+11391,M,Servicio a Cliente,Operativo,8,33800
+11392,M,Logística,Coordinación,48,50600
+11393,F,Operaciones,Operativo,52,28890
+11394,F,Operaciones,Profesional,97,27990
+11395,F,Logística,Operativo,50,22050
+11396,F,Operaciones,Dirección,110,71370
+11397,F,Tecnología,Gerencia,21,46440
+11398,F,Servicio a Cliente,Profesional,101,39870
+11399,F,Tecnología,Profesional,51,36630
+11400,M,Ventas,Profesional,47,37800
+11401,F,Ventas,Operativo,31,20160
+11402,F,Operaciones,Profesional,27,26370
+11403,M,Servicio a Cliente,Profesional,22,45600
+11404,F,Manufactura,Profesional,103,38160
+11405,F,Operaciones,Operativo,31,23760
+11406,F,Manufactura,Gerencia,52,50310
+11407,F,Servicio a Cliente,Operativo,60,23310
+11408,M,Operaciones,Profesional,59,37600
+11409,F,Logística,Operativo,41,24480
+11410,F,Finanzas,Operativo,100,28710
+11411,No binario,Logística,Operativo,49,19270
+11412,M,Servicio a Cliente,Operativo,22,15200
+11413,F,Logística,Profesional,28,32220
+11414,F,Servicio a Cliente,Profesional,9,21510
+11415,M,Operaciones,Profesional,45,34100
+11416,M,Recursos Humanos,Profesional,55,33400
+11417,M,Tecnología,Operativo,58,28600
+11418,F,Tecnología,Operativo,51,33480
+11419,F,Logística,Profesional,31,21330
+11420,F,Servicio a Cliente,Profesional,36,44370
+11421,M,Finanzas,Profesional,36,34200
+11422,M,Ventas,Operativo,70,28200
+11423,F,Ventas,Coordinación,6,33120
+11424,M,Ventas,Operativo,25,30100
+11425,F,Manufactura,Profesional,15,31410
+11426,M,Ventas,Operativo,126,28300
+11427,M,Operaciones,Profesional,80,26000
+11428,F,Operaciones,Profesional,26,32040
+11429,F,Recursos Humanos,Profesional,11,35640
+11430,M,Ventas,Operativo,14,22200
+11431,F,Servicio a Cliente,Profesional,70,39780
+11432,M,Tecnología,Operativo,9,30200
+11433,F,Operaciones,Profesional,36,28620
+11434,M,Operaciones,Operativo,62,35400
+11435,F,Manufactura,Operativo,13,21510
+11436,F,Servicio a Cliente,Profesional,36,32310
+11437,F,Manufactura,Operativo,26,22320
+11438,F,Ventas,Operativo,24,22050
+11439,F,Servicio a Cliente,Coordinación,21,27180
+11440,M,Servicio a Cliente,Coordinación,66,46900
+11441,F,Manufactura,Coordinación,91,36810
+11442,F,Operaciones,Operativo,30,30690
+11443,F,Operaciones,Profesional,47,41040
+11444,F,Operaciones,Coordinación,37,46620
+11445,M,Operaciones,Operativo,7,21900
+11446,M,Tecnología,Coordinación,29,40300
+11447,F,Servicio a Cliente,Operativo,5,17370
+11448,M,Tecnología,Gerencia,25,68800
+11449,M,Tecnología,Profesional,35,31400
+11450,No binario,Manufactura,Profesional,59,21150
+11451,F,Recursos Humanos,Profesional,44,37980
+11452,F,Tecnología,Operativo,67,31500
+11453,F,Logística,Operativo,18,30420
+11454,M,Servicio a Cliente,Coordinación,84,55000
+11455,M,Manufactura,Profesional,91,45300
+11456,M,Operaciones,Profesional,5,34500
+11457,F,Manufactura,Operativo,8,9810
+11458,M,Ventas,Profesional,35,35700
+11459,M,Servicio a Cliente,Operativo,23,27800
+11460,F,Manufactura,Operativo,26,21060
+11461,M,Recursos Humanos,Gerencia,44,56900
+11462,F,Tecnología,Profesional,69,28170
+11463,M,Operaciones,Profesional,17,28800
+11464,M,Manufactura,Dirección,76,81400
+11465,M,Tecnología,Operativo,20,35100
+11466,M,Finanzas,Gerencia,137,62100
+11467,F,Ventas,Profesional,84,35550
+11468,F,Manufactura,Profesional,22,26190
+11469,F,Finanzas,Operativo,11,24660
+11470,F,Operaciones,Operativo,22,31050
+11471,F,Servicio a Cliente,Profesional,19,23130
+11472,F,Operaciones,Operativo,54,25380
+11473,F,Operaciones,Operativo,5,23850
+11474,F,Ventas,Profesional,8,33750
+11475,F,Ventas,Coordinación,53,51480
+11476,M,Ventas,Operativo,19,36100
+11477,F,Ventas,Coordinación,25,40230
+11478,M,Servicio a Cliente,Gerencia,62,62800
+11479,M,Ventas,Coordinación,71,48700
+11480,M,Ventas,Coordinación,81,44900
+11481,F,Ventas,Profesional,59,34470
+11482,F,Operaciones,Operativo,31,25560
+11483,M,Tecnología,Operativo,29,25600
+11484,M,Manufactura,Gerencia,26,51900
+11485,F,Tecnología,Profesional,13,28620
+11486,F,Operaciones,Coordinación,17,38700
+11487,M,Servicio a Cliente,Gerencia,74,54300
+11488,F,Ventas,Operativo,20,23220
+11489,M,Logística,Operativo,13,26100
+11490,F,Ventas,Profesional,79,39060
+11491,F,Operaciones,Operativo,42,17730
+11492,M,Logística,Profesional,105,35300
+11493,F,Tecnología,Coordinación,97,52830
+11494,M,Recursos Humanos,Profesional,14,33600
+11495,F,Ventas,Operativo,33,22230
+11496,F,Tecnología,Coordinación,15,40140
+11497,M,Logística,Operativo,15,30500
+11498,F,Tecnología,Gerencia,26,57780
+11499,F,Manufactura,Operativo,55,28980
+11500,M,Tecnología,Coordinación,55,47600
+11501,M,Finanzas,Profesional,51,31100
+11502,M,Servicio a Cliente,Profesional,31,46900
+11503,F,Manufactura,Profesional,57,37530
+11504,F,Ventas,Operativo,12,18720
+11505,M,Logística,Profesional,42,44400
+11506,F,Ventas,Coordinación,36,39060
+11507,F,Finanzas,Coordinación,29,49320
+11508,M,Ventas,Operativo,43,33800
+11509,F,Manufactura,Profesional,16,26280
+11510,F,Finanzas,Coordinación,52,45720
+11511,F,Operaciones,Coordinación,36,46170
+11512,F,Operaciones,Profesional,9,45090
+11513,M,Tecnología,Operativo,35,20100
+11514,M,Finanzas,Gerencia,23,65600
+11515,F,Logística,Operativo,76,23850
+11516,F,Manufactura,Operativo,13,14490
+11517,M,Operaciones,Coordinación,14,44900
+11518,F,Servicio a Cliente,Operativo,47,22590
+11519,M,Operaciones,Coordinación,32,40100
+11520,M,Operaciones,Operativo,30,26200
+11521,M,Manufactura,Coordinación,138,57000
+11522,F,Ventas,Gerencia,56,53910
+11523,No binario,Logística,Dirección,27,61100
+11524,F,Recursos Humanos,Gerencia,8,49950
+11525,M,Finanzas,Coordinación,26,46100
+11526,M,Operaciones,Operativo,12,24800
+11527,M,Manufactura,Gerencia,17,63400
+11528,M,Ventas,Gerencia,17,58400
+11529,M,Operaciones,Profesional,72,28800
+11530,F,Manufactura,Profesional,10,27990
+11531,F,Manufactura,Operativo,67,24300
+11532,M,Operaciones,Profesional,49,42900
+11533,M,Tecnología,Profesional,48,43900
+11534,F,Finanzas,Profesional,16,40860
+11535,M,Operaciones,Profesional,61,37500
+11536,M,Ventas,Profesional,14,39200
+11537,F,Recursos Humanos,Operativo,92,16560
+11538,F,Finanzas,Gerencia,73,55710
+11539,F,Logística,Operativo,103,19080
+11540,F,Ventas,Operativo,36,21780
+11541,F,Logística,Operativo,32,38340
+11542,F,Manufactura,Coordinación,26,43200
+11543,F,Manufactura,Coordinación,136,41310
+11544,F,Operaciones,Operativo,55,25110
+11545,M,Ventas,Operativo,12,20400
+11546,F,Ventas,Profesional,85,28890
+11547,No binario,Manufactura,Operativo,31,34780
+11548,M,Recursos Humanos,Coordinación,2,51500
+11549,M,Manufactura,Operativo,19,25900
+11550,M,Manufactura,Profesional,73,34900
+11551,M,Operaciones,Operativo,49,23300
+11552,F,Ventas,Profesional,56,41220
+11553,M,Manufactura,Profesional,85,39700
+11554,F,Manufactura,Operativo,7,9000
+11555,M,Manufactura,Operativo,19,38400
+11556,M,Recursos Humanos,Operativo,37,25800
+11557,F,Servicio a Cliente,Operativo,74,25560
+11558,F,Ventas,Gerencia,14,56880
+11559,M,Tecnología,Operativo,27,27000
+11560,F,Logística,Operativo,35,26190
+11561,F,Servicio a Cliente,Operativo,19,19170
+11562,F,Tecnología,Coordinación,35,35280
+11563,M,Logística,Gerencia,31,59100
+11564,M,Logística,Coordinación,23,54600
+11565,M,Recursos Humanos,Profesional,61,32900
+11566,F,Ventas,Coordinación,53,38700
+11567,F,Operaciones,Profesional,63,39780
+11568,F,Operaciones,Coordinación,67,40770
+11569,M,Ventas,Coordinación,9,42900
+11570,M,Ventas,Operativo,10,21200
+11571,M,Ventas,Profesional,57,36200
+11572,F,Tecnología,Operativo,25,13230
+11573,M,Tecnología,Operativo,22,20800
+11574,F,Logística,Coordinación,19,42480
+11575,M,Operaciones,Operativo,64,27200
+11576,M,Manufactura,Coordinación,130,57800
+11577,M,Recursos Humanos,Dirección,66,81000
+11578,M,Logística,Profesional,24,44200
+11579,M,Servicio a Cliente,Operativo,62,31300
+11580,F,Logística,Profesional,9,30150
+11581,F,Logística,Coordinación,30,38340
+11582,F,Manufactura,Operativo,7,21060
+11583,M,Ventas,Operativo,25,27600
+11584,M,Manufactura,Profesional,40,40700
+11585,M,Tecnología,Gerencia,146,66300
+11586,M,Servicio a Cliente,Operativo,78,25800
+11587,F,Manufactura,Operativo,7,25200
+11588,M,Tecnología,Dirección,7,74900
+11589,M,Manufactura,Operativo,19,29100
+11590,F,Operaciones,Operativo,111,25020
+11591,F,Operaciones,Profesional,7,26370
+11592,F,Operaciones,Operativo,20,16920
+11593,F,Servicio a Cliente,Operativo,20,17820
+11594,M,Ventas,Profesional,47,37700
+11595,M,Logística,Profesional,63,40000
+11596,M,Finanzas,Profesional,54,27900
+11597,F,Operaciones,Operativo,43,19710
+11598,M,Operaciones,Profesional,9,35900
+11599,M,Logística,Profesional,38,30300
+11600,F,Manufactura,Coordinación,86,46350

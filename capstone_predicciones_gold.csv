@@ -1,0 +1,321 @@
+id_colaborador,edad,genero,departamento,nivel_puesto,antiguedad_meses,salario_mensual,salario_vs_mercado,horas_extra_mes,dias_capacitacion_anio,distancia_oficina_km,modalidad_trabajo,num_proyectos,ausencias_dias_anio,promociones_ult_3a,eval_desempeno,eval_clima,satisfaccion_laboral,rotacion,probabilidad_rotacion,prediccion_rotacion,riesgo,modelo_usado
+10343,41.0,F,Recursos Humanos,Operativo,10,24570,0.77,11.0,0.0,46.4,Presencial,1,4,0,3,4.0,3.0,1,0.9792,1,Alto,Logistic Regression
+10247,40.0,M,Tecnología,Profesional,26,37600,0.92,8.0,7.2,12.5,Remoto,9,4,0,4,5.0,4.0,0,0.3908,0,Medio,Logistic Regression
+11177,28.0,F,Ventas,Operativo,34,26100,0.99,14.0,7.8,12.5,Híbrido,2,2,1,3,5.0,4.0,0,0.3414,0,Medio,Logistic Regression
+11139,40.0,F,Operaciones,Operativo,28,23130,1.04,15.0,7.3,15.2,Presencial,2,7,0,3,4.0,4.0,0,0.5522,1,Medio,Logistic Regression
+10630,41.0,M,Recursos Humanos,Profesional,23,41200,1.0,6.0,6.5,1.8,Híbrido,0,0,0,3,5.0,4.0,1,0.5209,1,Medio,Logistic Regression
+10569,40.0,F,Manufactura,Profesional,18,24390,1.15,6.0,11.1,7.6,Híbrido,3,8,0,5,4.0,4.0,0,0.0426,0,Bajo,Logistic Regression
+10029,27.0,M,Operaciones,Profesional,61,40300,0.87,7.0,10.8,9.2,Remoto,3,6,2,3,4.0,3.0,0,0.2106,0,Bajo,Logistic Regression
+10213,24.0,M,Operaciones,Operativo,103,26800,0.95,21.0,2.1,12.9,Presencial,4,6,1,4,3.0,3.0,0,0.2144,0,Bajo,Logistic Regression
+10172,36.0,M,Ventas,Gerencia,29,71800,0.91,5.0,14.0,9.8,Presencial,7,4,0,5,5.0,4.0,0,0.2682,0,Bajo,Logistic Regression
+10892,32.0,M,Servicio a Cliente,Gerencia,21,64100,0.66,8.0,7.45,5.5,Remoto,4,9,2,3,3.0,3.0,0,0.4092,0,Medio,Logistic Regression
+10841,32.0,F,Operaciones,Coordinación,66,38520,1.14,6.0,7.5,5.4,Presencial,4,6,1,4,5.0,4.0,0,0.0281,0,Bajo,Logistic Regression
+11364,30.0,F,Operaciones,Coordinación,18,39960,0.95,12.0,11.8,23.8,Presencial,1,4,0,4,3.0,3.0,0,0.8049,1,Alto,Logistic Regression
+11007,38.0,M,Servicio a Cliente,Operativo,19,24500,0.99,11.0,8.0,14.7,Presencial,2,3,2,3,4.0,4.0,0,0.1384,0,Bajo,Logistic Regression
+10670,38.0,F,Ventas,Gerencia,41,66600,0.78,8.0,2.4,26.5,Híbrido,3,5,0,3,2.0,2.0,1,0.9784,1,Alto,Logistic Regression
+10985,36.0,M,Operaciones,Profesional,28,36400,0.84,4.0,6.6,2.2,Presencial,3,5,1,4,5.0,4.0,0,0.0922,0,Bajo,Logistic Regression
+10232,36.0,M,Ventas,Coordinación,49,51100,1.11,7.0,4.1,27.8,Presencial,3,7,0,4,3.0,4.0,0,0.3017,0,Medio,Logistic Regression
+10494,62.0,M,Manufactura,Profesional,15,30400,0.99,5.0,5.8,5.2,Presencial,1,4,0,2,3.0,3.0,0,0.8735,1,Alto,Logistic Regression
+11209,43.0,M,Manufactura,Coordinación,50,34700,1.06,8.0,10.1,10.0,Híbrido,2,5,1,4,4.0,4.0,0,0.0802,0,Bajo,Logistic Regression
+11043,35.0,M,Tecnología,Profesional,44,22000,0.85,9.0,8.4,18.5,Presencial,2,4,1,4,3.0,4.0,0,0.207,0,Bajo,Logistic Regression
+11387,50.0,M,Finanzas,Profesional,12,33500,0.95,5.0,7.0,7.6,Remoto,6,4,0,3,4.0,4.0,0,0.5426,1,Medio,Logistic Regression
+11076,47.0,M,Manufactura,Gerencia,40,56900,0.93,14.0,8.0,6.1,Remoto,9,4,1,4,5.0,4.0,0,0.2099,0,Bajo,Logistic Regression
+10319,49.0,M,Manufactura,Coordinación,35,45200,1.04,4.0,9.5,2.1,Híbrido,3,7,2,4,5.0,5.0,0,0.0064,0,Bajo,Logistic Regression
+10960,21.0,F,Ventas,Coordinación,16,42750,0.9,8.0,2.5,16.5,Remoto,6,3,1,4,4.0,4.0,0,0.1707,0,Bajo,Logistic Regression
+11142,26.0,M,Recursos Humanos,Coordinación,41,32200,0.96,6.0,4.8,8.5,Híbrido,3,1,0,4,3.0,4.0,0,0.2423,0,Bajo,Logistic Regression
+11333,35.0,F,Tecnología,Coordinación,37,35010,0.97,6.0,13.5,14.1,Híbrido,3,5,0,4,5.0,4.0,0,0.3456,0,Medio,Logistic Regression
+11339,28.0,F,Logística,Profesional,16,32400,0.94,10.0,5.7,30.5,Híbrido,3,5,0,4,4.0,4.0,1,0.5685,1,Medio,Logistic Regression
+10373,28.0,F,Manufactura,Operativo,14,24570,1.08,13.0,9.9,25.2,Remoto,5,7,0,4,4.0,4.0,0,0.3687,0,Medio,Logistic Regression
+10334,20.0,M,Logística,Operativo,30,22300,0.95,10.0,4.6,13.6,Híbrido,4,1,0,4,3.0,4.0,0,0.3188,0,Medio,Logistic Regression
+11317,24.0,M,Tecnología,Operativo,51,27800,0.91,12.0,10.0,10.8,Presencial,3,1,2,4,4.0,4.0,0,0.0584,0,Bajo,Logistic Regression
+11354,20.0,M,Manufactura,Gerencia,13,54400,0.96,9.0,11.3,6.6,Presencial,3,5,1,4,3.0,3.0,0,0.2712,0,Bajo,Logistic Regression
+11443,54.0,F,Operaciones,Profesional,47,41040,0.84,5.0,4.5,4.7,Remoto,1,5,1,4,4.0,4.0,0,0.1226,0,Bajo,Logistic Regression
+11597,60.0,F,Operaciones,Operativo,43,19710,1.1,16.0,12.1,6.8,Remoto,3,8,0,4,5.0,5.0,0,0.1058,0,Bajo,Logistic Regression
+11238,34.0,M,Ventas,Profesional,63,37300,0.94,10.0,8.4,29.3,Híbrido,3,6,0,3,5.0,4.0,0,0.7551,1,Alto,Logistic Regression
+11147,40.0,F,Finanzas,Coordinación,8,50760,1.1,7.0,6.2,10.0,Híbrido,3,4,0,4,3.0,4.0,0,0.2543,0,Bajo,Logistic Regression
+10867,55.0,M,Logística,Profesional,27,36200,0.85,6.0,13.7,13.5,Presencial,3,7,4,4,4.0,4.0,0,0.0077,0,Bajo,Logistic Regression
+10456,37.0,F,Operaciones,Profesional,72,29880,0.93,8.0,5.1,15.3,Presencial,4,2,0,3,4.0,4.0,0,0.5867,1,Medio,Logistic Regression
+10510,34.0,F,Operaciones,Operativo,51,26010,0.94,21.0,4.5,17.0,Remoto,4,9,0,3,2.0,3.0,0,0.8112,1,Alto,Logistic Regression
+11414,31.0,F,Servicio a Cliente,Profesional,9,21510,1.03,7.0,10.0,2.2,Presencial,3,1,1,3,4.0,4.0,0,0.1771,0,Bajo,Logistic Regression
+10470,32.0,F,Ventas,Operativo,4,10980,1.1,13.0,5.7,31.6,Presencial,2,3,1,4,3.0,3.0,0,0.4003,0,Medio,Logistic Regression
+10332,29.0,M,Manufactura,Coordinación,49,50600,0.86,16.0,4.2,5.9,Híbrido,3,5,1,4,4.0,4.0,0,0.1735,0,Bajo,Logistic Regression
+11460,20.0,F,Manufactura,Operativo,26,21060,1.12,21.0,9.0,18.9,Híbrido,4,8,1,4,3.0,4.0,0,0.1042,0,Bajo,Logistic Regression
+11140,28.0,M,Finanzas,Profesional,9,26700,0.98,7.0,10.3,17.6,Presencial,5,3,1,4,4.0,4.0,1,0.1578,0,Bajo,Logistic Regression
+10312,31.0,M,Ventas,Gerencia,40,56700,1.12,14.0,7.6,41.3,Híbrido,2,7,0,2,3.0,3.0,0,0.9709,1,Alto,Logistic Regression
+10519,20.0,M,Operaciones,Gerencia,17,64300,1.03,9.0,13.5,8.1,Presencial,0,3,0,4,5.0,5.0,0,0.201,0,Bajo,Logistic Regression
+10770,45.0,M,Tecnología,Profesional,23,40000,0.93,10.0,6.6,14.4,Híbrido,2,7,1,3,5.0,4.0,0,0.3666,0,Medio,Logistic Regression
+11267,53.0,F,Operaciones,Operativo,57,21240,1.2,15.0,3.8,20.5,Remoto,2,8,1,3,5.0,4.0,0,0.1684,0,Bajo,Logistic Regression
+11292,49.0,M,Tecnología,Operativo,32,37400,0.97,19.0,4.6,8.2,Híbrido,2,6,1,3,4.0,4.0,0,0.3685,0,Medio,Logistic Regression
+11464,29.0,M,Manufactura,Dirección,76,81400,1.26,12.0,3.8,24.0,Híbrido,1,6,2,3,4.0,5.0,0,0.0333,0,Bajo,Logistic Regression
+10629,54.0,F,Tecnología,Coordinación,27,37800,0.98,10.0,10.6,24.8,Presencial,5,6,0,4,3.0,3.0,0,0.7687,1,Alto,Logistic Regression
+10989,20.0,F,Manufactura,Profesional,24,28620,1.13,4.0,14.4,19.4,Híbrido,1,10,0,3,5.0,4.0,0,0.3209,0,Medio,Logistic Regression
+11486,33.0,F,Operaciones,Coordinación,17,38700,0.82,9.0,11.3,10.7,Presencial,4,3,0,4,3.0,3.0,1,0.7521,1,Alto,Logistic Regression
+11485,38.0,F,Tecnología,Profesional,13,28620,1.01,8.0,11.1,14.4,Híbrido,2,8,1,4,5.0,4.0,0,0.1056,0,Bajo,Logistic Regression
+11439,43.0,F,Servicio a Cliente,Coordinación,21,27180,0.93,5.0,8.2,3.7,Híbrido,2,7,2,5,5.0,5.0,0,0.0031,0,Bajo,Logistic Regression
+11423,34.0,F,Ventas,Coordinación,6,33120,1.18,12.0,11.7,14.0,Presencial,5,6,1,5,4.0,3.0,0,0.0793,0,Bajo,Logistic Regression
+10420,40.0,F,Servicio a Cliente,Profesional,44,27990,1.1,7.0,7.2,13.9,Remoto,0,3,1,3,3.0,4.0,1,0.186,0,Bajo,Logistic Regression
+10724,38.0,F,Servicio a Cliente,Profesional,35,19350,0.93,12.0,12.8,11.8,Remoto,5,9,2,4,3.0,4.0,0,0.035,0,Bajo,Logistic Regression
+10723,46.0,M,Operaciones,Profesional,59,43700,1.09,2.0,1.3,27.0,Híbrido,3,2,0,3,4.0,4.0,0,0.5634,1,Medio,Logistic Regression
+10060,29.0,M,Operaciones,Operativo,82,20200,0.88,11.0,6.5,3.7,Presencial,5,5,0,3,4.0,4.0,0,0.386,0,Medio,Logistic Regression
+10166,37.0,F,Manufactura,Gerencia,77,42480,1.05,3.0,0.0,22.7,Híbrido,3,5,2,4,4.0,4.0,0,0.0218,0,Bajo,Logistic Regression
+10603,48.0,F,Logística,Coordinación,180,38970,0.98,9.0,4.1,16.5,Híbrido,3,5,0,4,5.0,5.0,0,0.0842,0,Bajo,Logistic Regression
+10032,23.0,F,Servicio a Cliente,Profesional,84,31500,1.03,10.0,7.45,29.6,Presencial,5,5,0,4,4.0,3.0,1,0.5806,1,Medio,Logistic Regression
+10787,34.0,F,Logística,Operativo,13,13590,0.95,13.0,5.9,7.6,Híbrido,4,2,0,4,2.0,3.0,0,0.5409,1,Medio,Logistic Regression
+11370,33.0,M,Manufactura,Operativo,84,26200,0.9,14.0,4.4,3.9,Presencial,4,8,0,4,3.0,3.0,0,0.34,0,Medio,Logistic Regression
+11160,26.0,F,Recursos Humanos,Operativo,73,34380,1.02,21.0,12.2,11.2,Híbrido,2,11,0,4,4.0,4.0,0,0.2543,0,Bajo,Logistic Regression
+10261,20.0,M,Operaciones,Coordinación,20,47500,1.1,8.0,8.3,10.5,Presencial,3,7,0,4,4.0,4.0,0,0.1709,0,Bajo,Logistic Regression
+11253,32.0,F,Operaciones,Coordinación,38,42930,0.87,10.0,10.2,11.0,Híbrido,3,5,0,4,3.0,3.0,0,0.6629,1,Alto,Logistic Regression
+11006,28.0,M,Ventas,Operativo,10,14800,1.0,14.0,11.3,26.8,Híbrido,2,5,1,3,5.0,5.0,0,0.2645,0,Bajo,Logistic Regression
+10620,33.0,M,Operaciones,Operativo,9,28400,1.08,13.0,5.3,22.8,Presencial,3,3,1,2,5.0,4.0,0,0.637,1,Alto,Logistic Regression
+10866,46.0,F,Logística,Profesional,40,32670,0.82,9.0,7.7,25.6,Remoto,3,4,1,5,4.0,4.0,0,0.1808,0,Bajo,Logistic Regression
+10022,35.0,F,Manufactura,Profesional,192,34920,1.18,5.0,8.8,5.7,Remoto,3,6,0,3,4.0,4.0,0,0.0887,0,Bajo,Logistic Regression
+11416,39.0,M,Recursos Humanos,Profesional,55,33400,1.0,9.0,3.3,3.9,Presencial,7,8,2,4,5.0,4.0,0,0.0124,0,Bajo,Logistic Regression
+10184,24.0,F,Manufactura,Coordinación,9,42300,1.04,7.0,10.2,19.7,Presencial,5,7,1,4,4.0,4.0,0,0.119,0,Bajo,Logistic Regression
+10703,37.0,M,Operaciones,Profesional,64,34900,0.95,15.0,4.3,13.0,Presencial,5,5,1,5,3.0,4.0,0,0.0527,0,Bajo,Logistic Regression
+11090,58.0,F,Ventas,Operativo,15,11970,0.9,6.0,0.5,21.5,Remoto,4,5,0,3,3.0,4.0,0,0.6436,1,Alto,Logistic Regression
+10898,31.0,F,Manufactura,Operativo,76,33480,0.85,14.0,7.0,3.8,Híbrido,2,3,0,4,4.0,4.0,0,0.3433,0,Medio,Logistic Regression
+10493,46.0,F,Tecnología,Operativo,56,18540,1.03,18.0,2.1,11.4,Híbrido,3,6,0,3,3.0,3.0,1,0.7013,1,Alto,Logistic Regression
+10585,30.0,M,Servicio a Cliente,Operativo,64,26900,0.88,11.0,6.8,12.1,Presencial,3,3,1,3,5.0,4.0,0,0.326,0,Medio,Logistic Regression
+11150,35.0,M,Logística,Operativo,53,22600,1.14,16.0,5.4,10.8,Presencial,3,8,0,4,3.0,3.0,0,0.2893,0,Bajo,Logistic Regression
+10216,39.0,M,Finanzas,Operativo,38,21700,1.12,18.0,6.1,8.8,Presencial,4,2,0,3,3.0,3.0,0,0.7201,1,Alto,Logistic Regression
+10438,35.0,F,Ventas,Profesional,70,23940,0.91,7.0,11.6,7.6,Presencial,2,5,0,4,4.0,4.0,0,0.2364,0,Bajo,Logistic Regression
+11501,47.0,M,Finanzas,Profesional,51,31100,1.21,4.0,4.0,20.8,Presencial,7,2,2,4,4.0,4.0,0,0.019,0,Bajo,Logistic Regression
+11137,40.0,F,Ventas,Dirección,19,63810,1.21,10.0,9.3,16.3,Híbrido,3,3,2,4,4.0,4.0,0,0.0461,0,Bajo,Logistic Regression
+10015,23.0,M,Ventas,Operativo,12,22800,0.81,9.0,11.0,27.3,Híbrido,3,4,1,5,3.0,3.0,0,0.3481,0,Medio,Logistic Regression
+10105,47.0,M,Recursos Humanos,Operativo,60,9400,1.03,13.0,0.0,8.4,Presencial,8,2,0,3,3.0,3.0,0,0.6128,1,Alto,Logistic Regression
+10278,34.0,No binario,Ventas,Profesional,21,25850,1.0,9.0,8.2,0.9,Híbrido,2,7,0,3,4.0,4.0,0,0.3211,0,Medio,Logistic Regression
+11269,21.0,M,Ventas,Gerencia,59,63200,0.76,7.0,7.1,6.4,Presencial,3,5,0,4,3.0,3.0,1,0.6382,1,Alto,Logistic Regression
+11141,44.0,F,Manufactura,Operativo,26,26910,0.98,14.0,5.9,19.8,Híbrido,5,5,0,4,5.0,5.0,1,0.2554,0,Bajo,Logistic Regression
+10542,21.0,M,Tecnología,Coordinación,25,48600,1.23,8.0,3.2,10.9,Híbrido,6,5,0,4,5.0,4.0,0,0.1082,0,Bajo,Logistic Regression
+10966,42.0,F,Ventas,Dirección,126,71460,0.93,5.0,16.7,3.7,Presencial,2,5,1,4,4.0,5.0,0,0.0443,0,Bajo,Logistic Regression
+10814,50.0,F,Tecnología,Operativo,49,19620,0.77,15.0,3.7,17.7,Presencial,2,12,0,3,1.0,2.0,0,0.9297,1,Alto,Logistic Regression
+10380,29.0,M,Finanzas,Operativo,17,25300,1.04,15.0,1.3,15.6,Remoto,5,4,1,4,4.0,4.0,0,0.1142,0,Bajo,Logistic Regression
+10129,35.0,M,Operaciones,Coordinación,79,58300,0.93,6.0,8.9,19.2,Híbrido,5,3,1,5,4.0,4.0,0,0.0837,0,Bajo,Logistic Regression
+11559,29.0,M,Tecnología,Operativo,27,27000,1.14,9.0,6.7,9.5,Híbrido,3,5,1,4,5.0,5.0,0,0.0185,0,Bajo,Logistic Regression
+11198,39.0,M,Tecnología,Coordinación,18,48000,1.12,2.0,9.0,21.2,Presencial,0,6,1,4,3.0,4.0,0,0.0968,0,Bajo,Logistic Regression
+10449,47.0,M,Operaciones,Profesional,63,44400,0.97,8.0,5.7,11.7,Híbrido,4,8,1,5,2.0,3.0,0,0.0778,0,Bajo,Logistic Regression
+11045,47.0,M,Operaciones,Profesional,41,34800,0.98,10.0,9.2,12.8,Presencial,1,5,0,4,2.0,4.0,0,0.3566,0,Medio,Logistic Regression
+10599,42.0,M,Servicio a Cliente,Coordinación,54,41400,0.83,6.0,8.1,9.2,Presencial,4,5,1,4,3.0,3.0,1,0.3097,0,Medio,Logistic Regression
+11233,29.0,M,Operaciones,Operativo,32,34400,0.92,16.0,2.2,6.3,Remoto,7,5,0,3,4.0,3.0,0,0.7558,1,Alto,Logistic Regression
+10250,45.0,M,Ventas,Operativo,57,32700,0.87,12.0,0.0,10.1,Presencial,2,5,0,2,3.0,3.0,0,0.9078,1,Alto,Logistic Regression
+11073,35.0,F,Ventas,Dirección,33,57960,1.25,8.0,11.6,7.6,Presencial,2,5,2,4,5.0,4.0,0,0.0163,0,Bajo,Logistic Regression
+10870,52.0,M,Manufactura,Gerencia,39,56600,0.84,7.0,5.1,12.7,Presencial,4,6,2,4,3.0,3.0,0,0.1773,0,Bajo,Logistic Regression
+10551,40.0,M,Ventas,Profesional,51,38400,1.2,12.0,7.6,4.1,Híbrido,1,6,0,4,5.0,4.0,0,0.1175,0,Bajo,Logistic Regression
+11134,33.0,F,Finanzas,Operativo,39,29790,0.97,16.0,8.6,17.4,Híbrido,2,1,1,3,5.0,4.0,0,0.5104,1,Medio,Logistic Regression
+10818,30.0,M,Tecnología,Profesional,80,29300,1.17,4.0,12.8,5.4,Híbrido,2,4,0,5,4.0,4.0,0,0.0305,0,Bajo,Logistic Regression
+10082,41.0,M,Ventas,Profesional,22,35600,0.84,8.0,2.7,20.0,Presencial,5,4,0,2,3.0,3.0,1,0.9564,1,Alto,Logistic Regression
+10717,24.0,M,Tecnología,Operativo,113,31300,0.82,8.0,6.6,23.8,Presencial,6,7,1,4,3.0,3.0,0,0.2844,0,Bajo,Logistic Regression
+10140,38.0,M,Operaciones,Operativo,30,25100,1.01,17.0,6.1,0.7,Híbrido,3,1,0,4,4.0,3.0,0,0.5228,1,Medio,Logistic Regression
+10014,36.0,M,Logística,Operativo,44,34600,1.18,9.0,9.7,1.2,Presencial,4,7,0,4,5.0,5.0,0,0.0341,0,Bajo,Logistic Regression
+11450,43.0,No binario,Manufactura,Profesional,59,21150,1.03,7.0,7.7,27.6,Remoto,2,7,1,2,4.0,4.0,0,0.5144,1,Medio,Logistic Regression
+11078,34.0,F,Ventas,Operativo,27,25020,0.8,13.0,6.2,9.3,Presencial,4,5,0,5,3.0,3.0,0,0.422,0,Medio,Logistic Regression
+10811,26.0,F,Operaciones,Operativo,15,19890,0.91,8.0,4.4,14.9,Híbrido,3,6,0,4,3.0,3.0,1,0.4941,0,Medio,Logistic Regression
+11579,41.0,M,Servicio a Cliente,Operativo,62,31300,1.1,10.0,7.8,4.5,Presencial,2,3,0,3,3.0,3.0,1,0.5761,1,Medio,Logistic Regression
+10767,20.0,F,Operaciones,Profesional,43,30690,0.99,7.0,10.2,9.2,Presencial,0,5,0,3,4.0,4.0,0,0.4103,0,Medio,Logistic Regression
+10523,26.0,F,Operaciones,Profesional,22,29610,0.85,7.0,10.0,3.8,Híbrido,1,1,2,4,3.0,4.0,0,0.0479,0,Bajo,Logistic Regression
+10860,20.0,F,Ventas,Operativo,38,19260,1.16,14.0,2.6,6.6,Presencial,1,5,1,3,4.0,4.0,0,0.081,0,Bajo,Logistic Regression
+10505,33.0,F,Ventas,Profesional,6,29250,0.94,9.0,0.0,8.7,Híbrido,4,6,1,3,2.0,3.0,0,0.3715,0,Medio,Logistic Regression
+11360,44.0,F,Operaciones,Profesional,47,40950,0.85,8.0,14.7,4.0,Híbrido,3,9,0,5,5.0,5.0,0,0.0619,0,Bajo,Logistic Regression
+11352,53.0,M,Logística,Operativo,81,31700,1.07,12.0,3.3,21.4,Híbrido,6,4,0,3,4.0,4.0,1,0.5713,1,Medio,Logistic Regression
+10631,43.0,F,Servicio a Cliente,Operativo,19,25560,1.0,10.0,11.0,8.6,Presencial,0,6,0,4,5.0,4.0,0,0.2927,0,Bajo,Logistic Regression
+10955,37.0,M,Servicio a Cliente,Gerencia,62,50900,1.15,7.0,1.9,18.3,Presencial,1,3,0,3,3.0,3.0,1,0.6647,1,Alto,Logistic Regression
+10453,42.0,M,Finanzas,Profesional,59,35800,0.95,11.0,7.8,4.7,Presencial,4,6,1,4,5.0,4.0,0,0.0881,0,Bajo,Logistic Regression
+10831,20.0,M,Tecnología,Operativo,133,18700,1.03,13.0,4.2,10.6,Presencial,5,3,0,3,4.0,4.0,0,0.2759,0,Bajo,Logistic Regression
+10530,40.0,F,Manufactura,Operativo,40,21330,1.04,19.0,13.2,12.5,Remoto,1,5,0,3,4.0,4.0,0,0.6567,1,Alto,Logistic Regression
+10935,46.0,F,Recursos Humanos,Operativo,30,26910,1.09,9.0,7.3,14.0,Presencial,4,7,0,4,2.0,3.0,0,0.3899,0,Medio,Logistic Regression
+10327,26.0,M,Recursos Humanos,Coordinación,22,39900,0.74,6.0,4.0,20.4,Presencial,3,4,1,3,3.0,3.0,0,0.7467,1,Alto,Logistic Regression
+11527,26.0,M,Manufactura,Gerencia,17,63400,0.9,3.0,6.6,8.2,Híbrido,2,4,1,3,4.0,4.0,0,0.3049,0,Medio,Logistic Regression
+11281,34.0,F,Manufactura,Coordinación,45,39510,0.79,7.0,6.7,7.1,Remoto,4,0,0,4,2.0,3.0,0,0.694,1,Alto,Logistic Regression
+11136,45.0,F,Manufactura,Gerencia,20,61650,1.02,4.0,1.1,5.9,Presencial,3,4,0,3,3.0,4.0,0,0.4518,0,Medio,Logistic Regression
+10047,41.0,F,Ventas,Coordinación,36,45360,0.99,6.0,0.7,27.5,Presencial,5,7,0,3,4.0,4.0,0,0.6271,1,Alto,Logistic Regression
+11357,50.0,M,Ventas,Profesional,37,38300,1.08,4.0,7.2,16.2,Híbrido,2,11,1,4,4.0,4.0,1,0.0534,0,Bajo,Logistic Regression
+10771,28.0,F,Manufactura,Operativo,28,27180,1.11,14.0,6.7,16.6,Presencial,4,2,0,3,3.0,3.0,0,0.7639,1,Alto,Logistic Regression
+11510,28.0,F,Finanzas,Coordinación,52,45720,1.2,13.0,2.8,6.4,Híbrido,1,4,2,3,4.0,4.0,0,0.0343,0,Bajo,Logistic Regression
+11074,36.0,M,Servicio a Cliente,Coordinación,63,43100,0.95,6.0,11.0,3.1,Presencial,2,3,0,5,4.0,4.0,0,0.1055,0,Bajo,Logistic Regression
+10009,43.0,F,Operaciones,Gerencia,37,53190,0.78,5.0,6.3,3.8,Presencial,4,1,1,4,4.0,4.0,0,0.2204,0,Bajo,Logistic Regression
+10088,47.0,M,Ventas,Gerencia,17,55700,1.1,11.0,8.1,53.1,Presencial,3,6,1,4,4.0,3.0,1,0.7863,1,Alto,Logistic Regression
+10489,37.0,F,Tecnología,Profesional,59,37620,0.82,6.0,0.7,9.6,Presencial,1,4,1,4,5.0,4.0,0,0.1221,0,Bajo,Logistic Regression
+11599,23.0,M,Logística,Profesional,38,30300,0.75,13.0,10.3,12.1,Remoto,1,7,0,4,4.0,3.0,1,0.7203,1,Alto,Logistic Regression
+10589,33.0,F,Operaciones,Profesional,37,44550,0.97,5.0,8.1,7.5,Remoto,3,5,0,3,4.0,4.0,1,0.4564,0,Medio,Logistic Regression
+10532,42.0,M,Finanzas,Coordinación,29,46200,0.9,10.0,10.3,16.2,Presencial,3,5,0,2,5.0,4.0,0,0.904,1,Alto,Logistic Regression
+11373,47.0,F,Ventas,Operativo,40,22410,0.91,15.0,13.5,21.6,Híbrido,1,5,0,3,4.0,4.0,0,0.8251,1,Alto,Logistic Regression
+10191,29.0,M,Servicio a Cliente,Profesional,75,30000,0.9,14.0,14.1,52.5,Presencial,0,6,0,3,2.0,3.0,0,0.9752,1,Alto,Logistic Regression
+11401,25.0,F,Ventas,Operativo,31,20160,0.85,13.0,5.4,13.2,Presencial,4,4,0,4,3.0,3.0,0,0.6323,1,Alto,Logistic Regression
+10445,23.0,F,Manufactura,Profesional,31,34650,1.0,6.0,7.0,7.1,Presencial,3,3,2,4,5.0,4.0,0,0.0223,0,Bajo,Logistic Regression
+11100,40.0,M,Operaciones,Operativo,10,22700,1.11,15.0,14.2,10.4,Remoto,3,2,0,4,5.0,5.0,0,0.1953,0,Bajo,Logistic Regression
+10230,45.0,M,Operaciones,Profesional,21,44100,1.21,7.0,1.4,9.5,Presencial,4,5,2,4,4.0,4.0,0,0.0126,0,Bajo,Logistic Regression
+10941,41.0,M,Manufactura,Operativo,57,31800,1.12,10.0,1.5,5.8,Remoto,0,2,0,4,4.0,4.0,0,0.149,0,Bajo,Logistic Regression
+10002,37.0,M,Ventas,Operativo,41,28700,0.89,6.0,6.8,10.7,Híbrido,5,5,0,4,4.0,4.0,0,0.2847,0,Bajo,Logistic Regression
+11303,29.0,M,Recursos Humanos,Profesional,14,37800,1.0,5.0,8.0,9.5,Presencial,3,7,0,4,4.0,5.0,0,0.0864,0,Bajo,Logistic Regression
+11399,38.0,F,Tecnología,Profesional,51,36630,0.79,3.0,7.6,18.7,Presencial,2,3,1,3,4.0,4.0,1,0.4665,0,Medio,Logistic Regression
+11502,38.0,M,Servicio a Cliente,Profesional,31,46900,0.78,9.0,16.6,14.7,Híbrido,4,6,2,5,5.0,5.0,0,0.023,0,Bajo,Logistic Regression
+10837,32.0,M,Recursos Humanos,Profesional,11,40700,1.32,8.0,7.9,2.6,Presencial,2,8,0,4,4.0,4.0,0,0.0538,0,Bajo,Logistic Regression
+10674,50.0,M,Finanzas,Coordinación,13,48800,1.07,5.0,6.5,16.4,Remoto,1,6,1,4,3.0,4.0,0,0.1179,0,Bajo,Logistic Regression
+11187,45.0,F,Ventas,Operativo,33,25020,0.93,10.0,5.7,30.9,Remoto,1,2,1,4,3.0,3.0,0,0.5935,1,Medio,Logistic Regression
+11288,30.0,M,Manufactura,Profesional,29,36200,0.96,7.0,4.6,10.7,Híbrido,3,5,0,4,4.0,4.0,0,0.2467,0,Bajo,Logistic Regression
+10315,26.0,M,Manufactura,Profesional,53,32500,1.04,8.0,12.3,6.7,Presencial,3,3,1,4,3.0,4.0,0,0.069,0,Bajo,Logistic Regression
+11428,50.0,F,Operaciones,Profesional,26,32040,0.91,13.0,15.1,17.5,Híbrido,1,4,0,3,4.0,4.0,0,0.8386,1,Alto,Logistic Regression
+11447,20.0,F,Servicio a Cliente,Operativo,5,17370,1.01,9.0,7.45,12.2,Híbrido,2,4,1,3,4.0,4.0,0,0.2041,0,Bajo,Logistic Regression
+10171,35.0,M,Manufactura,Profesional,15,38400,0.84,15.0,6.95,5.6,Presencial,3,4,0,5,5.0,4.0,0,0.2675,0,Bajo,Logistic Regression
+10257,42.0,F,Logística,Operativo,131,17100,0.89,11.0,6.1,20.6,Presencial,4,4,1,4,5.0,4.0,0,0.1332,0,Bajo,Logistic Regression
+10727,42.0,F,Manufactura,Coordinación,110,37530,1.01,7.0,6.7,11.1,Presencial,4,5,1,4,4.0,4.0,0,0.059,0,Bajo,Logistic Regression
+10388,28.0,F,Servicio a Cliente,Operativo,31,20610,1.07,13.0,7.5,14.4,Presencial,6,3,0,4,5.0,5.0,0,0.1287,0,Bajo,Logistic Regression
+10214,51.0,F,Recursos Humanos,Gerencia,37,43830,0.78,11.0,9.3,27.9,Híbrido,2,2,0,4,3.0,3.0,0,0.9297,1,Alto,Logistic Regression
+11191,40.0,F,Ventas,Coordinación,42,47700,1.13,6.0,9.4,9.4,Remoto,2,4,0,4,5.0,5.0,0,0.0899,0,Bajo,Logistic Regression
+11183,29.0,F,Operaciones,Operativo,35,28260,1.0,12.0,10.0,22.3,Híbrido,3,6,0,4,4.0,4.0,0,0.4058,0,Medio,Logistic Regression
+10795,25.0,M,Operaciones,Gerencia,39,65300,0.93,12.0,15.5,16.4,Remoto,4,5,1,4,4.0,4.0,0,0.3029,0,Medio,Logistic Regression
+10358,45.0,M,Recursos Humanos,Operativo,14,32700,1.31,8.0,9.8,15.1,Remoto,4,1,2,4,5.0,5.0,0,0.0088,0,Bajo,Logistic Regression
+11521,32.0,M,Manufactura,Coordinación,138,57000,1.07,12.0,7.0,17.9,Presencial,4,8,1,4,4.0,4.0,0,0.0673,0,Bajo,Logistic Regression
+11306,25.0,F,Servicio a Cliente,Gerencia,5,45990,1.02,6.0,6.6,21.8,Híbrido,6,4,0,4,4.0,4.0,0,0.3928,0,Medio,Logistic Regression
+10611,28.0,M,Tecnología,Operativo,44,29700,0.91,10.0,5.4,25.2,Híbrido,3,8,0,4,3.0,3.0,1,0.6237,1,Alto,Logistic Regression
+10547,49.0,M,Ventas,Operativo,121,29400,1.11,9.0,7.4,8.9,Remoto,5,6,0,3,5.0,4.0,0,0.2526,0,Bajo,Logistic Regression
+10183,41.0,M,Ventas,Profesional,15,37900,0.83,7.0,6.2,17.4,Híbrido,3,7,0,3,4.0,4.0,0,0.7208,1,Alto,Logistic Regression
+11573,36.0,M,Tecnología,Operativo,22,20800,0.91,13.0,8.9,7.7,Presencial,2,4,0,4,4.0,4.0,0,0.3719,0,Medio,Logistic Regression
+10562,36.0,M,Manufactura,Operativo,22,24800,0.99,8.0,11.7,12.1,Remoto,3,3,0,3,5.0,5.0,0,0.3629,0,Medio,Logistic Regression
+10432,41.0,F,Recursos Humanos,Operativo,49,28170,1.04,19.0,9.7,32.3,Presencial,3,3,2,2,2.0,4.0,0,0.5878,1,Medio,Logistic Regression
+11407,49.0,F,Servicio a Cliente,Operativo,60,23310,1.03,19.0,5.1,12.2,Presencial,2,10,0,4,4.0,3.0,0,0.4545,0,Medio,Logistic Regression
+10682,29.0,M,Manufactura,Coordinación,14,31100,0.94,14.0,6.9,5.2,Híbrido,2,8,2,5,3.0,4.0,0,0.0106,0,Bajo,Logistic Regression
+10570,46.0,F,Tecnología,Operativo,64,22590,1.06,9.0,8.2,13.3,Híbrido,1,4,0,4,5.0,5.0,0,0.1076,0,Bajo,Logistic Regression
+11094,29.0,M,Manufactura,Coordinación,7,49400,0.92,7.0,7.6,1.9,Presencial,5,3,0,4,4.0,4.0,0,0.3079,0,Medio,Logistic Regression
+11257,23.0,M,Recursos Humanos,Profesional,50,39200,1.08,6.0,6.4,5.9,Híbrido,4,7,0,3,5.0,5.0,0,0.1043,0,Bajo,Logistic Regression
+11384,33.0,F,Servicio a Cliente,Coordinación,20,36900,0.9,9.0,10.0,15.5,Presencial,3,6,0,3,3.0,4.0,0,0.6779,1,Alto,Logistic Regression
+10044,23.0,F,Manufactura,Profesional,126,34290,0.95,5.0,6.8,17.5,Remoto,2,11,0,3,4.0,3.0,0,0.4743,0,Medio,Logistic Regression
+10993,32.0,F,Recursos Humanos,Profesional,15,22770,1.01,9.0,10.4,9.2,Presencial,5,4,1,3,2.0,3.0,0,0.4133,0,Medio,Logistic Regression
+10356,20.0,M,Ventas,Operativo,73,13900,1.01,11.0,12.9,11.4,Presencial,3,7,1,4,3.0,3.0,0,0.1245,0,Bajo,Logistic Regression
+11167,28.0,M,Logística,Profesional,30,28100,0.94,7.0,1.3,18.3,Presencial,2,4,0,3,3.0,4.0,0,0.5444,1,Medio,Logistic Regression
+11270,58.0,F,Ventas,Coordinación,51,33300,1.07,12.0,7.4,18.2,Remoto,2,2,0,4,3.0,3.0,0,0.6715,1,Alto,Logistic Regression
+10163,30.0,F,Manufactura,Profesional,15,27090,0.96,10.0,6.8,18.0,Presencial,3,3,1,4,4.0,4.0,0,0.1811,0,Bajo,Logistic Regression
+10740,33.0,F,Ventas,Profesional,97,37620,1.03,7.0,7.1,16.7,Remoto,5,6,0,3,5.0,5.0,0,0.2023,0,Bajo,Logistic Regression
+10920,33.0,M,Tecnología,Operativo,81,36900,1.05,14.0,10.9,12.9,Presencial,1,3,0,4,4.0,4.0,0,0.3234,0,Medio,Logistic Regression
+10627,35.0,F,Recursos Humanos,Gerencia,31,52650,1.0,10.0,15.2,22.8,Presencial,2,3,0,5,4.0,4.0,0,0.3785,0,Medio,Logistic Regression
+11461,25.0,M,Recursos Humanos,Gerencia,44,56900,1.12,6.0,7.2,21.4,Híbrido,1,5,2,2,4.0,4.0,0,0.2062,0,Bajo,Logistic Regression
+10515,37.0,F,Manufactura,Profesional,5,25110,0.96,12.0,18.5,35.8,Presencial,1,9,0,4,3.0,3.0,0,0.8572,1,Alto,Logistic Regression
+11442,42.0,F,Operaciones,Operativo,30,30690,0.99,11.0,10.8,25.1,Presencial,5,7,1,3,4.0,4.0,0,0.4338,0,Medio,Logistic Regression
+11287,31.0,F,Ventas,Operativo,41,18270,0.9,11.0,5.3,20.7,Presencial,1,6,1,2,3.0,3.0,0,0.7829,1,Alto,Logistic Regression
+11537,48.0,F,Recursos Humanos,Operativo,92,16560,0.87,12.0,4.7,4.6,Presencial,2,5,0,3,5.0,4.0,1,0.4582,0,Medio,Logistic Regression
+10786,27.0,F,Manufactura,Profesional,40,29880,0.76,10.0,7.1,10.2,Híbrido,1,4,0,3,3.0,4.0,1,0.6998,1,Alto,Logistic Regression
+10148,38.0,M,Ventas,Profesional,26,41800,1.07,9.0,7.8,1.7,Presencial,4,5,0,2,5.0,5.0,0,0.3853,0,Medio,Logistic Regression
+10728,56.0,M,Operaciones,Operativo,19,27900,0.89,14.0,9.0,9.4,Híbrido,2,6,1,3,4.0,3.0,0,0.6697,1,Alto,Logistic Regression
+11515,47.0,F,Logística,Operativo,76,23850,0.87,22.0,7.1,13.6,Presencial,6,8,0,5,4.0,4.0,0,0.2424,0,Bajo,Logistic Regression
+10930,36.0,M,Finanzas,Coordinación,66,43100,0.99,7.0,5.8,4.1,Remoto,1,3,1,4,4.0,3.0,0,0.1615,0,Bajo,Logistic Regression
+11213,34.0,M,Tecnología,Profesional,44,46800,1.07,8.0,8.1,6.6,Híbrido,7,7,0,4,4.0,4.0,0,0.156,0,Bajo,Logistic Regression
+11001,39.0,F,Operaciones,Profesional,69,35370,1.03,11.0,14.7,8.8,Presencial,1,7,1,3,3.0,4.0,0,0.2028,0,Bajo,Logistic Regression
+10978,21.0,F,Ventas,Coordinación,30,31770,0.89,3.0,12.4,19.0,Híbrido,2,3,2,4,5.0,4.0,0,0.0623,0,Bajo,Logistic Regression
+10745,39.0,M,Ventas,Operativo,22,27200,1.1,13.0,5.1,12.5,Híbrido,4,4,0,4,5.0,5.0,0,0.1208,0,Bajo,Logistic Regression
+11497,32.0,M,Logística,Operativo,15,30500,1.0,9.0,11.1,23.2,Presencial,5,5,0,5,5.0,4.0,0,0.2347,0,Bajo,Logistic Regression
+11500,33.0,M,Tecnología,Coordinación,55,47600,0.89,6.0,11.4,6.2,Presencial,5,2,0,4,5.0,4.0,0,0.3718,0,Medio,Logistic Regression
+11493,28.0,F,Tecnología,Coordinación,97,52830,1.09,6.0,6.1,8.8,Remoto,2,12,0,4,5.0,5.0,1,0.0282,0,Bajo,Logistic Regression
+10118,39.0,F,Finanzas,Coordinación,39,44910,1.0,4.0,2.2,11.6,Presencial,3,4,1,4,4.0,4.0,0,0.0809,0,Bajo,Logistic Regression
+10109,39.0,F,Operaciones,Coordinación,60,46890,0.88,4.0,7.8,2.7,Híbrido,4,3,1,5,5.0,4.0,0,0.0386,0,Bajo,Logistic Regression
+10806,49.0,F,Operaciones,Operativo,7,19080,0.95,10.0,3.6,9.0,Presencial,3,4,0,4,4.0,3.0,0,0.5451,1,Medio,Logistic Regression
+10838,34.0,F,Servicio a Cliente,Profesional,61,41850,1.0,4.0,14.6,12.3,Presencial,3,6,3,4,5.0,5.0,0,0.0034,0,Bajo,Logistic Regression
+11550,29.0,M,Manufactura,Profesional,73,34900,1.29,10.0,4.9,9.6,Presencial,3,5,0,4,4.0,4.0,0,0.0671,0,Bajo,Logistic Regression
+10425,29.0,F,Tecnología,Coordinación,89,32580,1.04,6.0,10.4,20.6,Presencial,2,2,1,3,3.0,4.0,0,0.2468,0,Bajo,Logistic Regression
+11404,29.0,F,Manufactura,Profesional,103,38160,0.97,13.0,0.0,28.5,Híbrido,6,3,2,4,4.0,4.0,0,0.0609,0,Bajo,Logistic Regression
+11408,30.0,M,Operaciones,Profesional,59,37600,1.11,5.0,12.3,2.8,Híbrido,1,6,0,4,4.0,4.0,0,0.0988,0,Bajo,Logistic Regression
+11445,34.0,M,Operaciones,Operativo,7,21900,0.81,16.0,3.7,17.8,Remoto,6,3,0,3,4.0,3.0,1,0.9247,1,Alto,Logistic Regression
+10040,26.0,M,Tecnología,Operativo,26,23100,1.36,20.0,5.9,3.2,Presencial,1,7,0,4,5.0,5.0,0,0.0266,0,Bajo,Logistic Regression
+11474,39.0,F,Ventas,Profesional,8,33750,0.72,3.0,10.2,17.0,Presencial,3,2,0,4,5.0,4.0,0,0.6726,1,Alto,Logistic Regression
+11338,37.0,F,Tecnología,Dirección,44,63990,0.87,10.0,14.6,13.7,Presencial,1,3,1,4,4.0,4.0,0,0.3648,0,Medio,Logistic Regression
+10273,26.0,M,Operaciones,Coordinación,15,45200,1.01,7.0,4.2,5.0,Presencial,1,3,1,4,4.0,4.0,0,0.0779,0,Bajo,Logistic Regression
+10236,33.0,F,Recursos Humanos,Profesional,53,42120,0.92,7.0,4.7,2.6,Híbrido,8,7,1,4,3.0,3.0,0,0.1245,0,Bajo,Logistic Regression
+11297,35.0,F,Operaciones,Gerencia,25,57150,0.98,6.0,11.9,7.0,Remoto,1,3,0,3,4.0,4.0,0,0.6206,1,Alto,Logistic Regression
+11337,45.0,M,Operaciones,Operativo,22,17200,0.98,11.0,13.1,17.3,Remoto,2,4,1,4,3.0,4.0,0,0.1983,0,Bajo,Logistic Regression
+11586,39.0,M,Servicio a Cliente,Operativo,78,25800,1.0,12.0,6.7,2.0,Remoto,3,8,2,4,5.0,4.0,0,0.0123,0,Bajo,Logistic Regression
+10074,36.0,M,Manufactura,Profesional,17,34300,0.91,8.0,4.6,8.4,Híbrido,1,0,0,3,4.0,3.0,0,0.8352,1,Alto,Logistic Regression
+10783,20.0,F,Ventas,Gerencia,84,51840,0.97,5.0,0.0,18.4,Presencial,2,4,1,4,3.0,3.0,0,0.1822,0,Bajo,Logistic Regression
+10226,47.0,F,Servicio a Cliente,Profesional,26,27360,0.94,10.0,4.6,23.6,Híbrido,2,6,1,3,3.0,3.0,0,0.6534,1,Alto,Logistic Regression
+10888,32.0,M,Operaciones,Operativo,85,28600,1.12,21.0,7.6,7.8,Presencial,5,8,0,4,3.0,3.0,0,0.318,0,Medio,Logistic Regression
+10739,31.0,F,Ventas,Operativo,19,13950,0.78,10.0,6.9,16.1,Presencial,3,4,0,4,4.0,4.0,0,0.5045,1,Medio,Logistic Regression
+10708,34.0,F,Recursos Humanos,Operativo,14,22680,1.08,15.0,6.9,10.9,Presencial,1,5,0,3,3.0,4.0,0,0.4917,0,Medio,Logistic Regression
+11411,45.0,No binario,Logística,Operativo,49,19270,1.19,16.0,5.3,26.4,Presencial,6,4,0,4,4.0,4.0,0,0.3301,0,Medio,Logistic Regression
+11203,31.0,F,Logística,Coordinación,23,37080,0.98,9.0,7.4,0.5,Presencial,5,4,1,4,4.0,4.0,0,0.0702,0,Bajo,Logistic Regression
+10853,21.0,M,Logística,Profesional,17,47900,0.99,8.0,5.6,9.0,Presencial,5,8,0,4,3.0,3.0,0,0.3813,0,Medio,Logistic Regression
+10113,37.0,M,Manufactura,Operativo,92,30300,0.94,19.0,13.5,12.8,Presencial,4,11,0,3,4.0,3.0,0,0.7648,1,Alto,Logistic Regression
+10123,31.0,M,Operaciones,Operativo,26,28900,0.98,21.0,3.1,22.0,Presencial,8,7,0,5,2.0,2.0,1,0.676,1,Alto,Logistic Regression
+11254,31.0,F,Tecnología,Coordinación,29,46710,1.09,5.0,5.8,22.7,Híbrido,1,9,0,4,4.0,4.0,0,0.2243,0,Bajo,Logistic Regression
+10902,24.0,M,Manufactura,Operativo,86,33000,0.97,13.0,10.1,13.1,Presencial,2,3,0,4,4.0,4.0,0,0.3236,0,Medio,Logistic Regression
+10100,37.0,F,Servicio a Cliente,Gerencia,28,52650,1.13,10.0,17.5,18.6,Híbrido,2,6,0,5,5.0,5.0,0,0.0902,0,Bajo,Logistic Regression
+10718,53.0,M,Operaciones,Coordinación,7,49800,0.95,8.0,13.5,9.6,Híbrido,2,5,1,4,3.0,4.0,0,0.2243,0,Bajo,Logistic Regression
+10715,37.0,F,Recursos Humanos,Operativo,21,22590,0.79,13.0,1.0,39.5,Presencial,5,5,1,3,3.0,3.0,1,0.8829,1,Alto,Logistic Regression
+11173,52.0,F,Manufactura,Operativo,28,21690,0.99,10.0,7.6,4.1,Presencial,4,5,1,3,5.0,4.0,1,0.2047,0,Bajo,Logistic Regression
+11394,20.0,F,Operaciones,Profesional,97,27990,1.08,7.0,13.1,7.4,Presencial,2,2,1,2,2.0,3.0,0,0.4647,0,Medio,Logistic Regression
+11114,40.0,M,Servicio a Cliente,Operativo,31,19900,0.92,16.0,13.2,10.7,Presencial,4,6,2,4,4.0,4.0,0,0.064,0,Bajo,Logistic Regression
+11026,45.0,M,Manufactura,Operativo,80,31000,0.71,13.0,11.2,10.0,Presencial,4,6,1,4,4.0,4.0,0,0.2666,0,Bajo,Logistic Regression
+11492,28.0,M,Logística,Profesional,105,35300,0.97,4.0,15.5,12.1,Híbrido,3,4,2,4,4.0,4.0,0,0.0243,0,Bajo,Logistic Regression
+11451,57.0,F,Recursos Humanos,Profesional,44,37980,1.01,10.0,5.1,17.8,Presencial,3,9,0,3,4.0,4.0,0,0.5603,1,Medio,Logistic Regression
+10839,30.0,F,Ventas,Coordinación,16,30960,0.91,9.0,7.1,3.8,Híbrido,6,3,2,5,4.0,4.0,0,0.0129,0,Bajo,Logistic Regression
+11349,25.0,No binario,Ventas,Profesional,62,31584,0.92,7.0,4.0,29.1,Híbrido,2,3,1,3,4.0,4.0,0,0.4182,0,Medio,Logistic Regression
+11186,46.0,F,Logística,Profesional,74,29970,1.0,5.0,5.8,8.6,Presencial,3,4,0,3,5.0,4.0,0,0.3807,0,Medio,Logistic Regression
+11523,38.0,No binario,Logística,Dirección,27,61100,0.9,7.0,11.0,24.5,Híbrido,4,6,0,4,5.0,4.0,0,0.6411,1,Alto,Logistic Regression
+10614,25.0,F,Servicio a Cliente,Operativo,84,26460,1.28,12.0,12.5,10.8,Remoto,6,6,0,4,4.0,4.0,0,0.0772,0,Bajo,Logistic Regression
+10527,35.0,F,Servicio a Cliente,Operativo,83,19980,0.81,6.0,7.45,5.4,Presencial,2,9,0,4,4.0,4.0,0,0.1614,0,Bajo,Logistic Regression
+10969,46.0,M,Tecnología,Profesional,26,37700,1.01,6.0,7.9,16.3,Presencial,2,3,0,5,4.0,4.0,0,0.1856,0,Bajo,Logistic Regression
+11224,46.0,F,Tecnología,Coordinación,39,42300,1.09,9.0,7.5,23.3,Híbrido,1,4,2,3,5.0,5.0,0,0.0659,0,Bajo,Logistic Regression
+11560,25.0,F,Logística,Operativo,35,26190,0.94,21.0,10.5,32.0,Presencial,5,9,1,4,2.0,4.0,1,0.3343,0,Medio,Logistic Regression
+11381,51.0,F,Ventas,Profesional,70,29070,1.11,2.0,1.9,21.7,Presencial,1,3,2,3,3.0,3.0,0,0.1314,0,Bajo,Logistic Regression
+10664,29.0,F,Operaciones,Gerencia,20,48600,1.02,8.0,8.1,25.5,Híbrido,3,5,0,4,4.0,4.0,0,0.4732,0,Medio,Logistic Regression
+10452,52.0,F,Logística,Profesional,166,25740,1.29,9.0,7.8,10.7,Presencial,2,6,2,3,5.0,5.0,0,0.0048,0,Bajo,Logistic Regression
+11427,38.0,M,Operaciones,Profesional,80,26000,0.94,8.0,8.4,5.1,Presencial,5,8,0,3,3.0,3.0,0,0.533,1,Medio,Logistic Regression
+10173,34.0,F,Manufactura,Coordinación,3,37440,1.14,7.0,6.3,7.2,Presencial,5,6,0,4,4.0,3.0,0,0.2926,0,Bajo,Logistic Regression
+10262,43.0,M,Logística,Operativo,65,22000,1.03,9.0,0.4,10.5,Presencial,6,1,1,5,4.0,4.0,0,0.0264,0,Bajo,Logistic Regression
+10686,30.0,F,Manufactura,Operativo,28,30690,0.8,8.0,13.5,3.4,Híbrido,4,8,0,4,5.0,4.0,0,0.3128,0,Medio,Logistic Regression
+10581,35.0,F,Ventas,Gerencia,24,50220,0.85,8.0,4.3,7.2,Híbrido,9,3,1,4,2.0,3.0,0,0.3351,0,Medio,Logistic Regression
+11260,44.0,F,Servicio a Cliente,Profesional,34,34650,0.9,5.0,7.45,5.6,Híbrido,2,12,0,4,3.0,3.0,0,0.3224,0,Medio,Logistic Regression
+11558,35.0,F,Ventas,Gerencia,14,56880,0.95,10.0,11.2,30.1,Remoto,3,8,3,4,5.0,4.0,0,0.0496,0,Bajo,Logistic Regression
+10977,28.0,F,Ventas,Gerencia,10,62190,1.09,8.0,11.0,3.6,Híbrido,5,2,0,5,5.0,5.0,0,0.0531,0,Bajo,Logistic Regression
+11071,37.0,F,Logística,Coordinación,77,50580,0.88,2.0,9.1,2.0,Presencial,5,3,0,4,4.0,4.0,0,0.2277,0,Bajo,Logistic Regression
+10138,57.0,M,Ventas,Operativo,28,31700,1.13,17.0,3.8,18.2,Remoto,2,5,1,4,4.0,4.0,0,0.1592,0,Bajo,Logistic Regression
+10568,31.0,F,Operaciones,Coordinación,58,37890,1.05,8.0,11.5,2.1,Presencial,3,1,0,4,5.0,5.0,0,0.0915,0,Bajo,Logistic Regression
+10450,42.0,F,Tecnología,Operativo,34,27900,1.03,15.0,0.0,28.6,Híbrido,2,3,0,4,3.0,4.0,0,0.5196,1,Medio,Logistic Regression
+10231,21.0,M,Operaciones,Profesional,35,39900,0.87,8.0,6.7,5.9,Presencial,1,5,0,3,3.0,4.0,0,0.5079,1,Medio,Logistic Regression
+10698,38.0,M,Tecnología,Operativo,11,24500,1.03,9.0,7.2,14.2,Presencial,1,2,0,2,5.0,4.0,0,0.8099,1,Alto,Logistic Regression
+10302,36.0,F,Operaciones,Profesional,21,31950,0.82,4.0,6.8,13.6,Híbrido,5,6,0,4,4.0,4.0,0,0.3698,0,Medio,Logistic Regression
+10649,41.0,M,Finanzas,Coordinación,34,46100,0.95,11.0,7.5,23.0,Presencial,3,4,0,4,2.0,3.0,0,0.7747,1,Alto,Logistic Regression
+11072,27.0,M,Tecnología,Dirección,80,74100,1.08,7.0,13.9,6.8,Presencial,4,7,0,5,4.0,4.0,0,0.0799,0,Bajo,Logistic Regression
+11286,27.0,F,Servicio a Cliente,Profesional,26,29700,1.0,10.0,3.0,12.0,Presencial,2,4,1,4,4.0,4.0,0,0.09,0,Bajo,Logistic Regression
+11576,26.0,M,Manufactura,Coordinación,130,57800,0.94,8.0,11.6,14.0,Híbrido,3,5,2,4,5.0,4.0,0,0.0359,0,Bajo,Logistic Regression
+10763,46.0,F,Operaciones,Coordinación,17,48150,1.13,8.0,0.0,3.9,Híbrido,4,8,1,3,4.0,4.0,0,0.0921,0,Bajo,Logistic Regression
+10439,31.0,F,Finanzas,Operativo,51,22770,1.13,14.0,3.8,2.2,Presencial,2,3,0,3,3.0,4.0,0,0.2673,0,Bajo,Logistic Regression
+10426,33.0,F,Recursos Humanos,Profesional,33,29880,1.07,6.0,7.2,35.6,Presencial,2,1,0,5,4.0,4.0,0,0.2963,0,Bajo,Logistic Regression
+11131,24.0,F,Servicio a Cliente,Operativo,29,19890,1.08,15.0,11.3,11.7,Presencial,2,7,0,4,5.0,5.0,0,0.0989,0,Bajo,Logistic Regression
+11330,33.0,F,Operaciones,Operativo,49,35640,0.88,13.0,7.6,12.1,Presencial,1,4,1,3,4.0,4.0,0,0.4038,0,Medio,Logistic Regression
+11471,35.0,F,Servicio a Cliente,Profesional,19,23130,1.15,8.0,5.2,4.1,Presencial,3,7,2,4,5.0,4.0,0,0.0082,0,Bajo,Logistic Regression
+10626,36.0,M,Ventas,Operativo,51,41000,0.78,12.0,4.4,7.7,Presencial,4,6,2,4,2.0,3.0,0,0.1341,0,Bajo,Logistic Regression
+11506,36.0,F,Ventas,Coordinación,36,39060,1.14,8.0,16.0,17.6,Híbrido,2,6,1,4,5.0,5.0,0,0.0446,0,Bajo,Logistic Regression
+10235,20.0,M,Servicio a Cliente,Profesional,14,29800,1.06,6.0,2.7,17.0,Presencial,5,6,2,3,2.0,3.0,0,0.11,0,Bajo,Logistic Regression
+10958,49.0,M,Ventas,Profesional,22,40800,1.17,14.0,3.0,16.7,Remoto,3,7,0,4,3.0,3.0,0,0.4664,0,Medio,Logistic Regression
+10451,25.0,F,Operaciones,Coordinación,38,41130,0.86,13.0,13.0,10.2,Presencial,3,10,0,4,4.0,4.0,1,0.3661,0,Medio,Logistic Regression
+10720,20.0,F,Servicio a Cliente,Operativo,45,21420,1.11,11.0,13.2,5.5,Remoto,4,8,0,3,4.0,4.0,0,0.2385,0,Bajo,Logistic Regression
+10386,20.0,M,Servicio a Cliente,Profesional,15,42100,1.07,8.0,5.9,20.7,Presencial,1,3,0,3,4.0,3.0,0,0.7887,1,Alto,Logistic Regression
+10856,48.0,F,Ventas,Coordinación,69,37980,1.07,15.0,6.4,9.3,Híbrido,1,11,1,3,4.0,4.0,0,0.1454,0,Bajo,Logistic Regression
+11466,36.0,M,Finanzas,Gerencia,137,62100,1.23,6.0,9.1,17.9,Remoto,2,5,0,4,5.0,5.0,0,0.056,0,Bajo,Logistic Regression
+11068,49.0,No binario,Finanzas,Operativo,29,23218,0.83,9.0,7.0,18.1,Remoto,1,1,0,3,3.0,3.0,0,0.9209,1,Alto,Logistic Regression
+10295,40.0,M,Logística,Operativo,90,30700,0.74,12.0,2.7,3.6,Presencial,7,9,1,4,4.0,4.0,0,0.0866,0,Bajo,Logistic Regression
+10636,20.0,F,Operaciones,Profesional,44,33930,0.84,3.0,6.5,41.1,Remoto,2,6,0,2,3.0,3.0,1,0.9691,1,Alto,Logistic Regression
+11169,53.0,F,Logística,Profesional,50,39420,0.9,14.0,10.2,21.6,Híbrido,4,5,0,4,4.0,4.0,0,0.6519,1,Alto,Logistic Regression
+11553,51.0,M,Manufactura,Profesional,85,39700,0.92,12.0,6.95,6.3,Híbrido,1,4,0,4,3.0,4.0,0,0.3312,0,Medio,Logistic Regression
+11320,40.0,F,Logística,Gerencia,17,49860,1.04,10.0,10.2,3.8,Presencial,3,4,1,5,4.0,4.0,0,0.0434,0,Bajo,Logistic Regression
+10984,43.0,M,Ventas,Operativo,29,28700,1.05,19.0,5.9,2.7,Presencial,2,4,2,3,5.0,4.0,0,0.0907,0,Bajo,Logistic Regression
+11562,38.0,F,Tecnología,Coordinación,35,35280,0.98,8.0,9.6,23.4,Remoto,4,6,3,3,4.0,3.0,0,0.1254,0,Bajo,Logistic Regression
+11415,37.0,M,Operaciones,Profesional,45,34100,0.91,6.0,5.5,43.6,Híbrido,1,3,2,3,4.0,4.0,0,0.4083,0,Medio,Logistic Regression
+10023,41.0,F,Servicio a Cliente,Gerencia,104,51570,0.92,11.0,12.2,18.1,Híbrido,3,8,0,4,5.0,5.0,0,0.2161,0,Bajo,Logistic Regression
+10323,32.0,M,Manufactura,Profesional,128,35600,0.83,5.0,9.7,16.8,Presencial,1,5,0,2,2.0,4.0,1,0.7674,1,Alto,Logistic Regression
+10782,34.0,F,Servicio a Cliente,Coordinación,45,39060,1.02,5.0,9.7,6.5,Presencial,4,5,0,3,4.0,4.0,0,0.3776,0,Medio,Logistic Regression
+10152,20.0,M,Logística,Profesional,14,52000,0.91,1.0,13.4,15.8,Presencial,4,5,0,5,4.0,4.0,0,0.1849,0,Bajo,Logistic Regression
+10431,40.0,F,Servicio a Cliente,Profesional,18,35640,0.94,9.0,13.3,48.7,Presencial,4,9,2,3,4.0,4.0,0,0.4847,0,Medio,Logistic Regression
+10895,32.0,M,Recursos Humanos,Operativo,5,12900,1.02,19.0,3.0,25.3,Híbrido,4,5,0,4,4.0,3.0,0,0.7088,1,Alto,Logistic Regression
+10893,41.0,M,Manufactura,Profesional,21,34200,0.84,10.0,8.1,11.1,Híbrido,2,9,0,4,4.0,4.0,0,0.3864,0,Medio,Logistic Regression
+11143,44.0,F,Logística,Profesional,97,31320,0.88,10.0,8.5,9.8,Presencial,4,8,0,4,3.0,3.0,0,0.4532,0,Medio,Logistic Regression
+10658,35.0,M,Manufactura,Operativo,18,15100,1.13,16.0,0.2,12.1,Remoto,1,6,1,2,4.0,4.0,0,0.3164,0,Medio,Logistic Regression
+11403,39.0,M,Servicio a Cliente,Profesional,22,45600,0.95,6.0,7.6,8.2,Presencial,5,8,0,3,2.0,3.0,0,0.6849,1,Alto,Logistic Regression
+11261,22.0,F,Operaciones,Profesional,29,39510,1.0,11.0,2.6,41.8,Presencial,4,5,1,4,3.0,3.0,0,0.5551,1,Medio,Logistic Regression
+10284,23.0,M,Manufactura,Gerencia,16,47900,0.97,6.0,11.2,5.7,Presencial,3,5,1,5,3.0,4.0,0,0.0351,0,Bajo,Logistic Regression
+11321,39.0,M,Ventas,Operativo,20,32800,1.19,12.0,4.2,9.9,Híbrido,0,5,0,3,4.0,4.0,0,0.3542,0,Medio,Logistic Regression
+10903,35.0,M,Operaciones,Profesional,29,28600,1.04,5.0,13.9,20.6,Híbrido,4,3,0,5,3.0,4.0,0,0.1745,0,Bajo,Logistic Regression
+11277,41.0,M,Operaciones,Operativo,100,21300,0.93,9.0,6.5,3.1,Remoto,5,6,1,3,4.0,4.0,0,0.1136,0,Bajo,Logistic Regression
+10913,39.0,M,Logística,Dirección,30,57400,0.73,12.0,12.6,23.4,Híbrido,5,4,0,5,5.0,4.0,0,0.6645,1,Alto,Logistic Regression
+10719,31.0,M,Tecnología,Profesional,14,31900,1.0,11.0,7.8,16.2,Remoto,2,5,0,5,5.0,4.0,0,0.1785,0,Bajo,Logistic Regression
+10434,45.0,F,Logística,Profesional,23,40860,0.82,10.0,10.9,10.9,Presencial,2,5,0,4,5.0,4.0,0,0.569,1,Medio,Logistic Regression
+10237,33.0,F,Ventas,Profesional,55,43740,0.83,9.0,4.2,24.0,Presencial,2,3,1,5,2.0,3.0,0,0.2886,0,Bajo,Logistic Regression
+10285,24.0,M,Tecnología,Profesional,70,34800,0.78,7.0,10.4,16.2,Presencial,2,7,2,3,5.0,4.0,0,0.1436,0,Bajo,Logistic Regression

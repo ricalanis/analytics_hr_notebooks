@@ -1,0 +1,1601 @@
+﻿departamento,nivel_puesto,modalidad_trabajo,satisfaccion_laboral,horas_extra_mes,salario_mensual,antiguedad_meses,rotacion,prob_rotacion,riesgo
+Recursos Humanos,Profesional,Presencial,2,3,34200,27,0,0.825,Alto
+Ventas,Operativo,Híbrido,4,6,28700,41,0,0.332,Medio
+Logística,Operativo,Híbrido,3,19,20070,16,0,0.694,Alto
+Finanzas,Coordinación,Híbrido,5,6,46710,27,0,0.171,Bajo
+Operaciones,Operativo,Presencial,2,9,23490,79,0,0.819,Alto
+Servicio a Cliente,Profesional,Presencial,5,7,31600,14,0,0.178,Bajo
+Recursos Humanos,Profesional,Presencial,3,8,36500,28,0,0.606,Alto
+Recursos Humanos,Profesional,Híbrido,4,11,27100,29,0,0.458,Medio
+Operaciones,Gerencia,Presencial,3,5,53190,37,0,0.583,Medio
+Ventas,Profesional,Presencial,3,9,25110,69,0,0.639,Alto
+Manufactura,Gerencia,Híbrido,4,2,51400,35,0,0.32,Medio
+Servicio a Cliente,Coordinación,Presencial,4,11,30960,34,0,0.455,Medio
+Tecnología,Operativo,Presencial,4,11,23500,34,0,0.375,Medio
+Logística,Operativo,Presencial,5,9,34600,44,0,0.171,Bajo
+Ventas,Operativo,Híbrido,3,9,22800,12,0,0.546,Medio
+Manufactura,Operativo,Híbrido,3,18,27100,6,0,0.761,Alto
+Tecnología,Profesional,Presencial,4,4,50100,44,0,0.398,Medio
+Operaciones,Operativo,Presencial,3,18,23220,9,1,0.695,Alto
+Logística,Operativo,Remoto,4,15,19400,22,0,0.418,Medio
+Tecnología,Operativo,Presencial,3,17,19980,67,0,0.63,Alto
+Recursos Humanos,Profesional,Presencial,3,7,35000,23,0,0.602,Alto
+Manufactura,Profesional,Remoto,4,5,34920,192,0,0.26,Bajo
+Servicio a Cliente,Gerencia,Híbrido,5,11,51570,104,0,0.153,Bajo
+Logística,Operativo,Remoto,3,20,31100,48,0,0.743,Alto
+Recursos Humanos,Operativo,Híbrido,3,19,29340,76,0,0.712,Alto
+Operaciones,Gerencia,Híbrido,5,6,45720,104,0,0.13,Bajo
+Ventas,Profesional,Híbrido,3,7,29100,1,1,0.69,Alto
+Operaciones,Profesional,Presencial,4,6,30510,59,0,0.316,Medio
+Operaciones,Profesional,Remoto,3,7,40300,61,0,0.641,Alto
+Finanzas,Operativo,Híbrido,4,19,27360,11,0,0.547,Medio
+Finanzas,Gerencia,Presencial,4,3,66510,38,0,0.334,Medio
+Servicio a Cliente,Profesional,Presencial,3,10,31500,84,1,0.562,Medio
+Manufactura,Profesional,Presencial,4,12,33600,46,0,0.378,Medio
+Manufactura,Profesional,Presencial,3,4,37900,8,1,0.666,Alto
+Ventas,Operativo,Presencial,3,11,18540,37,0,0.61,Alto
+Operaciones,Operativo,Presencial,3,11,24700,56,1,0.595,Medio
+Operaciones,Coordinación,Remoto,4,6,44000,34,0,0.499,Medio
+Ventas,Profesional,Híbrido,5,5,19000,17,0,0.124,Bajo
+Manufactura,Operativo,Presencial,3,12,26700,66,0,0.594,Medio
+Tecnología,Operativo,Presencial,5,20,23100,26,0,0.241,Bajo
+Ventas,Gerencia,Híbrido,4,3,65900,50,0,0.394,Medio
+Logística,Operativo,Híbrido,4,15,24700,36,0,0.407,Medio
+Finanzas,Profesional,Presencial,3,9,27600,25,1,0.611,Alto
+Manufactura,Profesional,Remoto,3,5,34290,126,0,0.554,Medio
+Logística,Coordinación,Presencial,4,9,30150,23,0,0.374,Medio
+Recursos Humanos,Profesional,Presencial,5,7,28500,39,0,0.162,Bajo
+Ventas,Coordinación,Presencial,4,6,45360,36,0,0.42,Medio
+Manufactura,Operativo,Remoto,3,14,21060,42,0,0.7,Alto
+Finanzas,Gerencia,Híbrido,4,14,60210,120,0,0.339,Medio
+Operaciones,Gerencia,Híbrido,4,5,42030,56,0,0.389,Medio
+Operaciones,Profesional,Presencial,4,7,33700,25,0,0.432,Medio
+Operaciones,Profesional,Presencial,4,9,35500,96,0,0.308,Medio
+Recursos Humanos,Operativo,Presencial,4,14,28440,63,0,0.449,Medio
+Tecnología,Profesional,Presencial,3,6,35280,25,0,0.664,Alto
+Finanzas,Operativo,Remoto,4,15,27720,87,0,0.358,Medio
+Recursos Humanos,Operativo,Híbrido,4,12,29430,11,0,0.338,Medio
+Ventas,Dirección,Presencial,5,10,65400,14,0,0.209,Bajo
+Tecnología,Operativo,Remoto,3,11,31300,7,0,0.715,Alto
+Operaciones,Profesional,Presencial,5,8,27900,4,0,0.188,Bajo
+Operaciones,Operativo,Presencial,4,11,20200,82,0,0.398,Medio
+Tecnología,Operativo,Presencial,3,12,29400,42,0,0.691,Alto
+Ventas,Operativo,Remoto,3,11,14300,8,1,0.705,Alto
+Tecnología,Operativo,Presencial,3,12,28000,35,1,0.626,Alto
+Recursos Humanos,Profesional,Presencial,4,8,37700,69,0,0.262,Bajo
+Tecnología,Gerencia,Presencial,4,9,56970,19,0,0.472,Medio
+Tecnología,Profesional,Remoto,4,14,34900,28,0,0.341,Medio
+Tecnología,Gerencia,Presencial,4,8,55980,130,0,0.282,Bajo
+Manufactura,Profesional,Híbrido,5,7,34560,30,0,0.17,Bajo
+Operaciones,Profesional,Remoto,3,5,28576,9,0,0.595,Medio
+Ventas,Operativo,Híbrido,4,14,19800,24,0,0.408,Medio
+Manufactura,Operativo,Presencial,4,15,23580,7,0,0.436,Medio
+Ventas,Coordinación,Presencial,4,5,42750,59,0,0.316,Medio
+Logística,Profesional,Presencial,3,6,29070,17,1,0.596,Medio
+Manufactura,Profesional,Híbrido,3,8,34300,17,0,0.686,Alto
+Operaciones,Coordinación,Híbrido,5,8,54720,138,0,0.124,Bajo
+Manufactura,Operativo,Presencial,4,24,20900,12,0,0.43,Medio
+Manufactura,Coordinación,Presencial,4,4,42600,10,0,0.354,Medio
+Tecnología,Operativo,Presencial,3,13,13400,14,0,0.646,Alto
+Tecnología,Gerencia,Presencial,3,4,58900,70,0,0.544,Medio
+Recursos Humanos,Operativo,Presencial,4,12,26460,54,0,0.365,Medio
+Tecnología,Operativo,Remoto,3,11,26190,23,0,0.629,Alto
+Ventas,Profesional,Presencial,3,8,35600,22,1,0.746,Alto
+Logística,Operativo,Presencial,3,14,27900,51,0,0.552,Medio
+Operaciones,Gerencia,Híbrido,4,10,56070,43,0,0.309,Medio
+Operaciones,Profesional,Remoto,4,15,37890,32,0,0.346,Medio
+Operaciones,Operativo,Presencial,3,12,28260,55,0,0.678,Alto
+Finanzas,Operativo,Híbrido,4,17,29700,13,0,0.451,Medio
+Ventas,Gerencia,Presencial,3,11,55700,17,1,0.654,Alto
+Operaciones,Profesional,Híbrido,3,7,28600,57,0,0.562,Medio
+Ventas,Gerencia,Híbrido,4,7,62100,46,0,0.356,Medio
+Operaciones,Operativo,Remoto,4,11,29300,37,0,0.376,Medio
+Finanzas,Gerencia,Híbrido,4,6,64350,135,0,0.212,Bajo
+Ventas,Profesional,Presencial,4,13,44600,64,0,0.451,Medio
+Ventas,Profesional,Híbrido,4,4,46800,24,0,0.417,Medio
+Manufactura,Operativo,Presencial,3,20,24840,19,0,0.763,Alto
+Tecnología,Operativo,Presencial,4,16,26500,48,0,0.404,Medio
+Manufactura,Gerencia,Presencial,3,10,46260,82,0,0.648,Alto
+Operaciones,Dirección,Híbrido,4,10,62190,6,0,0.421,Medio
+Operaciones,Operativo,Híbrido,3,15,19530,45,1,0.635,Alto
+Servicio a Cliente,Gerencia,Híbrido,5,10,52650,28,0,0.15,Bajo
+Logística,Operativo,Presencial,4,15,22680,42,0,0.4,Medio
+Finanzas,Operativo,Presencial,4,8,26200,9,0,0.377,Medio
+Manufactura,Operativo,Remoto,4,15,26100,82,0,0.436,Medio
+Servicio a Cliente,Operativo,Presencial,4,19,29700,98,1,0.457,Medio
+Recursos Humanos,Operativo,Presencial,3,13,9400,60,0,0.67,Alto
+Finanzas,Operativo,Híbrido,4,18,26190,111,0,0.432,Medio
+Ventas,Operativo,Remoto,5,13,31400,27,0,0.202,Bajo
+Manufactura,Coordinación,Presencial,3,13,52380,44,0,0.641,Alto
+Operaciones,Coordinación,Híbrido,4,4,46890,60,0,0.247,Bajo
+Logística,Profesional,Híbrido,5,7,46300,48,0,0.211,Bajo
+Ventas,Operativo,Presencial,3,19,25400,30,1,0.748,Alto
+Manufactura,Coordinación,Remoto,4,10,46500,32,0,0.46,Medio
+Manufactura,Operativo,Presencial,3,19,30300,92,0,0.698,Alto
+Tecnología,Coordinación,Presencial,3,11,46600,36,0,0.629,Alto
+Operaciones,Profesional,Presencial,4,7,29610,79,0,0.305,Medio
+Logística,Operativo,Presencial,3,16,19350,35,0,0.72,Alto
+Recursos Humanos,Operativo,Presencial,3,12,17910,79,0,0.649,Alto
+Finanzas,Coordinación,Presencial,4,4,44910,39,0,0.328,Medio
+Ventas,Gerencia,Remoto,4,7,52740,57,0,0.339,Medio
+Tecnología,Profesional,Híbrido,3,10,32800,21,0,0.697,Alto
+Tecnología,Gerencia,Presencial,5,9,49140,44,0,0.177,Bajo
+Tecnología,Gerencia,Presencial,3,6,60000,21,1,0.683,Alto
+Operaciones,Operativo,Presencial,2,21,28900,26,1,0.824,Alto
+Ventas,Coordinación,Híbrido,3,13,39500,28,0,0.649,Alto
+Operaciones,Operativo,Híbrido,3,21,16700,32,0,0.755,Alto
+Ventas,Profesional,Presencial,3,10,38700,73,0,0.652,Alto
+Manufactura,Operativo,Híbrido,3,18,14310,25,0,0.795,Alto
+Operaciones,Gerencia,Presencial,3,15,61100,41,0,0.788,Alto
+Operaciones,Coordinación,Híbrido,4,6,58300,79,0,0.251,Bajo
+Tecnología,Operativo,Híbrido,4,10,31680,56,0,0.424,Medio
+Operaciones,Operativo,Presencial,3,14,24930,6,0,0.668,Alto
+Servicio a Cliente,Profesional,Presencial,3,9,38700,9,0,0.635,Alto
+Tecnología,Coordinación,Presencial,3,4,60700,49,0,0.567,Medio
+Manufactura,Gerencia,Remoto,4,4,38790,24,0,0.338,Medio
+Tecnología,Operativo,Híbrido,3,11,18540,8,0,0.639,Alto
+Operaciones,Profesional,Remoto,4,9,40100,23,0,0.456,Medio
+Servicio a Cliente,Profesional,Híbrido,3,14,30780,50,0,0.63,Alto
+Ventas,Operativo,Remoto,4,17,31700,28,0,0.437,Medio
+Recursos Humanos,Profesional,Presencial,3,9,31950,38,1,0.673,Alto
+Operaciones,Operativo,Híbrido,3,17,25100,30,0,0.669,Alto
+Ventas,Operativo,Presencial,4,14,20070,20,0,0.489,Medio
+Ventas,Profesional,Remoto,4,8,29520,44,0,0.418,Medio
+Servicio a Cliente,Gerencia,Remoto,4,3,53000,7,0,0.356,Medio
+Tecnología,Operativo,Híbrido,4,14,22860,18,0,0.416,Medio
+Ventas,Operativo,Híbrido,4,11,21200,64,0,0.344,Medio
+Manufactura,Coordinación,Remoto,4,8,45990,9,0,0.319,Medio
+Manufactura,Gerencia,Presencial,4,13,61600,37,0,0.341,Medio
+Ventas,Profesional,Presencial,5,9,41800,26,0,0.298,Bajo
+Ventas,Operativo,Híbrido,4,12,17300,24,0,0.465,Medio
+Operaciones,Profesional,Híbrido,4,8,24210,68,0,0.39,Medio
+Logística,Profesional,Híbrido,4,11,37400,77,0,0.342,Medio
+Logística,Profesional,Presencial,4,1,52000,14,0,0.267,Bajo
+Operaciones,Operativo,Presencial,3,17,32000,32,0,0.792,Alto
+Tecnología,Operativo,Remoto,3,13,17910,5,1,0.657,Alto
+Operaciones,Operativo,Híbrido,5,13,25650,65,1,0.175,Bajo
+Finanzas,Profesional,Híbrido,4,11,35910,35,0,0.382,Medio
+Manufactura,Operativo,Presencial,5,18,15200,9,0,0.298,Bajo
+Tecnología,Operativo,Presencial,3,13,32100,19,0,0.72,Alto
+Finanzas,Profesional,Presencial,4,6,30240,13,0,0.291,Bajo
+Recursos Humanos,Coordinación,Presencial,3,10,45300,18,0,0.563,Medio
+Operaciones,Operativo,Presencial,4,17,23400,6,0,0.532,Medio
+Servicio a Cliente,Profesional,Presencial,4,13,40500,91,0,0.346,Medio
+Manufactura,Profesional,Presencial,4,10,27090,15,0,0.388,Medio
+Operaciones,Operativo,Presencial,3,14,14400,37,0,0.762,Alto
+Tecnología,Gerencia,Híbrido,4,11,60200,50,0,0.383,Medio
+Manufactura,Gerencia,Híbrido,4,3,42480,77,0,0.285,Bajo
+Logística,Operativo,Híbrido,4,11,22900,38,0,0.371,Medio
+Recursos Humanos,Operativo,Remoto,4,15,31400,29,0,0.419,Medio
+Manufactura,Operativo,Presencial,4,12,28200,39,0,0.457,Medio
+Servicio a Cliente,Operativo,Remoto,3,13,29900,14,1,0.723,Alto
+Manufactura,Profesional,Presencial,4,15,38400,15,0,0.363,Medio
+Ventas,Gerencia,Presencial,4,5,71800,29,0,0.294,Bajo
+Manufactura,Coordinación,Presencial,3,7,37440,3,0,0.623,Alto
+Servicio a Cliente,Operativo,Remoto,4,19,26300,21,0,0.458,Medio
+Operaciones,Profesional,Remoto,4,12,29250,25,0,0.472,Medio
+Operaciones,Operativo,Presencial,3,14,34200,122,0,0.633,Alto
+Ventas,Profesional,Híbrido,3,9,33660,84,0,0.555,Medio
+Servicio a Cliente,Operativo,Presencial,4,13,35600,50,0,0.383,Medio
+Logística,Gerencia,Híbrido,5,7,50220,66,0,0.155,Bajo
+Finanzas,Coordinación,Presencial,4,14,48690,15,0,0.436,Medio
+Logística,Operativo,Híbrido,3,11,25560,40,1,0.683,Alto
+Logística,Profesional,Presencial,3,4,36600,61,1,0.46,Medio
+Ventas,Profesional,Híbrido,4,7,37900,15,0,0.446,Medio
+Manufactura,Coordinación,Presencial,4,7,42300,9,0,0.379,Medio
+Recursos Humanos,Profesional,Híbrido,3,9,38200,46,0,0.597,Medio
+Tecnología,Operativo,Presencial,3,22,22200,10,1,0.722,Alto
+Manufactura,Profesional,Híbrido,4,8,28980,53,1,0.336,Medio
+Operaciones,Operativo,Presencial,3,14,24400,76,0,0.599,Medio
+Finanzas,Profesional,Presencial,4,8,22140,16,0,0.367,Medio
+Manufactura,Operativo,Híbrido,4,15,25920,17,0,0.505,Medio
+Servicio a Cliente,Profesional,Presencial,3,14,30000,75,0,0.676,Alto
+Manufactura,Coordinación,Presencial,3,6,40860,38,0,0.655,Alto
+Operaciones,Operativo,Presencial,4,4,29900,68,0,0.361,Medio
+Logística,Profesional,Híbrido,4,4,40400,30,0,0.334,Medio
+Operaciones,Coordinación,Presencial,3,9,35800,32,1,0.61,Alto
+Operaciones,Operativo,Presencial,4,13,24100,37,0,0.389,Medio
+Tecnología,Profesional,Presencial,4,4,41500,106,0,0.332,Medio
+Logística,Profesional,Híbrido,4,4,34968,65,0,0.298,Bajo
+Operaciones,Operativo,Híbrido,4,16,28800,20,0,0.36,Medio
+Manufactura,Coordinación,Presencial,3,6,37800,42,0,0.576,Medio
+Recursos Humanos,Profesional,Presencial,5,2,23000,28,0,0.186,Bajo
+Servicio a Cliente,Profesional,Híbrido,4,12,35910,24,0,0.401,Medio
+Ventas,Operativo,Presencial,3,17,19890,52,0,0.571,Medio
+Operaciones,Operativo,Presencial,4,7,13050,45,0,0.326,Medio
+Operaciones,Operativo,Presencial,4,10,22800,16,0,0.384,Medio
+Manufactura,Gerencia,Remoto,4,6,58500,37,0,0.354,Medio
+Operaciones,Gerencia,Híbrido,3,9,44550,23,0,0.625,Alto
+Finanzas,Coordinación,Presencial,4,8,55170,50,0,0.355,Medio
+Operaciones,Operativo,Presencial,3,7,17100,23,0,0.59,Medio
+Ventas,Profesional,Presencial,4,6,36000,32,1,0.418,Medio
+Finanzas,Coordinación,Presencial,4,10,34920,25,0,0.383,Medio
+Tecnología,Profesional,Remoto,3,6,34600,7,0,0.533,Medio
+Operaciones,Operativo,Presencial,3,21,26800,103,0,0.632,Alto
+Recursos Humanos,Gerencia,Híbrido,3,11,43830,37,0,0.627,Alto
+Finanzas,Operativo,Remoto,4,13,44700,105,0,0.485,Medio
+Finanzas,Operativo,Presencial,3,18,21700,38,0,0.733,Alto
+Operaciones,Gerencia,Presencial,4,9,55700,59,0,0.355,Medio
+Operaciones,Profesional,Presencial,3,13,36720,21,0,0.654,Alto
+Servicio a Cliente,Operativo,Híbrido,5,7,31410,22,0,0.223,Bajo
+Ventas,Profesional,Presencial,3,8,39762,35,0,0.601,Alto
+Manufactura,Dirección,Presencial,5,16,64500,104,1,0.182,Bajo
+Ventas,Operativo,Presencial,3,9,25000,16,0,0.689,Alto
+Tecnología,Coordinación,Presencial,4,9,33900,5,0,0.394,Medio
+Servicio a Cliente,Operativo,Presencial,4,12,28530,74,0,0.421,Medio
+Manufactura,Operativo,Presencial,3,21,15900,61,1,0.593,Medio
+Servicio a Cliente,Profesional,Híbrido,3,10,27360,26,0,0.689,Alto
+Operaciones,Profesional,Remoto,4,7,39900,132,0,0.209,Bajo
+Tecnología,Operativo,Remoto,3,17,28620,136,1,0.64,Alto
+Tecnología,Profesional,Presencial,3,8,29430,6,0,0.623,Alto
+Operaciones,Profesional,Presencial,4,7,44100,21,0,0.369,Medio
+Operaciones,Profesional,Presencial,4,8,39900,35,0,0.435,Medio
+Ventas,Coordinación,Presencial,4,7,51100,49,0,0.346,Medio
+Servicio a Cliente,Coordinación,Remoto,3,8,35640,44,0,0.662,Alto
+Tecnología,Profesional,Híbrido,5,8,41310,37,0,0.222,Bajo
+Servicio a Cliente,Profesional,Presencial,3,6,29800,14,0,0.671,Alto
+Recursos Humanos,Profesional,Híbrido,3,7,42120,53,0,0.576,Medio
+Ventas,Profesional,Presencial,3,9,43740,55,0,0.515,Medio
+Recursos Humanos,Operativo,Híbrido,5,16,29200,70,0,0.241,Bajo
+Operaciones,Operativo,Presencial,3,17,26730,12,0,0.687,Alto
+Operaciones,Operativo,Remoto,4,17,9000,31,1,0.419,Medio
+Logística,Operativo,Remoto,3,17,20700,25,0,0.736,Alto
+Recursos Humanos,Gerencia,Presencial,4,5,63200,12,0,0.304,Medio
+Manufactura,Profesional,Híbrido,3,6,40900,30,0,0.663,Alto
+Tecnología,Profesional,Presencial,3,3,27400,15,0,0.645,Alto
+Tecnología,Profesional,Híbrido,4,7,32700,10,0,0.372,Medio
+Logística,Profesional,Presencial,4,10,19440,62,0,0.41,Medio
+Tecnología,Profesional,Remoto,4,8,37600,26,0,0.368,Medio
+Ventas,Profesional,Remoto,3,5,23600,20,0,0.58,Medio
+Manufactura,Profesional,Presencial,2,10,44500,82,0,0.831,Alto
+Ventas,Operativo,Presencial,3,12,32700,57,0,0.743,Alto
+Tecnología,Profesional,Híbrido,4,6,31300,4,0,0.369,Medio
+Logística,Profesional,Presencial,4,5,39300,49,0,0.394,Medio
+Ventas,Coordinación,Presencial,3,5,45900,49,0,0.565,Medio
+Manufactura,Dirección,Híbrido,4,9,62820,29,0,0.389,Medio
+Manufactura,Coordinación,Híbrido,4,6,39400,29,1,0.283,Bajo
+Finanzas,Profesional,Híbrido,4,13,38100,8,0,0.428,Medio
+Logística,Operativo,Presencial,4,11,17100,131,0,0.281,Bajo
+Operaciones,Profesional,Presencial,4,8,24400,30,0,0.429,Medio
+Operaciones,Coordinación,Presencial,3,7,46400,47,0,0.585,Medio
+Tecnología,Gerencia,Híbrido,4,10,50580,32,0,0.316,Medio
+Operaciones,Coordinación,Presencial,4,8,47500,20,0,0.38,Medio
+Logística,Operativo,Presencial,4,9,22000,65,0,0.264,Bajo
+Manufactura,Profesional,Remoto,4,5,47200,41,0,0.335,Medio
+Operaciones,Gerencia,Remoto,3,10,52560,31,0,0.63,Alto
+Servicio a Cliente,Profesional,Presencial,4,12,37500,47,0,0.309,Medio
+Operaciones,Profesional,Híbrido,4,9,33030,34,0,0.44,Medio
+Manufactura,Profesional,Presencial,4,7,45000,110,0,0.286,Bajo
+Operaciones,Profesional,Híbrido,4,8,36270,64,0,0.479,Medio
+Operaciones,Operativo,Presencial,3,13,28000,52,0,0.618,Alto
+Operaciones,Operativo,Presencial,5,14,27800,9,0,0.277,Bajo
+Operaciones,Coordinación,Remoto,3,9,36500,54,0,0.588,Medio
+Operaciones,Gerencia,Híbrido,4,10,47700,53,0,0.438,Medio
+Operaciones,Coordinación,Presencial,4,7,45200,15,0,0.375,Medio
+Tecnología,Operativo,Remoto,5,15,22200,8,0,0.223,Bajo
+Finanzas,Operativo,Presencial,3,17,26370,62,0,0.639,Alto
+Ventas,Operativo,Presencial,5,14,26100,67,0,0.229,Bajo
+Manufactura,Coordinación,Presencial,5,13,49500,22,0,0.271,Bajo
+Ventas,Profesional,Híbrido,4,9,25850,21,0,0.448,Medio
+Logística,Gerencia,Híbrido,4,2,57700,40,0,0.256,Bajo
+Logística,Operativo,Presencial,5,15,16100,26,0,0.207,Bajo
+Operaciones,Profesional,Híbrido,3,6,36700,8,0,0.61,Alto
+Operaciones,Coordinación,Híbrido,5,3,34400,15,0,0.205,Bajo
+Manufactura,Operativo,Presencial,5,7,24480,46,0,0.157,Bajo
+Manufactura,Gerencia,Presencial,4,6,47900,16,0,0.299,Bajo
+Tecnología,Profesional,Presencial,4,7,34800,70,0,0.387,Medio
+Ventas,Operativo,Híbrido,4,15,30700,52,0,0.395,Medio
+Operaciones,Operativo,Híbrido,4,10,26500,47,0,0.43,Medio
+Manufactura,Gerencia,Presencial,4,11,43110,40,0,0.382,Medio
+Ventas,Profesional,Presencial,2,4,27720,19,0,0.871,Alto
+Operaciones,Coordinación,Híbrido,5,10,38600,57,0,0.17,Bajo
+Logística,Coordinación,Presencial,4,14,32130,19,0,0.347,Medio
+Operaciones,Profesional,Híbrido,4,7,34200,73,0,0.25,Bajo
+Servicio a Cliente,Coordinación,Presencial,3,7,47520,99,1,0.608,Alto
+Operaciones,Gerencia,Presencial,4,8,60500,41,0,0.367,Medio
+Logística,Operativo,Presencial,4,12,30700,90,0,0.333,Medio
+Logística,Coordinación,Remoto,3,6,41040,15,0,0.605,Alto
+Servicio a Cliente,Operativo,Presencial,4,13,21330,52,0,0.303,Medio
+Recursos Humanos,Operativo,Presencial,4,16,18200,36,0,0.488,Medio
+Recursos Humanos,Profesional,Presencial,5,8,30780,63,0,0.118,Bajo
+Tecnología,Coordinación,Híbrido,4,9,37300,5,0,0.473,Medio
+Recursos Humanos,Operativo,Híbrido,4,15,20600,60,0,0.38,Medio
+Operaciones,Profesional,Híbrido,4,4,31950,21,0,0.337,Medio
+Tecnología,Profesional,Híbrido,4,4,35000,37,0,0.324,Medio
+Ventas,Operativo,Presencial,3,17,42480,129,1,0.582,Medio
+Logística,Coordinación,Presencial,4,6,35460,54,0,0.324,Medio
+Ventas,Gerencia,Presencial,4,10,57500,49,1,0.449,Medio
+Ventas,Operativo,Presencial,4,11,16500,46,0,0.433,Medio
+Tecnología,Operativo,Híbrido,3,11,24200,78,1,0.646,Alto
+Manufactura,Gerencia,Híbrido,4,11,51120,64,0,0.363,Medio
+Operaciones,Operativo,Remoto,4,17,27090,46,0,0.415,Medio
+Ventas,Operativo,Híbrido,4,13,22200,42,0,0.383,Medio
+Ventas,Gerencia,Híbrido,3,14,56700,40,0,0.78,Alto
+Manufactura,Gerencia,Remoto,4,7,51606,34,0,0.361,Medio
+Manufactura,Profesional,Presencial,3,10,23490,12,0,0.63,Alto
+Manufactura,Profesional,Presencial,4,8,32500,53,0,0.338,Medio
+Manufactura,Gerencia,Híbrido,4,7,54700,23,0,0.373,Medio
+Manufactura,Profesional,Híbrido,4,6,35800,31,0,0.346,Medio
+Finanzas,Profesional,Remoto,5,9,36360,67,0,0.121,Bajo
+Manufactura,Coordinación,Híbrido,5,4,45200,35,0,0.157,Bajo
+Servicio a Cliente,Profesional,Remoto,4,10,30600,33,0,0.448,Medio
+Servicio a Cliente,Profesional,Presencial,4,3,25500,41,1,0.377,Medio
+Ventas,Operativo,Híbrido,5,17,27500,28,0,0.223,Bajo
+Manufactura,Profesional,Presencial,3,5,35600,128,1,0.628,Alto
+Tecnología,Profesional,Presencial,4,10,43700,116,0,0.241,Bajo
+Logística,Operativo,Presencial,3,14,36000,114,1,0.568,Medio
+Tecnología,Profesional,Híbrido,3,8,34900,46,0,0.66,Alto
+Recursos Humanos,Coordinación,Presencial,3,6,39900,22,0,0.67,Alto
+Tecnología,Profesional,Presencial,4,6,37000,69,0,0.311,Medio
+Tecnología,Operativo,Híbrido,4,13,23760,28,0,0.474,Medio
+Manufactura,Operativo,Presencial,4,14,24400,73,0,0.514,Medio
+Finanzas,Operativo,Presencial,2,12,20600,21,0,0.897,Alto
+Manufactura,Coordinación,Híbrido,4,16,50600,49,0,0.419,Medio
+Finanzas,Profesional,Remoto,5,7,40600,80,0,0.11,Bajo
+Logística,Operativo,Híbrido,4,20,22300,30,0,0.454,Medio
+Operaciones,Coordinación,Presencial,4,8,32760,30,0,0.361,Medio
+Tecnología,Operativo,Híbrido,4,7,26100,9,0,0.369,Medio
+Operaciones,Operativo,Remoto,3,9,17370,21,0,0.609,Alto
+Finanzas,Coordinación,Presencial,4,8,43470,45,0,0.353,Medio
+Operaciones,Profesional,Presencial,3,5,33480,51,0,0.63,Alto
+Servicio a Cliente,Coordinación,Presencial,5,9,32580,56,0,0.21,Bajo
+Operaciones,Coordinación,Híbrido,4,10,41220,6,0,0.334,Medio
+Servicio a Cliente,Gerencia,Remoto,4,8,60300,28,0,0.31,Medio
+Recursos Humanos,Operativo,Presencial,3,11,24570,10,1,0.709,Alto
+Tecnología,Coordinación,Presencial,4,9,47700,44,0,0.364,Medio
+Recursos Humanos,Profesional,Presencial,3,6,20250,8,1,0.599,Medio
+Recursos Humanos,Operativo,Híbrido,3,17,31300,14,0,0.75,Alto
+Servicio a Cliente,Gerencia,Remoto,4,4,61300,63,0,0.387,Medio
+Manufactura,Profesional,Híbrido,4,7,25020,23,0,0.354,Medio
+Tecnología,Gerencia,Remoto,2,10,55300,90,0,0.724,Alto
+Operaciones,Profesional,Presencial,5,6,38000,57,0,0.151,Bajo
+Tecnología,Profesional,Híbrido,4,9,39400,30,0,0.373,Medio
+Operaciones,Operativo,Remoto,4,11,20880,70,0,0.338,Medio
+Tecnología,Gerencia,Híbrido,4,3,62400,32,0,0.41,Medio
+Tecnología,Profesional,Remoto,4,14,26000,61,0,0.374,Medio
+Ventas,Operativo,Presencial,3,16,15840,20,0,0.731,Alto
+Ventas,Operativo,Presencial,3,11,13900,73,0,0.57,Medio
+Recursos Humanos,Coordinación,Presencial,4,7,36000,8,0,0.376,Medio
+Recursos Humanos,Operativo,Remoto,5,8,32700,14,0,0.184,Bajo
+Ventas,Profesional,Presencial,4,9,42390,16,0,0.465,Medio
+Tecnología,Profesional,Híbrido,4,8,32760,22,0,0.443,Medio
+Servicio a Cliente,Operativo,Presencial,4,15,20022,47,0,0.321,Medio
+Operaciones,Profesional,Híbrido,4,7,34300,37,0,0.42,Medio
+Operaciones,Operativo,Híbrido,4,17,28600,61,1,0.401,Medio
+Operaciones,Gerencia,Presencial,3,13,50300,81,1,0.603,Alto
+Tecnología,Coordinación,Presencial,4,6,37710,7,0,0.37,Medio
+Ventas,Operativo,Híbrido,4,15,31950,87,0,0.435,Medio
+Recursos Humanos,Profesional,Remoto,4,5,26190,31,0,0.332,Medio
+Finanzas,Profesional,Presencial,4,7,34600,113,0,0.278,Bajo
+Manufactura,Gerencia,Presencial,4,10,51300,20,0,0.476,Medio
+Logística,Operativo,Remoto,3,17,24900,5,0,0.692,Alto
+Recursos Humanos,Profesional,Presencial,4,8,29520,57,0,0.267,Bajo
+Manufactura,Gerencia,Presencial,4,7,53010,55,0,0.275,Bajo
+Manufactura,Operativo,Remoto,4,13,24570,14,0,0.413,Medio
+Manufactura,Profesional,Híbrido,4,11,41760,15,0,0.561,Medio
+Operaciones,Operativo,Presencial,4,17,22680,65,0,0.393,Medio
+Operaciones,Profesional,Remoto,4,3,35900,48,0,0.377,Medio
+Servicio a Cliente,Operativo,Híbrido,4,18,30150,29,0,0.521,Medio
+Ventas,Gerencia,Presencial,4,6,55000,52,0,0.337,Medio
+Ventas,Profesional,Presencial,4,10,28100,45,0,0.433,Medio
+Finanzas,Operativo,Remoto,4,15,25300,17,0,0.427,Medio
+Tecnología,Coordinación,Híbrido,3,12,54500,68,0,0.611,Alto
+Servicio a Cliente,Coordinación,Híbrido,4,11,44820,59,0,0.364,Medio
+Recursos Humanos,Profesional,Presencial,4,9,31590,37,0,0.361,Medio
+Ventas,Coordinación,Presencial,4,7,35280,65,0,0.392,Medio
+Manufactura,Operativo,Híbrido,5,14,28100,122,0,0.148,Bajo
+Servicio a Cliente,Profesional,Presencial,3,8,42100,15,0,0.693,Alto
+Finanzas,Operativo,Híbrido,4,9,15210,30,0,0.357,Medio
+Servicio a Cliente,Operativo,Presencial,5,13,20610,31,0,0.194,Bajo
+Operaciones,Gerencia,Presencial,4,10,56600,64,0,0.29,Bajo
+Logística,Coordinación,Presencial,4,8,41800,22,0,0.527,Medio
+Tecnología,Operativo,Híbrido,3,16,27200,61,0,0.633,Alto
+Operaciones,Operativo,Presencial,4,9,26700,24,0,0.446,Medio
+Tecnología,Gerencia,Presencial,4,4,59200,14,0,0.435,Medio
+Finanzas,Operativo,Híbrido,4,12,18900,39,0,0.528,Medio
+Operaciones,Operativo,Híbrido,3,15,12780,24,0,0.652,Alto
+Ventas,Operativo,Remoto,4,10,23850,42,1,0.359,Medio
+Logística,Operativo,Presencial,3,18,22200,49,1,0.657,Alto
+Manufactura,Operativo,Presencial,4,8,34400,8,0,0.537,Medio
+Ventas,Gerencia,Remoto,4,2,61650,26,0,0.335,Medio
+Ventas,Operativo,Presencial,4,9,36700,39,0,0.362,Medio
+Manufactura,Profesional,Híbrido,3,10,28170,65,0,0.653,Alto
+Servicio a Cliente,Coordinación,Presencial,3,11,51100,60,0,0.608,Alto
+Recursos Humanos,Profesional,Remoto,4,7,36000,18,0,0.297,Bajo
+Operaciones,Coordinación,Remoto,4,13,51000,32,0,0.412,Medio
+Servicio a Cliente,Profesional,Presencial,4,10,34200,51,0,0.431,Medio
+Logística,Profesional,Presencial,4,9,38790,31,0,0.372,Medio
+Manufactura,Profesional,Presencial,4,5,31410,20,0,0.279,Bajo
+Logística,Coordinación,Presencial,3,8,47300,35,1,0.606,Alto
+Operaciones,Profesional,Presencial,4,7,24210,48,0,0.402,Medio
+Servicio a Cliente,Coordinación,Presencial,4,10,44640,17,0,0.326,Medio
+Tecnología,Operativo,Híbrido,4,20,23900,55,0,0.429,Medio
+Tecnología,Profesional,Presencial,4,9,34740,41,0,0.433,Medio
+Operaciones,Coordinación,Presencial,5,9,44100,57,0,0.215,Bajo
+Logística,Operativo,Remoto,4,15,23130,35,0,0.407,Medio
+Operaciones,Coordinación,Presencial,5,3,49700,110,0,0.153,Bajo
+Manufactura,Operativo,Remoto,3,14,26820,47,0,0.761,Alto
+Operaciones,Operativo,Híbrido,3,18,22140,61,0,0.646,Alto
+Recursos Humanos,Coordinación,Presencial,3,10,34830,55,0,0.594,Medio
+Operaciones,Operativo,Híbrido,5,16,25110,32,0,0.27,Bajo
+Servicio a Cliente,Profesional,Remoto,4,7,27990,44,1,0.409,Medio
+Tecnología,Operativo,Híbrido,4,16,14490,23,0,0.348,Medio
+Operaciones,Gerencia,Presencial,4,6,49140,105,0,0.286,Bajo
+Operaciones,Profesional,Presencial,5,9,34200,51,0,0.167,Bajo
+Operaciones,Profesional,Presencial,4,8,34300,19,0,0.448,Medio
+Tecnología,Coordinación,Presencial,4,6,32580,89,0,0.359,Medio
+Recursos Humanos,Profesional,Presencial,4,6,29880,33,0,0.274,Bajo
+Manufactura,Gerencia,Remoto,4,7,66000,67,0,0.411,Medio
+Logística,Coordinación,Híbrido,5,7,42700,8,0,0.187,Bajo
+Operaciones,Profesional,Híbrido,4,10,36600,79,0,0.332,Medio
+Recursos Humanos,Gerencia,Híbrido,5,5,58050,49,0,0.158,Bajo
+Servicio a Cliente,Profesional,Presencial,4,9,35640,18,0,0.458,Medio
+Recursos Humanos,Operativo,Presencial,3,19,28170,49,0,0.79,Alto
+Finanzas,Operativo,Híbrido,4,21,9720,98,0,0.46,Medio
+Logística,Profesional,Presencial,4,10,40860,23,0,0.389,Medio
+Operaciones,Operativo,Presencial,5,11,27900,23,0,0.245,Bajo
+Manufactura,Profesional,Presencial,3,8,45180,32,0,0.608,Alto
+Operaciones,Operativo,Presencial,3,15,20100,39,0,0.642,Alto
+Ventas,Profesional,Presencial,4,7,23940,70,0,0.31,Medio
+Finanzas,Operativo,Presencial,4,14,22770,51,0,0.458,Medio
+Tecnología,Coordinación,Remoto,4,7,44800,32,0,0.358,Medio
+Logística,Operativo,Híbrido,4,12,28900,45,0,0.376,Medio
+Operaciones,Operativo,Remoto,3,13,30960,109,1,0.484,Medio
+Finanzas,Profesional,Remoto,5,8,36100,58,0,0.159,Bajo
+Operaciones,Profesional,Híbrido,4,5,30690,34,0,0.332,Medio
+Manufactura,Profesional,Presencial,4,6,34650,31,0,0.345,Medio
+Finanzas,Profesional,Presencial,3,10,34400,44,1,0.605,Alto
+Servicio a Cliente,Operativo,Presencial,4,11,21690,70,0,0.339,Medio
+Tecnología,Coordinación,Híbrido,4,4,46890,20,0,0.421,Medio
+Operaciones,Profesional,Híbrido,3,8,44400,63,0,0.498,Medio
+Tecnología,Operativo,Híbrido,3,15,27900,34,0,0.651,Alto
+Operaciones,Coordinación,Presencial,4,13,41130,38,1,0.399,Medio
+Logística,Profesional,Presencial,5,9,25740,166,0,0.141,Bajo
+Finanzas,Profesional,Presencial,4,11,35800,59,0,0.358,Medio
+Operaciones,Profesional,Presencial,4,8,30600,25,0,0.364,Medio
+Operaciones,Profesional,Remoto,3,4,31860,49,0,0.623,Alto
+Operaciones,Profesional,Presencial,4,8,29880,72,0,0.39,Medio
+Servicio a Cliente,Operativo,Remoto,4,17,25500,59,0,0.401,Medio
+Ventas,Operativo,Híbrido,4,11,15210,4,0,0.4,Medio
+Recursos Humanos,Dirección,Presencial,4,8,60900,36,0,0.373,Medio
+Tecnología,Profesional,Presencial,4,6,43600,51,0,0.404,Medio
+Tecnología,Profesional,Presencial,4,8,27270,48,0,0.34,Medio
+Operaciones,Operativo,Híbrido,4,12,21780,26,0,0.319,Medio
+Servicio a Cliente,Coordinación,Híbrido,4,11,48060,60,0,0.296,Bajo
+Manufactura,Operativo,Presencial,3,16,28800,79,1,0.687,Alto
+Tecnología,Operativo,Presencial,4,17,25290,8,0,0.454,Medio
+Finanzas,Operativo,Presencial,3,10,25100,7,0,0.636,Alto
+Tecnología,Coordinación,Presencial,4,10,46350,49,1,0.298,Bajo
+Servicio a Cliente,Profesional,Híbrido,4,8,45100,63,0,0.337,Medio
+Operaciones,Operativo,Híbrido,4,10,26600,23,0,0.455,Medio
+Ventas,Operativo,Presencial,3,13,10980,4,0,0.654,Alto
+Ventas,Profesional,Híbrido,4,3,29250,37,0,0.313,Medio
+Ventas,Profesional,Presencial,3,9,36360,49,0,0.665,Alto
+Operaciones,Profesional,Híbrido,5,5,31600,30,0,0.205,Bajo
+Operaciones,Operativo,Híbrido,4,18,32400,73,0,0.4,Medio
+Manufactura,Coordinación,Híbrido,4,8,46700,46,0,0.286,Bajo
+Manufactura,Gerencia,Presencial,4,7,57500,21,0,0.453,Medio
+Ventas,Profesional,Híbrido,4,7,41800,23,0,0.365,Medio
+Tecnología,Operativo,Híbrido,4,11,22184,37,0,0.371,Medio
+Tecnología,Profesional,Presencial,4,4,36300,28,0,0.405,Medio
+Ventas,Operativo,Presencial,4,16,28700,7,0,0.526,Medio
+Ventas,Operativo,Híbrido,5,10,16100,44,0,0.169,Bajo
+Manufactura,Operativo,Presencial,3,24,22400,24,0,0.782,Alto
+Tecnología,Gerencia,Híbrido,5,8,62200,27,0,0.188,Bajo
+Manufactura,Profesional,Presencial,3,5,35100,15,0,0.593,Medio
+Operaciones,Coordinación,Presencial,3,12,58300,100,0,0.581,Medio
+Ventas,Profesional,Híbrido,4,5,27100,57,0,0.378,Medio
+Ventas,Profesional,Presencial,4,8,29100,116,0,0.279,Bajo
+Manufactura,Operativo,Presencial,4,12,29000,30,0,0.467,Medio
+Tecnología,Profesional,Presencial,4,6,37620,59,0,0.32,Medio
+Tecnología,Operativo,Híbrido,4,12,23800,44,0,0.304,Medio
+Finanzas,Profesional,Presencial,3,8,37400,22,0,0.613,Alto
+Tecnología,Operativo,Híbrido,3,15,28800,29,0,0.657,Alto
+Tecnología,Operativo,Híbrido,3,18,18540,56,1,0.716,Alto
+Manufactura,Profesional,Presencial,3,5,30400,15,0,0.729,Alto
+Recursos Humanos,Operativo,Presencial,3,12,27500,74,0,0.66,Alto
+Tecnología,Operativo,Presencial,3,13,30300,42,0,0.629,Alto
+Ventas,Dirección,Presencial,3,8,63000,67,0,0.584,Medio
+Tecnología,Operativo,Remoto,4,13,24000,49,0,0.307,Medio
+Manufactura,Operativo,Híbrido,4,12,21900,8,0,0.485,Medio
+Ventas,Operativo,Híbrido,4,12,24390,36,0,0.458,Medio
+Finanzas,Operativo,Híbrido,3,9,26300,75,0,0.559,Medio
+Logística,Profesional,Presencial,4,5,29340,41,0,0.324,Medio
+Servicio a Cliente,Operativo,Híbrido,4,16,32200,37,0,0.346,Medio
+Ventas,Profesional,Presencial,4,8,32600,41,0,0.423,Medio
+Ventas,Profesional,Híbrido,3,9,29250,6,0,0.701,Alto
+Recursos Humanos,Operativo,Remoto,2,17,15390,80,1,0.853,Alto
+Manufactura,Gerencia,Presencial,4,6,46710,3,1,0.31,Medio
+Logística,Gerencia,Híbrido,4,6,63200,91,0,0.244,Bajo
+Ventas,Operativo,Presencial,4,14,26200,28,0,0.485,Medio
+Operaciones,Operativo,Remoto,3,21,26010,51,0,0.744,Alto
+Operaciones,Operativo,Presencial,3,14,26600,6,1,0.597,Medio
+Logística,Operativo,Presencial,3,8,34560,63,0,0.569,Medio
+Operaciones,Profesional,Remoto,4,6,32000,56,0,0.391,Medio
+Manufactura,Profesional,Presencial,4,7,24030,54,0,0.396,Medio
+Manufactura,Profesional,Presencial,3,12,25110,5,0,0.654,Alto
+Operaciones,Operativo,Híbrido,4,9,17640,19,0,0.37,Medio
+Manufactura,Operativo,Híbrido,4,17,19400,49,0,0.484,Medio
+Finanzas,Dirección,Presencial,4,8,63990,78,0,0.334,Medio
+Operaciones,Gerencia,Presencial,5,9,64300,17,0,0.201,Bajo
+Logística,Operativo,Presencial,4,16,33000,17,1,0.518,Medio
+Logística,Profesional,Presencial,4,9,35190,47,0,0.428,Medio
+Manufactura,Profesional,Remoto,4,11,48510,157,0,0.218,Bajo
+Operaciones,Profesional,Híbrido,4,7,29610,22,0,0.358,Medio
+Tecnología,Profesional,Híbrido,4,9,25500,28,0,0.366,Medio
+Operaciones,Gerencia,Presencial,3,7,57060,24,0,0.686,Alto
+Manufactura,Operativo,Remoto,3,13,12690,34,1,0.695,Alto
+Servicio a Cliente,Operativo,Presencial,4,6,19980,83,0,0.288,Bajo
+Servicio a Cliente,Dirección,Remoto,4,10,64530,35,0,0.393,Medio
+Recursos Humanos,Operativo,Remoto,3,18,26910,166,0,0.542,Medio
+Manufactura,Operativo,Remoto,4,19,21330,40,0,0.512,Medio
+Finanzas,Coordinación,Presencial,4,7,41900,88,0,0.304,Medio
+Finanzas,Coordinación,Presencial,4,10,46200,29,0,0.54,Medio
+Ventas,Profesional,Híbrido,4,7,36540,12,0,0.373,Medio
+Tecnología,Coordinación,Presencial,4,6,46700,35,0,0.349,Medio
+Operaciones,Profesional,Presencial,4,11,31400,54,0,0.36,Medio
+Manufactura,Operativo,Híbrido,4,15,16400,20,0,0.418,Medio
+Ventas,Profesional,Híbrido,4,3,32700,79,0,0.418,Medio
+Operaciones,Coordinación,Presencial,5,9,48500,25,0,0.241,Bajo
+Operaciones,Coordinación,Presencial,3,10,47700,15,0,0.711,Alto
+Logística,Operativo,Híbrido,3,22,24800,146,0,0.595,Medio
+Servicio a Cliente,Operativo,Presencial,4,22,10600,19,0,0.475,Medio
+Tecnología,Coordinación,Híbrido,4,8,48600,25,0,0.376,Medio
+Logística,Operativo,Híbrido,2,11,18270,60,1,0.838,Alto
+Servicio a Cliente,Operativo,Remoto,4,19,28400,29,0,0.451,Medio
+Operaciones,Coordinación,Híbrido,4,11,41200,16,0,0.405,Medio
+Ventas,Profesional,Híbrido,4,13,26190,23,0,0.404,Medio
+Ventas,Operativo,Remoto,4,9,29400,121,0,0.349,Medio
+Operaciones,Operativo,Presencial,2,15,39600,55,0,0.825,Alto
+Recursos Humanos,Operativo,Híbrido,5,14,27270,63,0,0.182,Bajo
+Ventas,Coordinación,Presencial,3,7,47800,45,0,0.661,Alto
+Ventas,Profesional,Híbrido,4,12,38400,51,0,0.376,Medio
+Operaciones,Operativo,Presencial,4,9,13700,27,1,0.359,Medio
+Operaciones,Operativo,Presencial,3,14,16290,41,0,0.629,Alto
+Logística,Operativo,Híbrido,3,8,9000,5,0,0.611,Alto
+Operaciones,Operativo,Presencial,4,16,36600,71,0,0.317,Medio
+Manufactura,Operativo,Presencial,4,19,30060,27,0,0.532,Medio
+Manufactura,Profesional,Híbrido,4,13,33210,13,0,0.497,Medio
+Ventas,Operativo,Híbrido,4,11,23130,43,0,0.441,Medio
+Tecnología,Operativo,Híbrido,5,20,13590,32,0,0.231,Bajo
+Ventas,Profesional,Híbrido,3,9,35800,70,0,0.571,Medio
+Operaciones,Profesional,Presencial,2,8,46400,36,0,0.804,Alto
+Manufactura,Operativo,Remoto,5,8,24800,22,0,0.225,Bajo
+Logística,Operativo,Presencial,3,19,21200,36,0,0.605,Alto
+Tecnología,Operativo,Presencial,3,21,15030,95,0,0.701,Alto
+Tecnología,Operativo,Presencial,4,21,31050,71,0,0.503,Medio
+Finanzas,Profesional,Híbrido,4,10,32490,55,0,0.426,Medio
+Recursos Humanos,Operativo,Presencial,4,20,14130,73,0,0.404,Medio
+Operaciones,Coordinación,Presencial,5,8,37890,58,0,0.159,Bajo
+Manufactura,Profesional,Híbrido,4,6,24390,18,0,0.284,Bajo
+Tecnología,Operativo,Híbrido,5,9,22590,64,0,0.155,Bajo
+Manufactura,Operativo,Híbrido,3,7,25020,79,0,0.613,Alto
+Logística,Operativo,Presencial,4,20,23700,82,0,0.478,Medio
+Ventas,Operativo,Presencial,4,10,28300,14,1,0.466,Medio
+Recursos Humanos,Profesional,Híbrido,4,10,35600,25,0,0.313,Medio
+Logística,Operativo,Remoto,4,11,30400,22,0,0.392,Medio
+Ventas,Coordinación,Presencial,4,8,44200,29,0,0.444,Medio
+Logística,Profesional,Híbrido,4,11,49140,51,0,0.375,Medio
+Tecnología,Coordinación,Presencial,4,6,43500,42,0,0.34,Medio
+Logística,Coordinación,Presencial,3,7,37350,42,0,0.657,Alto
+Manufactura,Profesional,Presencial,4,9,25470,11,0,0.459,Medio
+Ventas,Gerencia,Híbrido,3,8,50220,24,0,0.619,Alto
+Tecnología,Dirección,Híbrido,3,9,54540,86,0,0.641,Alto
+Operaciones,Operativo,Presencial,5,7,25470,79,0,0.139,Bajo
+Ventas,Operativo,Híbrido,3,13,13100,35,0,0.695,Alto
+Servicio a Cliente,Operativo,Presencial,4,11,26900,64,0,0.421,Medio
+Tecnología,Operativo,Presencial,3,16,17100,48,0,0.639,Alto
+Operaciones,Profesional,Híbrido,5,9,34800,69,0,0.202,Bajo
+Manufactura,Operativo,Presencial,3,9,29600,66,0,0.645,Alto
+Operaciones,Profesional,Remoto,4,5,44550,37,1,0.41,Medio
+Operaciones,Coordinación,Híbrido,3,6,41100,56,0,0.638,Alto
+Servicio a Cliente,Operativo,Híbrido,4,9,24300,50,0,0.344,Medio
+Ventas,Profesional,Híbrido,4,7,28260,38,0,0.415,Medio
+Manufactura,Operativo,Híbrido,3,12,17280,32,0,0.692,Alto
+Tecnología,Coordinación,Presencial,4,8,45700,110,0,0.362,Medio
+Operaciones,Profesional,Híbrido,4,9,40700,38,0,0.441,Medio
+Manufactura,Operativo,Presencial,4,10,22800,61,0,0.34,Medio
+Finanzas,Profesional,Híbrido,3,8,52200,105,0,0.537,Medio
+Tecnología,Operativo,Híbrido,4,14,25200,56,0,0.454,Medio
+Servicio a Cliente,Coordinación,Presencial,3,6,41400,54,1,0.566,Medio
+Tecnología,Profesional,Presencial,3,10,30150,38,0,0.68,Alto
+Ventas,Profesional,Híbrido,4,9,28350,51,0,0.419,Medio
+Recursos Humanos,Profesional,Remoto,4,12,40200,30,0,0.475,Medio
+Logística,Coordinación,Híbrido,5,9,38970,180,0,0.105,Bajo
+Finanzas,Coordinación,Presencial,4,5,37400,11,0,0.358,Medio
+Servicio a Cliente,Profesional,Remoto,4,11,28800,34,0,0.454,Medio
+Recursos Humanos,Coordinación,Híbrido,4,12,51600,56,0,0.309,Medio
+Logística,Profesional,Híbrido,3,7,43800,54,0,0.65,Alto
+Operaciones,Coordinación,Presencial,4,8,54600,30,0,0.528,Medio
+Finanzas,Coordinación,Presencial,3,12,48500,8,0,0.731,Alto
+Ventas,Operativo,Presencial,4,22,23100,13,0,0.49,Medio
+Tecnología,Operativo,Híbrido,3,10,29700,44,1,0.602,Alto
+Tecnología,Operativo,Presencial,3,13,16400,5,0,0.583,Medio
+Servicio a Cliente,Operativo,Híbrido,4,13,14600,59,0,0.435,Medio
+Servicio a Cliente,Operativo,Remoto,5,12,26460,84,0,0.159,Bajo
+Manufactura,Operativo,Híbrido,3,9,17910,66,0,0.563,Medio
+Finanzas,Profesional,Presencial,3,6,33300,75,0,0.538,Medio
+Finanzas,Operativo,Presencial,4,22,21600,6,0,0.497,Medio
+Manufactura,Operativo,Híbrido,3,11,23310,31,0,0.619,Alto
+Operaciones,Profesional,Presencial,5,7,36270,16,0,0.229,Bajo
+Operaciones,Operativo,Presencial,4,13,28400,9,0,0.575,Medio
+Recursos Humanos,Profesional,Presencial,5,8,32670,26,0,0.226,Bajo
+Ventas,Coordinación,Híbrido,5,10,47000,103,0,0.112,Bajo
+Servicio a Cliente,Dirección,Híbrido,4,13,65790,122,0,0.332,Medio
+Ventas,Profesional,Presencial,4,7,31200,18,0,0.363,Medio
+Servicio a Cliente,Operativo,Híbrido,4,14,21240,40,0,0.392,Medio
+Ventas,Operativo,Presencial,3,12,41000,51,0,0.619,Alto
+Recursos Humanos,Gerencia,Presencial,4,10,52650,31,0,0.318,Medio
+Operaciones,Profesional,Remoto,4,7,40700,88,1,0.448,Medio
+Tecnología,Coordinación,Presencial,3,10,37800,27,0,0.624,Alto
+Recursos Humanos,Profesional,Híbrido,4,6,41200,23,1,0.431,Medio
+Servicio a Cliente,Operativo,Presencial,4,10,25560,19,0,0.383,Medio
+Logística,Profesional,Presencial,4,8,40000,31,0,0.439,Medio
+Operaciones,Coordinación,Híbrido,4,6,41760,2,0,0.378,Medio
+Manufactura,Coordinación,Híbrido,4,5,52600,32,1,0.347,Medio
+Operaciones,Operativo,Híbrido,3,19,32500,42,1,0.797,Alto
+Operaciones,Profesional,Remoto,3,3,33930,44,1,0.691,Alto
+Finanzas,Operativo,Híbrido,3,11,20700,16,1,0.632,Alto
+Finanzas,Gerencia,Presencial,4,8,56970,43,0,0.363,Medio
+Recursos Humanos,Operativo,Híbrido,3,13,17550,43,0,0.544,Medio
+Logística,Coordinación,Híbrido,4,5,40044,43,0,0.329,Medio
+Finanzas,Operativo,Híbrido,3,20,23130,67,1,0.781,Alto
+Recursos Humanos,Profesional,Presencial,3,13,21780,15,1,0.717,Alto
+Operaciones,Profesional,Remoto,4,6,40400,32,0,0.347,Medio
+Manufactura,Operativo,Presencial,4,11,15750,7,0,0.473,Medio
+Tecnología,Coordinación,Híbrido,4,14,40500,63,0,0.382,Medio
+Logística,Gerencia,Presencial,4,5,55500,17,0,0.438,Medio
+Operaciones,Coordinación,Híbrido,4,5,48600,74,0,0.306,Medio
+Ventas,Operativo,Presencial,3,12,24400,76,0,0.656,Alto
+Finanzas,Coordinación,Presencial,3,11,46100,34,0,0.631,Alto
+Operaciones,Profesional,Presencial,5,7,35100,33,0,0.168,Bajo
+Ventas,Profesional,Híbrido,3,7,28620,10,0,0.682,Alto
+Logística,Profesional,Presencial,3,5,29234,39,0,0.564,Medio
+Finanzas,Profesional,Híbrido,4,10,43500,67,0,0.347,Medio
+Manufactura,Operativo,Remoto,3,16,12500,47,0,0.637,Alto
+Logística,Profesional,Remoto,5,10,33300,95,0,0.112,Bajo
+Manufactura,Operativo,Presencial,4,13,19350,29,0,0.47,Medio
+Logística,Operativo,Presencial,3,13,26800,29,0,0.64,Alto
+Manufactura,Operativo,Remoto,4,16,15100,18,0,0.582,Medio
+Tecnología,Operativo,Remoto,4,11,26200,137,0,0.281,Bajo
+Ventas,Coordinación,Presencial,3,0,44800,10,0,0.637,Alto
+Manufactura,Profesional,Presencial,3,7,43300,63,0,0.641,Alto
+Logística,Operativo,Presencial,3,16,25290,68,0,0.625,Alto
+Operaciones,Coordinación,Presencial,4,9,36810,66,0,0.336,Medio
+Operaciones,Gerencia,Híbrido,4,8,48600,20,0,0.381,Medio
+Manufactura,Gerencia,Presencial,4,8,56520,34,0,0.302,Medio
+Finanzas,Coordinación,Híbrido,4,12,36360,57,0,0.521,Medio
+Recursos Humanos,Dirección,Presencial,4,9,67600,23,0,0.398,Medio
+Servicio a Cliente,Profesional,Presencial,4,2,35300,30,0,0.386,Medio
+Manufactura,Gerencia,Híbrido,4,11,54800,24,1,0.406,Medio
+Ventas,Gerencia,Híbrido,2,8,66600,41,1,0.853,Alto
+Operaciones,Operativo,Presencial,4,15,22300,39,0,0.402,Medio
+Tecnología,Coordinación,Presencial,3,8,52500,106,0,0.612,Alto
+Servicio a Cliente,Coordinación,Presencial,4,6,43000,58,0,0.324,Medio
+Finanzas,Coordinación,Remoto,4,5,48800,13,0,0.363,Medio
+Tecnología,Gerencia,Remoto,4,8,61900,14,0,0.472,Medio
+Ventas,Operativo,Híbrido,4,9,22400,64,0,0.329,Medio
+Servicio a Cliente,Profesional,Remoto,4,4,35400,39,0,0.322,Medio
+Ventas,Profesional,Híbrido,4,11,34600,132,0,0.29,Bajo
+Operaciones,Coordinación,Presencial,3,13,39600,131,0,0.544,Medio
+Manufactura,Coordinación,Presencial,4,10,46800,18,0,0.398,Medio
+Operaciones,Coordinación,Remoto,4,13,39420,48,0,0.388,Medio
+Manufactura,Coordinación,Híbrido,4,14,31100,14,0,0.352,Medio
+Operaciones,Gerencia,Remoto,4,11,69400,63,0,0.451,Medio
+Ventas,Operativo,Híbrido,4,9,23400,116,0,0.283,Bajo
+Tecnología,Gerencia,Remoto,5,9,50850,43,0,0.137,Bajo
+Manufactura,Operativo,Híbrido,4,8,30690,28,0,0.361,Medio
+Ventas,Profesional,Híbrido,4,10,35500,52,0,0.357,Medio
+Servicio a Cliente,Operativo,Remoto,4,13,22770,73,0,0.426,Medio
+Recursos Humanos,Profesional,Presencial,3,6,29900,73,0,0.614,Alto
+Tecnología,Operativo,Híbrido,3,11,13050,28,0,0.686,Alto
+Manufactura,Operativo,Presencial,5,13,23000,23,0,0.201,Bajo
+Logística,Profesional,Remoto,3,4,38200,46,0,0.555,Medio
+Manufactura,Coordinación,Híbrido,3,7,48200,30,0,0.603,Alto
+Manufactura,Operativo,Presencial,3,15,21690,88,1,0.666,Alto
+Logística,Profesional,Presencial,3,5,35400,29,0,0.719,Alto
+Ventas,Operativo,Presencial,3,16,13800,41,0,0.644,Alto
+Finanzas,Operativo,Presencial,3,12,28100,51,0,0.61,Alto
+Tecnología,Operativo,Presencial,4,9,24500,11,0,0.536,Medio
+Tecnología,Profesional,Remoto,4,14,42300,25,0,0.422,Medio
+Manufactura,Coordinación,Híbrido,4,8,50800,128,0,0.281,Bajo
+Manufactura,Profesional,Remoto,3,4,28350,71,1,0.67,Alto
+Manufactura,Coordinación,Presencial,4,7,41400,29,0,0.433,Medio
+Operaciones,Profesional,Presencial,4,15,34900,64,0,0.315,Medio
+Logística,Coordinación,Remoto,4,8,51500,87,0,0.318,Medio
+Manufactura,Gerencia,Híbrido,5,7,51840,33,0,0.134,Bajo
+Tecnología,Operativo,Presencial,4,16,16650,68,0,0.378,Medio
+Recursos Humanos,Operativo,Remoto,3,18,14400,62,0,0.64,Alto
+Recursos Humanos,Operativo,Presencial,4,15,22680,14,0,0.506,Medio
+Ventas,Profesional,Presencial,4,3,43800,33,0,0.397,Medio
+Ventas,Profesional,Híbrido,4,9,35370,108,0,0.366,Medio
+Servicio a Cliente,Operativo,Híbrido,4,14,33500,125,0,0.318,Medio
+Finanzas,Gerencia,Híbrido,4,7,58770,71,0,0.402,Medio
+Logística,Gerencia,Presencial,3,8,52830,24,1,0.621,Alto
+Logística,Operativo,Presencial,3,19,18300,4,0,0.764,Alto
+Recursos Humanos,Operativo,Presencial,3,13,22590,21,1,0.713,Alto
+Operaciones,Operativo,Presencial,3,19,27720,12,0,0.702,Alto
+Tecnología,Operativo,Presencial,3,8,31300,113,0,0.514,Medio
+Operaciones,Coordinación,Híbrido,4,8,49800,7,0,0.394,Medio
+Tecnología,Profesional,Remoto,5,11,31900,14,0,0.155,Bajo
+Servicio a Cliente,Operativo,Remoto,4,11,21420,45,0,0.437,Medio
+Ventas,Profesional,Híbrido,3,5,35000,39,0,0.491,Medio
+Ventas,Operativo,Presencial,4,12,25756,104,0,0.388,Medio
+Operaciones,Profesional,Híbrido,4,2,43700,59,0,0.363,Medio
+Servicio a Cliente,Profesional,Remoto,4,12,19350,35,0,0.379,Medio
+Operaciones,Profesional,Presencial,4,6,34380,89,1,0.291,Bajo
+Operaciones,Profesional,Presencial,3,6,31320,28,1,0.659,Alto
+Manufactura,Coordinación,Presencial,4,7,37530,110,0,0.282,Bajo
+Operaciones,Operativo,Híbrido,3,14,27900,19,0,0.724,Alto
+Ventas,Coordinación,Remoto,4,8,38160,38,0,0.356,Medio
+Ventas,Operativo,Presencial,3,5,18990,5,0,0.665,Alto
+Manufactura,Operativo,Híbrido,4,16,33660,73,0,0.537,Medio
+Operaciones,Coordinación,Híbrido,5,8,53000,44,0,0.173,Bajo
+Operaciones,Profesional,Remoto,4,4,38160,110,0,0.326,Medio
+Ventas,Operativo,Presencial,4,13,24030,32,0,0.322,Medio
+Operaciones,Profesional,Híbrido,3,9,30150,10,0,0.628,Alto
+Finanzas,Coordinación,Remoto,4,8,59400,54,0,0.428,Medio
+Manufactura,Gerencia,Remoto,5,6,55710,25,0,0.135,Bajo
+Manufactura,Profesional,Presencial,4,11,32500,66,1,0.349,Medio
+Ventas,Operativo,Presencial,3,10,13950,19,0,0.617,Alto
+Ventas,Profesional,Remoto,5,7,37620,97,0,0.175,Bajo
+Operaciones,Operativo,Remoto,4,21,22050,41,1,0.529,Medio
+Operaciones,Operativo,Presencial,4,8,14400,35,0,0.344,Medio
+Logística,Profesional,Presencial,4,11,36720,93,0,0.326,Medio
+Operaciones,Coordinación,Presencial,4,7,46700,74,0,0.467,Medio
+Ventas,Operativo,Híbrido,5,13,27200,22,0,0.203,Bajo
+Ventas,Coordinación,Presencial,5,12,45810,73,0,0.173,Bajo
+Manufactura,Profesional,Presencial,4,4,29880,63,0,0.297,Bajo
+Ventas,Coordinación,Híbrido,3,4,50400,36,0,0.647,Alto
+Recursos Humanos,Operativo,Presencial,5,19,20790,69,0,0.157,Bajo
+Logística,Operativo,Remoto,4,12,22320,97,0,0.322,Medio
+Manufactura,Operativo,Presencial,5,13,19350,37,0,0.243,Bajo
+Manufactura,Operativo,Presencial,4,16,28350,37,0,0.417,Medio
+Manufactura,Operativo,Remoto,4,19,22900,36,0,0.44,Medio
+Ventas,Operativo,Presencial,4,22,30268,21,0,0.487,Medio
+Finanzas,Operativo,Presencial,2,22,33276,37,0,0.923,Alto
+Manufactura,Operativo,Presencial,3,20,20100,34,0,0.748,Alto
+Manufactura,Gerencia,Híbrido,4,10,35910,32,0,0.377,Medio
+Servicio a Cliente,Coordinación,Híbrido,4,5,47430,32,0,0.344,Medio
+Operaciones,Operativo,Remoto,5,15,19440,14,0,0.169,Bajo
+Ventas,Gerencia,Remoto,4,9,48960,79,0,0.332,Medio
+Finanzas,Operativo,Presencial,4,12,18540,25,0,0.389,Medio
+Operaciones,Profesional,Presencial,4,7,32490,101,0,0.355,Medio
+Operaciones,Coordinación,Híbrido,5,8,48150,17,0,0.241,Bajo
+Operaciones,Profesional,Remoto,3,9,36180,116,0,0.599,Medio
+Servicio a Cliente,Operativo,Presencial,2,10,28890,30,1,0.854,Alto
+Operaciones,Operativo,Presencial,2,17,29300,73,1,0.82,Alto
+Operaciones,Profesional,Presencial,4,7,30690,43,0,0.412,Medio
+Operaciones,Profesional,Remoto,5,4,32200,13,0,0.164,Bajo
+Operaciones,Profesional,Presencial,3,10,34200,13,0,0.636,Alto
+Tecnología,Profesional,Híbrido,4,10,40000,23,0,0.465,Medio
+Manufactura,Operativo,Presencial,3,14,27180,28,0,0.716,Alto
+Tecnología,Profesional,Híbrido,3,9,34100,38,0,0.603,Alto
+Tecnología,Operativo,Presencial,4,10,23670,50,0,0.351,Medio
+Logística,Coordinación,Híbrido,4,7,45000,34,0,0.288,Bajo
+Operaciones,Coordinación,Presencial,4,8,44900,48,0,0.283,Bajo
+Logística,Profesional,Presencial,4,7,26640,54,0,0.474,Medio
+Tecnología,Coordinación,Presencial,4,9,37440,33,0,0.369,Medio
+Operaciones,Operativo,Híbrido,4,15,24300,62,0,0.456,Medio
+Recursos Humanos,Operativo,Híbrido,3,11,27180,72,0,0.654,Alto
+Logística,Profesional,Presencial,4,8,44000,55,0,0.417,Medio
+Manufactura,Profesional,Presencial,4,9,28400,57,0,0.34,Medio
+Servicio a Cliente,Coordinación,Presencial,4,5,39060,45,0,0.398,Medio
+Ventas,Gerencia,Presencial,3,5,51840,84,0,0.533,Medio
+Tecnología,Operativo,Híbrido,4,13,26550,39,0,0.388,Medio
+Servicio a Cliente,Operativo,Presencial,4,13,20900,23,0,0.477,Medio
+Manufactura,Profesional,Híbrido,4,10,29880,40,1,0.44,Medio
+Logística,Operativo,Híbrido,3,13,13590,13,0,0.647,Alto
+Manufactura,Operativo,Remoto,5,10,23760,11,0,0.193,Bajo
+Recursos Humanos,Gerencia,Híbrido,3,7,58300,72,0,0.567,Medio
+Tecnología,Coordinación,Presencial,4,11,45700,102,0,0.395,Medio
+Manufactura,Gerencia,Presencial,4,7,55800,30,0,0.442,Medio
+Ventas,Operativo,Presencial,4,19,33000,73,1,0.563,Medio
+Manufactura,Operativo,Presencial,4,16,17200,6,0,0.441,Medio
+Operaciones,Profesional,Presencial,3,10,31400,55,0,0.592,Medio
+Operaciones,Gerencia,Remoto,4,12,65300,39,0,0.406,Medio
+Manufactura,Operativo,Presencial,4,19,28500,113,0,0.365,Medio
+Operaciones,Operativo,Híbrido,4,14,25740,35,0,0.4,Medio
+Operaciones,Operativo,Presencial,3,17,26100,16,0,0.683,Alto
+Finanzas,Coordinación,Presencial,4,3,45200,10,0,0.281,Bajo
+Finanzas,Coordinación,Presencial,4,8,40230,40,0,0.43,Medio
+Finanzas,Profesional,Presencial,4,5,36900,45,0,0.397,Medio
+Manufactura,Operativo,Presencial,4,10,28350,33,0,0.302,Medio
+Logística,Coordinación,Remoto,4,6,54800,74,0,0.253,Bajo
+Tecnología,Profesional,Híbrido,4,8,28080,95,1,0.297,Bajo
+Operaciones,Operativo,Presencial,3,16,32200,30,0,0.666,Alto
+Operaciones,Operativo,Presencial,3,10,19080,7,0,0.632,Alto
+Finanzas,Profesional,Remoto,4,13,31700,49,0,0.457,Medio
+Operaciones,Operativo,Presencial,2,15,23220,85,1,0.845,Alto
+Ventas,Gerencia,Presencial,4,8,62300,30,0,0.309,Medio
+Servicio a Cliente,Profesional,Híbrido,5,9,39800,57,0,0.165,Bajo
+Operaciones,Operativo,Híbrido,3,8,19890,15,1,0.608,Alto
+Operaciones,Profesional,Presencial,3,5,37080,48,0,0.635,Alto
+Servicio a Cliente,Profesional,Híbrido,4,6,33660,58,0,0.319,Medio
+Tecnología,Operativo,Presencial,2,15,19620,49,0,0.862,Alto
+Operaciones,Profesional,Híbrido,4,9,35700,133,0,0.218,Bajo
+Logística,Operativo,Presencial,5,10,30000,101,0,0.185,Bajo
+Logística,Operativo,Remoto,3,13,25400,65,0,0.603,Alto
+Tecnología,Profesional,Híbrido,4,4,29300,80,0,0.223,Bajo
+Tecnología,Profesional,Presencial,3,14,37080,47,0,0.705,Alto
+Manufactura,Operativo,Híbrido,4,12,21800,38,0,0.454,Medio
+Operaciones,Operativo,Presencial,4,20,33800,28,0,0.464,Medio
+Tecnología,Profesional,Remoto,5,11,23670,15,0,0.195,Bajo
+Manufactura,Operativo,Presencial,4,13,26600,104,0,0.325,Medio
+Tecnología,Gerencia,Presencial,4,12,52110,136,0,0.373,Medio
+Logística,Profesional,Híbrido,4,11,29900,40,0,0.526,Medio
+Operaciones,Coordinación,Presencial,3,7,43900,41,0,0.589,Medio
+Tecnología,Operativo,Presencial,2,11,36300,60,0,0.8,Alto
+Manufactura,Coordinación,Híbrido,5,10,42660,35,0,0.185,Bajo
+Logística,Operativo,Híbrido,4,10,19000,17,0,0.456,Medio
+Manufactura,Operativo,Presencial,4,16,11340,12,0,0.509,Medio
+Tecnología,Operativo,Presencial,4,13,18700,133,0,0.363,Medio
+Tecnología,Operativo,Híbrido,5,16,18090,8,0,0.286,Bajo
+Ventas,Gerencia,Remoto,3,10,54400,50,0,0.536,Medio
+Finanzas,Profesional,Híbrido,4,9,33100,10,1,0.389,Medio
+Finanzas,Profesional,Híbrido,4,6,19800,36,0,0.331,Medio
+Tecnología,Profesional,Híbrido,5,5,31320,30,0,0.205,Bajo
+Recursos Humanos,Profesional,Presencial,4,8,40700,11,0,0.384,Medio
+Servicio a Cliente,Profesional,Presencial,5,4,41850,61,0,0.141,Bajo
+Ventas,Coordinación,Híbrido,4,9,30960,16,0,0.311,Medio
+Ventas,Profesional,Presencial,3,11,26640,10,0,0.77,Alto
+Operaciones,Coordinación,Presencial,4,6,38520,66,0,0.314,Medio
+Recursos Humanos,Operativo,Presencial,3,10,25200,30,0,0.537,Medio
+Ventas,Gerencia,Híbrido,4,10,49600,21,0,0.397,Medio
+Ventas,Operativo,Híbrido,4,12,32580,69,0,0.429,Medio
+Operaciones,Operativo,Remoto,4,13,21510,15,0,0.486,Medio
+Logística,Gerencia,Presencial,4,8,50040,7,0,0.395,Medio
+Ventas,Operativo,Remoto,3,17,32940,90,0,0.54,Medio
+Finanzas,Operativo,Presencial,4,24,28300,121,0,0.475,Medio
+Operaciones,Operativo,Híbrido,4,18,24300,36,0,0.358,Medio
+Servicio a Cliente,Profesional,Híbrido,4,5,31100,35,0,0.331,Medio
+Operaciones,Gerencia,Presencial,4,13,51000,71,0,0.372,Medio
+Operaciones,Coordinación,Remoto,4,6,45100,84,0,0.302,Medio
+Logística,Profesional,Presencial,3,8,47900,17,0,0.624,Alto
+Servicio a Cliente,Gerencia,Presencial,3,6,55080,31,0,0.599,Medio
+Manufactura,Profesional,Híbrido,4,7,34020,47,0,0.41,Medio
+Ventas,Coordinación,Híbrido,4,15,37980,69,0,0.458,Medio
+Finanzas,Operativo,Híbrido,3,16,31300,64,0,0.701,Alto
+Logística,Profesional,Presencial,3,10,28400,57,1,0.661,Alto
+Manufactura,Operativo,Presencial,2,15,15660,84,0,0.797,Alto
+Ventas,Operativo,Presencial,4,14,19260,38,0,0.469,Medio
+Finanzas,Profesional,Híbrido,4,9,45450,105,0,0.306,Medio
+Finanzas,Operativo,Híbrido,3,18,35500,25,0,0.688,Alto
+Recursos Humanos,Profesional,Híbrido,4,4,34200,64,0,0.368,Medio
+Tecnología,Profesional,Presencial,4,5,31200,28,0,0.338,Medio
+Operaciones,Operativo,Híbrido,4,8,14800,36,0,0.277,Bajo
+Logística,Profesional,Remoto,4,9,32670,40,0,0.291,Bajo
+Logística,Profesional,Presencial,4,6,36200,27,0,0.35,Medio
+Recursos Humanos,Gerencia,Presencial,3,8,64700,87,0,0.639,Alto
+Operaciones,Operativo,Remoto,4,10,26820,29,0,0.449,Medio
+Manufactura,Gerencia,Presencial,3,7,56600,39,0,0.6,Medio
+Finanzas,Coordinación,Híbrido,5,7,45900,59,0,0.12,Bajo
+Operaciones,Profesional,Presencial,4,4,37500,171,0,0.215,Bajo
+Servicio a Cliente,Operativo,Presencial,4,16,29000,61,0,0.321,Medio
+Manufactura,Profesional,Híbrido,3,12,32800,42,0,0.693,Alto
+Finanzas,Coordinación,Presencial,3,8,48000,6,1,0.704,Alto
+Logística,Operativo,Remoto,3,16,24120,35,0,0.723,Alto
+Ventas,Dirección,Presencial,4,8,68400,23,1,0.467,Medio
+Manufactura,Gerencia,Presencial,3,11,62200,31,1,0.644,Alto
+Tecnología,Profesional,Presencial,4,10,25800,28,1,0.374,Medio
+Tecnología,Coordinación,Híbrido,4,14,41300,59,0,0.386,Medio
+Ventas,Profesional,Presencial,3,11,30600,35,1,0.62,Alto
+Tecnología,Coordinación,Presencial,3,10,37200,19,1,0.701,Alto
+Servicio a Cliente,Coordinación,Presencial,4,9,45900,74,0,0.407,Medio
+Ventas,Operativo,Híbrido,4,8,19260,14,0,0.368,Medio
+Operaciones,Operativo,Presencial,4,17,32700,40,0,0.503,Medio
+Manufactura,Operativo,Remoto,4,14,25500,36,0,0.399,Medio
+Ventas,Gerencia,Presencial,3,7,64500,51,0,0.593,Medio
+Operaciones,Operativo,Presencial,3,21,28600,85,0,0.65,Alto
+Operaciones,Gerencia,Presencial,4,8,55080,188,0,0.295,Bajo
+Finanzas,Profesional,Presencial,3,5,34404,41,1,0.64,Alto
+Manufactura,Operativo,Híbrido,4,19,25560,23,0,0.609,Alto
+Servicio a Cliente,Gerencia,Remoto,3,8,64100,21,0,0.7,Alto
+Manufactura,Profesional,Híbrido,4,10,34200,21,0,0.387,Medio
+Operaciones,Operativo,Remoto,3,9,15400,50,0,0.578,Medio
+Recursos Humanos,Operativo,Híbrido,3,19,12900,5,0,0.7,Alto
+Logística,Operativo,Presencial,3,15,21600,13,0,0.668,Alto
+Manufactura,Operativo,Presencial,3,15,11200,50,0,0.625,Alto
+Manufactura,Operativo,Híbrido,4,14,33480,76,0,0.364,Medio
+Operaciones,Profesional,Remoto,3,11,41000,76,0,0.725,Alto
+Ventas,Operativo,Híbrido,5,8,21100,43,0,0.124,Bajo
+Ventas,Operativo,Híbrido,5,15,17460,69,0,0.179,Bajo
+Manufactura,Operativo,Presencial,4,13,33000,86,0,0.346,Medio
+Operaciones,Profesional,Híbrido,4,5,28600,29,0,0.27,Bajo
+Ventas,Dirección,Híbrido,5,4,64500,80,0,0.139,Bajo
+Servicio a Cliente,Operativo,Remoto,3,16,18800,9,0,0.606,Alto
+Tecnología,Operativo,Híbrido,4,20,21780,12,0,0.551,Medio
+Ventas,Profesional,Presencial,4,6,39100,30,0,0.349,Medio
+Operaciones,Gerencia,Híbrido,3,6,57150,8,0,0.623,Alto
+Manufactura,Coordinación,Presencial,4,10,48600,60,0,0.357,Medio
+Manufactura,Coordinación,Presencial,4,9,46200,26,0,0.381,Medio
+Recursos Humanos,Gerencia,Híbrido,4,5,57330,36,0,0.346,Medio
+Logística,Profesional,Remoto,4,7,28440,37,0,0.343,Medio
+Logística,Dirección,Híbrido,4,12,57400,30,0,0.337,Medio
+Servicio a Cliente,Operativo,Presencial,4,20,17910,21,0,0.461,Medio
+Servicio a Cliente,Coordinación,Presencial,4,12,38520,58,0,0.444,Medio
+Servicio a Cliente,Coordinación,Presencial,3,11,38070,25,1,0.703,Alto
+Operaciones,Gerencia,Híbrido,4,4,51900,36,0,0.408,Medio
+Operaciones,Profesional,Híbrido,4,8,30150,51,0,0.412,Medio
+Manufactura,Coordinación,Híbrido,4,10,52500,85,0,0.336,Medio
+Tecnología,Operativo,Presencial,4,14,36900,81,0,0.362,Medio
+Operaciones,Profesional,Híbrido,4,6,22410,27,0,0.341,Medio
+Logística,Operativo,Presencial,3,14,16200,20,0,0.65,Alto
+Tecnología,Profesional,Híbrido,4,13,30240,97,0,0.334,Medio
+Tecnología,Profesional,Híbrido,5,10,35730,25,0,0.189,Bajo
+Operaciones,Operativo,Presencial,5,15,21870,56,0,0.189,Bajo
+Manufactura,Operativo,Presencial,3,8,19000,7,0,0.686,Alto
+Operaciones,Operativo,Híbrido,5,13,24750,4,0,0.215,Bajo
+Logística,Profesional,Presencial,4,10,41600,41,0,0.302,Medio
+Tecnología,Profesional,Presencial,4,8,31860,33,0,0.431,Medio
+Finanzas,Coordinación,Remoto,3,7,43100,66,0,0.563,Medio
+Manufactura,Operativo,Presencial,3,17,23040,21,0,0.741,Alto
+Manufactura,Coordinación,Remoto,4,10,41220,49,0,0.363,Medio
+Ventas,Profesional,Presencial,3,12,31860,64,1,0.672,Alto
+Recursos Humanos,Operativo,Presencial,4,21,20900,22,0,0.548,Medio
+Recursos Humanos,Operativo,Presencial,3,9,26910,30,0,0.606,Alto
+Manufactura,Profesional,Híbrido,4,4,36200,15,0,0.345,Medio
+Servicio a Cliente,Operativo,Remoto,2,13,32300,68,1,0.848,Alto
+Operaciones,Operativo,Presencial,4,11,31584,58,0,0.357,Medio
+Logística,Operativo,Remoto,4,17,25650,61,0,0.475,Medio
+Operaciones,Operativo,Híbrido,3,14,21400,33,0,0.64,Alto
+Manufactura,Operativo,Remoto,4,10,31800,57,0,0.35,Medio
+Logística,Operativo,Híbrido,4,13,27400,35,0,0.393,Medio
+Operaciones,Coordinación,Híbrido,4,8,61570,108,0,0.375,Medio
+Ventas,Profesional,Remoto,5,5,37600,39,0,0.156,Bajo
+Ventas,Profesional,Híbrido,4,9,41700,78,0,0.477,Medio
+Manufactura,Profesional,Híbrido,4,6,37200,33,1,0.278,Bajo
+Finanzas,Profesional,Presencial,4,10,33840,94,0,0.316,Medio
+Logística,Operativo,Presencial,4,13,22300,20,0,0.482,Medio
+Logística,Operativo,Híbrido,4,17,27200,53,0,0.563,Medio
+Manufactura,Operativo,Presencial,3,12,27200,23,1,0.706,Alto
+Tecnología,Profesional,Presencial,3,8,43000,47,0,0.591,Medio
+Manufactura,Profesional,Remoto,4,11,33300,25,0,0.467,Medio
+Manufactura,Operativo,Híbrido,4,15,19800,39,0,0.401,Medio
+Operaciones,Profesional,Remoto,4,12,29970,28,0,0.393,Medio
+Servicio a Cliente,Gerencia,Presencial,3,7,50900,62,1,0.646,Alto
+Logística,Operativo,Presencial,4,10,31860,55,0,0.352,Medio
+Recursos Humanos,Profesional,Presencial,4,4,31800,23,0,0.269,Bajo
+Ventas,Profesional,Remoto,3,14,40800,22,0,0.663,Alto
+Ventas,Profesional,Presencial,4,8,36500,19,0,0.374,Medio
+Ventas,Coordinación,Remoto,4,8,42750,16,0,0.381,Medio
+Tecnología,Coordinación,Presencial,4,1,47200,65,0,0.225,Bajo
+Ventas,Operativo,Presencial,3,21,17190,18,1,0.817,Alto
+Operaciones,Profesional,Híbrido,4,10,30400,50,0,0.43,Medio
+Operaciones,Coordinación,Híbrido,3,7,50850,26,1,0.609,Alto
+Servicio a Cliente,Operativo,Híbrido,5,12,24390,76,0,0.163,Bajo
+Ventas,Dirección,Presencial,5,5,71460,126,0,0.123,Bajo
+Servicio a Cliente,Operativo,Presencial,3,6,31400,1,0,0.684,Alto
+Operaciones,Profesional,Híbrido,4,15,29160,20,0,0.426,Medio
+Tecnología,Profesional,Presencial,4,6,37700,26,0,0.284,Bajo
+Manufactura,Profesional,Presencial,4,11,35800,34,0,0.459,Medio
+Manufactura,Coordinación,Presencial,3,12,39500,32,0,0.562,Medio
+Operaciones,Operativo,Presencial,3,16,20160,12,1,0.74,Alto
+Operaciones,Profesional,Híbrido,5,9,38880,127,0,0.128,Bajo
+Servicio a Cliente,Profesional,Híbrido,4,8,29250,33,0,0.355,Medio
+Manufactura,Coordinación,Remoto,3,7,40950,55,0,0.495,Medio
+Tecnología,Profesional,Híbrido,5,7,35500,56,0,0.255,Bajo
+Ventas,Gerencia,Híbrido,5,8,62190,10,0,0.154,Bajo
+Ventas,Coordinación,Híbrido,4,3,31770,30,0,0.321,Medio
+Tecnología,Operativo,Remoto,3,13,26010,65,0,0.675,Alto
+Operaciones,Coordinación,Presencial,3,7,47900,98,0,0.609,Alto
+Servicio a Cliente,Gerencia,Presencial,4,6,48150,30,0,0.354,Medio
+Logística,Operativo,Presencial,4,8,21900,12,0,0.371,Medio
+Finanzas,Profesional,Remoto,5,5,35190,24,0,0.211,Bajo
+Ventas,Operativo,Presencial,4,19,28700,29,0,0.529,Medio
+Operaciones,Profesional,Presencial,4,4,36400,28,0,0.333,Medio
+Servicio a Cliente,Operativo,Híbrido,4,12,27360,19,1,0.477,Medio
+Manufactura,Coordinación,Híbrido,4,8,47790,10,1,0.39,Medio
+Operaciones,Profesional,Presencial,4,7,35640,15,0,0.444,Medio
+Manufactura,Profesional,Híbrido,4,4,28620,24,0,0.404,Medio
+Recursos Humanos,Operativo,Híbrido,4,17,25920,64,1,0.472,Medio
+Tecnología,Profesional,Presencial,4,8,40700,82,0,0.316,Medio
+Recursos Humanos,Profesional,Presencial,4,9,31000,42,0,0.43,Medio
+Recursos Humanos,Profesional,Presencial,3,9,22770,15,0,0.689,Alto
+Manufactura,Operativo,Híbrido,4,14,12000,26,0,0.477,Medio
+Servicio a Cliente,Operativo,Presencial,3,21,21240,5,0,0.719,Alto
+Ventas,Profesional,Híbrido,4,12,40200,99,0,0.331,Medio
+Tecnología,Gerencia,Presencial,3,7,44910,22,0,0.68,Alto
+Operaciones,Operativo,Presencial,4,15,31600,51,0,0.473,Medio
+Servicio a Cliente,Profesional,Híbrido,4,9,38400,78,0,0.262,Bajo
+Manufactura,Operativo,Presencial,5,17,32760,117,0,0.166,Bajo
+Operaciones,Profesional,Presencial,4,11,35370,69,0,0.422,Medio
+Ventas,Operativo,Remoto,5,11,16110,28,0,0.184,Bajo
+Operaciones,Profesional,Remoto,4,5,39300,56,0,0.387,Medio
+Operaciones,Operativo,Híbrido,4,15,32200,114,0,0.407,Medio
+Tecnología,Operativo,Híbrido,3,10,20700,22,0,0.618,Alto
+Ventas,Operativo,Híbrido,5,14,14800,10,0,0.269,Bajo
+Servicio a Cliente,Operativo,Presencial,4,11,24500,19,0,0.467,Medio
+Manufactura,Profesional,Presencial,4,1,30400,54,0,0.284,Bajo
+Finanzas,Gerencia,Híbrido,4,9,64000,29,0,0.319,Medio
+Ventas,Profesional,Híbrido,4,7,33200,36,1,0.421,Medio
+Tecnología,Gerencia,Presencial,3,8,62100,60,0,0.663,Alto
+Tecnología,Profesional,Remoto,4,3,22100,18,0,0.326,Medio
+Ventas,Operativo,Presencial,3,12,22860,35,0,0.693,Alto
+Servicio a Cliente,Operativo,Presencial,4,11,29430,25,1,0.388,Medio
+Manufactura,Profesional,Presencial,4,9,33700,111,0,0.293,Bajo
+Operaciones,Operativo,Híbrido,5,9,22590,68,0,0.198,Bajo
+Finanzas,Coordinación,Presencial,4,11,39510,29,0,0.467,Medio
+Logística,Profesional,Presencial,4,6,28080,28,0,0.417,Medio
+Operaciones,Profesional,Híbrido,4,9,40900,120,0,0.29,Bajo
+Ventas,Profesional,Híbrido,4,9,31300,113,0,0.358,Medio
+Logística,Operativo,Presencial,5,12,22230,53,0,0.226,Bajo
+Finanzas,Profesional,Híbrido,4,16,34920,38,0,0.497,Medio
+Servicio a Cliente,Operativo,Remoto,4,17,22200,12,1,0.525,Medio
+Tecnología,Operativo,Híbrido,4,9,17900,19,0,0.301,Medio
+Tecnología,Operativo,Híbrido,4,19,26730,12,0,0.468,Medio
+Manufactura,Operativo,Presencial,4,13,31000,80,0,0.351,Medio
+Servicio a Cliente,Profesional,Presencial,4,6,28300,13,0,0.358,Medio
+Manufactura,Operativo,Presencial,4,16,14850,27,1,0.495,Medio
+Finanzas,Operativo,Remoto,4,14,17600,6,0,0.425,Medio
+Ventas,Gerencia,Presencial,3,13,59700,9,0,0.679,Alto
+Tecnología,Dirección,Remoto,4,8,71400,62,0,0.428,Medio
+Finanzas,Profesional,Presencial,3,11,36810,48,0,0.535,Medio
+Ventas,Profesional,Presencial,3,7,33800,39,0,0.585,Medio
+Logística,Coordinación,Híbrido,5,7,40700,28,0,0.133,Bajo
+Ventas,Operativo,Presencial,4,7,28900,8,0,0.524,Medio
+Tecnología,Profesional,Presencial,4,5,29892,25,1,0.34,Medio
+Manufactura,Operativo,Presencial,3,15,25600,33,0,0.718,Alto
+Ventas,Profesional,Híbrido,5,6,27400,59,0,0.146,Bajo
+Ventas,Dirección,Híbrido,4,10,67000,77,0,0.285,Bajo
+Operaciones,Coordinación,Remoto,4,8,48510,63,0,0.412,Medio
+Operaciones,Dirección,Presencial,4,8,58410,48,0,0.291,Bajo
+Tecnología,Coordinación,Híbrido,4,13,46440,38,0,0.479,Medio
+Tecnología,Profesional,Presencial,4,9,22000,44,0,0.348,Medio
+Tecnología,Coordinación,Híbrido,3,7,38430,23,1,0.604,Alto
+Operaciones,Profesional,Presencial,4,10,34800,41,0,0.367,Medio
+Manufactura,Profesional,Remoto,3,10,41310,33,0,0.545,Medio
+Operaciones,Operativo,Híbrido,4,12,20520,152,0,0.338,Medio
+Recursos Humanos,Profesional,Presencial,3,9,40100,45,0,0.599,Medio
+Logística,Operativo,Presencial,4,8,26550,4,0,0.382,Medio
+Manufactura,Profesional,Presencial,4,9,30800,26,0,0.446,Medio
+Tecnología,Operativo,Presencial,4,11,19890,30,0,0.377,Medio
+Operaciones,Profesional,Híbrido,3,12,38000,70,0,0.598,Medio
+Manufactura,Operativo,Híbrido,3,13,14670,49,0,0.683,Alto
+Operaciones,Operativo,Presencial,4,6,21056,47,0,0.321,Medio
+Manufactura,Profesional,Presencial,3,2,45800,92,0,0.571,Medio
+Finanzas,Operativo,Presencial,4,12,28170,114,0,0.31,Medio
+Servicio a Cliente,Gerencia,Presencial,4,12,52020,62,1,0.449,Medio
+Manufactura,Profesional,Presencial,5,8,32310,28,0,0.175,Bajo
+Tecnología,Operativo,Presencial,3,18,27800,29,0,0.608,Alto
+Finanzas,Operativo,Presencial,4,10,31400,84,0,0.396,Medio
+Servicio a Cliente,Coordinación,Presencial,3,10,38700,29,0,0.623,Alto
+Tecnología,Profesional,Híbrido,4,8,40320,36,0,0.359,Medio
+Manufactura,Profesional,Híbrido,5,9,43100,26,0,0.143,Bajo
+Tecnología,Operativo,Presencial,3,13,27700,15,0,0.654,Alto
+Manufactura,Coordinación,Presencial,3,10,46400,144,0,0.432,Medio
+Servicio a Cliente,Gerencia,Híbrido,5,7,51500,36,0,0.173,Bajo
+Ventas,Operativo,Presencial,4,8,25500,100,0,0.359,Medio
+Finanzas,Operativo,Remoto,3,9,23218,29,0,0.676,Alto
+Operaciones,Operativo,Híbrido,4,14,12060,22,0,0.404,Medio
+Ventas,Operativo,Híbrido,4,21,25740,58,0,0.514,Medio
+Logística,Coordinación,Presencial,4,2,50580,77,0,0.282,Bajo
+Tecnología,Dirección,Presencial,4,7,74100,80,0,0.266,Bajo
+Ventas,Dirección,Presencial,5,8,57960,33,0,0.182,Bajo
+Servicio a Cliente,Coordinación,Presencial,4,6,43100,63,0,0.256,Bajo
+Logística,Operativo,Híbrido,4,13,25900,25,0,0.402,Medio
+Manufactura,Gerencia,Remoto,5,14,56900,40,0,0.21,Bajo
+Tecnología,Operativo,Remoto,4,16,27000,30,1,0.349,Medio
+Ventas,Operativo,Presencial,3,13,25020,27,0,0.566,Medio
+Tecnología,Profesional,Remoto,3,14,42400,41,0,0.646,Alto
+Manufactura,Operativo,Híbrido,3,15,15120,14,0,0.663,Alto
+Manufactura,Coordinación,Presencial,4,13,49600,73,0,0.37,Medio
+Servicio a Cliente,Dirección,Remoto,4,8,66000,27,0,0.385,Medio
+Servicio a Cliente,Coordinación,Remoto,4,6,47600,70,0,0.316,Medio
+Logística,Coordinación,Híbrido,4,5,51000,17,0,0.361,Medio
+Servicio a Cliente,Operativo,Híbrido,4,14,27090,27,0,0.409,Medio
+Finanzas,Operativo,Híbrido,4,11,32000,14,0,0.401,Medio
+Recursos Humanos,Coordinación,Híbrido,4,7,48200,14,0,0.378,Medio
+Recursos Humanos,Profesional,Presencial,5,6,34200,20,0,0.219,Bajo
+Ventas,Gerencia,Presencial,3,8,49770,18,0,0.549,Medio
+Ventas,Operativo,Remoto,4,6,11970,15,0,0.419,Medio
+Manufactura,Operativo,Presencial,3,23,32700,38,0,0.711,Alto
+Tecnología,Operativo,Presencial,3,12,21330,58,1,0.671,Alto
+Manufactura,Profesional,Presencial,4,5,39700,60,0,0.25,Bajo
+Manufactura,Coordinación,Presencial,4,7,49400,7,0,0.386,Medio
+Tecnología,Gerencia,Presencial,4,7,49900,30,0,0.363,Medio
+Ventas,Operativo,Presencial,4,12,16830,28,0,0.385,Medio
+Manufactura,Profesional,Remoto,3,7,47500,93,0,0.684,Alto
+Logística,Operativo,Híbrido,4,14,23490,31,0,0.331,Medio
+Logística,Operativo,Remoto,4,13,21100,36,0,0.464,Medio
+Operaciones,Operativo,Remoto,5,15,22700,10,0,0.222,Bajo
+Operaciones,Profesional,Presencial,5,6,37260,19,0,0.132,Bajo
+Manufactura,Profesional,Presencial,4,8,36090,10,0,0.458,Medio
+Recursos Humanos,Operativo,Presencial,4,14,14400,40,0,0.464,Medio
+Logística,Profesional,Remoto,3,9,48100,95,0,0.628,Alto
+Operaciones,Coordinación,Híbrido,4,10,51700,20,0,0.399,Medio
+Recursos Humanos,Operativo,Híbrido,3,12,21150,31,0,0.626,Alto
+Operaciones,Operativo,Remoto,3,15,15030,18,0,0.659,Alto
+Ventas,Profesional,Presencial,4,10,41400,23,0,0.466,Medio
+Servicio a Cliente,Coordinación,Remoto,3,3,44730,41,0,0.478,Medio
+Operaciones,Coordinación,Híbrido,4,5,41900,125,0,0.322,Medio
+Operaciones,Operativo,Presencial,4,10,25700,92,0,0.384,Medio
+Ventas,Profesional,Remoto,4,11,57700,110,0,0.259,Bajo
+Tecnología,Gerencia,Híbrido,3,6,59300,71,0,0.56,Medio
+Servicio a Cliente,Operativo,Presencial,4,16,19900,31,0,0.417,Medio
+Servicio a Cliente,Profesional,Presencial,3,7,29200,28,0,0.516,Medio
+Operaciones,Dirección,Híbrido,4,7,70650,20,0,0.387,Medio
+Operaciones,Operativo,Híbrido,4,14,26550,31,0,0.405,Medio
+Recursos Humanos,Profesional,Presencial,5,11,46800,96,0,0.155,Bajo
+Manufactura,Coordinación,Presencial,4,6,45720,95,0,0.293,Bajo
+Logística,Operativo,Presencial,5,18,37500,156,0,0.195,Bajo
+Tecnología,Profesional,Híbrido,3,11,30800,43,0,0.612,Alto
+Operaciones,Profesional,Híbrido,4,6,35500,12,0,0.438,Medio
+Logística,Coordinación,Híbrido,4,11,44280,55,0,0.368,Medio
+Operaciones,Gerencia,Presencial,5,10,70000,126,0,0.143,Bajo
+Ventas,Coordinación,Presencial,4,11,51600,104,0,0.325,Medio
+Tecnología,Operativo,Presencial,4,8,18360,25,0,0.43,Medio
+Ventas,Coordinación,Remoto,4,13,46000,14,0,0.504,Medio
+Finanzas,Gerencia,Híbrido,4,3,46500,13,0,0.346,Medio
+Tecnología,Profesional,Presencial,4,6,21000,21,0,0.346,Medio
+Servicio a Cliente,Profesional,Presencial,3,8,40100,24,0,0.612,Alto
+Servicio a Cliente,Operativo,Presencial,5,15,19890,29,0,0.207,Bajo
+Ventas,Coordinación,Híbrido,4,5,46100,60,0,0.254,Bajo
+Operaciones,Operativo,Presencial,3,12,29300,29,1,0.558,Medio
+Finanzas,Operativo,Híbrido,4,16,29790,39,0,0.493,Medio
+Servicio a Cliente,Gerencia,Presencial,4,6,53640,9,0,0.378,Medio
+Manufactura,Gerencia,Presencial,4,4,61650,20,0,0.431,Medio
+Ventas,Dirección,Híbrido,4,10,63810,19,0,0.408,Medio
+Ventas,Profesional,Presencial,2,8,36100,7,0,0.818,Alto
+Operaciones,Operativo,Presencial,4,15,23130,28,0,0.491,Medio
+Finanzas,Profesional,Presencial,4,7,26700,9,1,0.369,Medio
+Manufactura,Operativo,Híbrido,5,14,26910,26,1,0.206,Bajo
+Recursos Humanos,Coordinación,Híbrido,4,6,32200,41,0,0.334,Medio
+Logística,Profesional,Presencial,3,10,31320,97,0,0.548,Medio
+Logística,Profesional,Híbrido,4,4,34900,18,0,0.342,Medio
+Ventas,Operativo,Presencial,3,10,18090,40,0,0.67,Alto
+Manufactura,Profesional,Híbrido,4,7,32300,22,0,0.36,Medio
+Finanzas,Coordinación,Híbrido,4,7,50760,8,0,0.386,Medio
+Recursos Humanos,Profesional,Presencial,3,7,40500,97,0,0.605,Alto
+Ventas,Operativo,Remoto,2,11,20800,43,0,0.849,Alto
+Logística,Operativo,Presencial,3,16,22600,53,0,0.638,Alto
+Operaciones,Operativo,Presencial,2,11,20200,108,0,0.81,Alto
+Logística,Operativo,Híbrido,3,14,25560,26,0,0.717,Alto
+Operaciones,Gerencia,Híbrido,3,5,49500,12,0,0.677,Alto
+Operaciones,Profesional,Presencial,5,6,23000,18,0,0.167,Bajo
+Tecnología,Operativo,Presencial,2,20,24100,11,0,0.867,Alto
+Operaciones,Coordinación,Remoto,3,0,46080,80,0,0.489,Medio
+Operaciones,Operativo,Remoto,4,11,34600,129,0,0.361,Medio
+Operaciones,Operativo,Híbrido,4,15,24400,41,0,0.402,Medio
+Ventas,Profesional,Presencial,4,0,34500,61,0,0.339,Medio
+Recursos Humanos,Operativo,Híbrido,4,21,34380,73,0,0.426,Medio
+Operaciones,Profesional,Presencial,4,8,35190,113,0,0.285,Bajo
+Tecnología,Coordinación,Presencial,5,5,49500,126,0,0.117,Bajo
+Logística,Gerencia,Presencial,5,2,53000,6,1,0.167,Bajo
+Operaciones,Operativo,Remoto,3,16,25380,23,0,0.668,Alto
+Operaciones,Profesional,Presencial,4,4,26900,37,0,0.319,Medio
+Logística,Operativo,Presencial,4,10,21100,20,0,0.455,Medio
+Logística,Profesional,Presencial,4,7,28100,30,0,0.423,Medio
+Tecnología,Operativo,Híbrido,4,20,19530,51,1,0.43,Medio
+Logística,Profesional,Híbrido,4,14,39420,50,0,0.394,Medio
+Operaciones,Operativo,Presencial,3,12,22500,71,0,0.726,Alto
+Ventas,Gerencia,Híbrido,4,6,62000,38,0,0.355,Medio
+Finanzas,Gerencia,Presencial,4,9,65200,3,0,0.494,Medio
+Manufactura,Operativo,Presencial,4,10,21690,28,1,0.447,Medio
+Recursos Humanos,Coordinación,Presencial,2,12,53100,47,1,0.862,Alto
+Ventas,Operativo,Presencial,3,12,26640,75,0,0.585,Medio
+Recursos Humanos,Coordinación,Remoto,4,9,43920,68,0,0.339,Medio
+Ventas,Operativo,Híbrido,4,14,26100,34,0,0.478,Medio
+Manufactura,Operativo,Presencial,4,17,35000,21,1,0.447,Medio
+Manufactura,Profesional,Remoto,3,10,28620,35,0,0.681,Alto
+Manufactura,Profesional,Híbrido,4,9,25740,7,0,0.463,Medio
+Recursos Humanos,Profesional,Presencial,4,4,28900,23,0,0.268,Bajo
+Operaciones,Profesional,Remoto,4,8,43700,84,0,0.316,Medio
+Operaciones,Operativo,Híbrido,4,12,28260,35,0,0.385,Medio
+Operaciones,Operativo,Híbrido,3,13,19800,49,0,0.749,Alto
+Operaciones,Profesional,Presencial,4,9,21600,10,0,0.381,Medio
+Logística,Profesional,Presencial,4,5,29970,74,0,0.363,Medio
+Ventas,Operativo,Remoto,3,10,25020,33,0,0.61,Alto
+Servicio a Cliente,Operativo,Híbrido,4,14,24700,47,0,0.463,Medio
+Operaciones,Profesional,Híbrido,5,2,33840,55,0,0.134,Bajo
+Tecnología,Profesional,Híbrido,5,2,34100,73,0,0.125,Bajo
+Ventas,Coordinación,Remoto,5,6,47700,42,0,0.163,Bajo
+Ventas,Profesional,Presencial,3,8,33840,34,0,0.598,Medio
+Logística,Profesional,Presencial,4,4,34290,13,0,0.346,Medio
+Servicio a Cliente,Profesional,Presencial,3,7,31860,9,0,0.685,Alto
+Logística,Operativo,Presencial,3,15,25200,42,0,0.642,Alto
+Operaciones,Operativo,Presencial,4,12,25110,48,0,0.445,Medio
+Manufactura,Operativo,Presencial,3,11,19800,53,0,0.595,Medio
+Tecnología,Coordinación,Presencial,4,2,48000,18,0,0.334,Medio
+Manufactura,Operativo,Híbrido,3,12,25920,23,0,0.706,Alto
+Finanzas,Profesional,Presencial,3,11,42800,41,0,0.807,Alto
+Tecnología,Profesional,Presencial,3,13,37700,26,0,0.649,Alto
+Tecnología,Operativo,Híbrido,4,12,24600,164,0,0.329,Medio
+Logística,Coordinación,Presencial,4,9,37080,23,0,0.378,Medio
+Finanzas,Profesional,Híbrido,5,13,30240,50,0,0.186,Bajo
+Operaciones,Operativo,Híbrido,3,15,24390,66,0,0.618,Alto
+Operaciones,Coordinación,Presencial,5,14,42660,69,0,0.236,Bajo
+Tecnología,Profesional,Presencial,4,6,25560,26,0,0.344,Medio
+Ventas,Operativo,Presencial,4,11,18700,55,0,0.503,Medio
+Manufactura,Coordinación,Híbrido,4,8,34700,50,0,0.342,Medio
+Ventas,Profesional,Remoto,4,11,16020,57,0,0.348,Medio
+Recursos Humanos,Operativo,Presencial,4,11,21690,41,0,0.367,Medio
+Logística,Dirección,Presencial,5,14,75510,67,0,0.2,Bajo
+Tecnología,Profesional,Híbrido,4,8,46800,44,0,0.356,Medio
+Ventas,Profesional,Híbrido,4,9,28600,11,1,0.461,Medio
+Manufactura,Operativo,Presencial,3,16,23220,43,0,0.648,Alto
+Ventas,Operativo,Híbrido,4,17,16300,47,0,0.484,Medio
+Manufactura,Profesional,Remoto,4,7,29000,63,0,0.319,Medio
+Tecnología,Profesional,Presencial,4,5,28700,42,0,0.395,Medio
+Finanzas,Profesional,Híbrido,3,6,37800,115,1,0.576,Medio
+Operaciones,Coordinación,Híbrido,4,3,45400,34,0,0.325,Medio
+Operaciones,Operativo,Presencial,5,12,23040,24,0,0.15,Bajo
+Manufactura,Profesional,Remoto,5,8,37890,92,0,0.107,Bajo
+Logística,Coordinación,Remoto,3,9,44500,34,0,0.684,Alto
+Tecnología,Coordinación,Híbrido,5,9,42300,39,0,0.227,Bajo
+Operaciones,Coordinación,Híbrido,5,10,40600,47,0,0.286,Bajo
+Logística,Gerencia,Híbrido,5,2,44910,44,0,0.109,Bajo
+Ventas,Operativo,Híbrido,4,10,14940,57,0,0.339,Medio
+Ventas,Profesional,Presencial,3,7,36540,61,0,0.564,Medio
+Servicio a Cliente,Gerencia,Presencial,5,4,55000,23,0,0.167,Bajo
+Operaciones,Profesional,Presencial,2,6,21060,14,0,0.842,Alto
+Manufactura,Operativo,Presencial,3,19,20970,15,0,0.626,Alto
+Tecnología,Dirección,Híbrido,4,9,56970,85,0,0.403,Medio
+Operaciones,Operativo,Remoto,3,16,34400,32,0,0.731,Alto
+Finanzas,Operativo,Presencial,3,12,21150,66,0,0.591,Medio
+Manufactura,Operativo,Híbrido,4,14,26910,62,0,0.374,Medio
+Operaciones,Profesional,Híbrido,3,12,42300,39,0,0.632,Alto
+Manufactura,Profesional,Presencial,4,5,26190,18,0,0.344,Medio
+Ventas,Profesional,Híbrido,4,10,37300,63,0,0.421,Medio
+Operaciones,Gerencia,Presencial,3,4,54900,38,0,0.648,Alto
+Operaciones,Profesional,Presencial,3,9,35300,13,0,0.698,Alto
+Logística,Profesional,Presencial,3,10,37300,26,1,0.625,Alto
+Manufactura,Gerencia,Remoto,3,8,48400,9,0,0.633,Alto
+Manufactura,Coordinación,Remoto,4,8,44550,27,0,0.446,Medio
+Operaciones,Operativo,Híbrido,4,23,21900,40,0,0.547,Medio
+Manufactura,Operativo,Híbrido,4,14,26700,35,0,0.478,Medio
+Manufactura,Profesional,Híbrido,3,7,36900,32,1,0.594,Medio
+Tecnología,Coordinación,Presencial,4,9,50800,40,0,0.37,Medio
+Manufactura,Profesional,Presencial,5,3,38500,54,0,0.181,Bajo
+Logística,Operativo,Presencial,3,21,27000,69,0,0.665,Alto
+Servicio a Cliente,Coordinación,Presencial,3,8,52600,76,0,0.567,Medio
+Operaciones,Profesional,Remoto,3,8,39510,21,0,0.686,Alto
+Operaciones,Profesional,Híbrido,3,10,37400,81,0,0.569,Medio
+Operaciones,Coordinación,Híbrido,3,10,42930,38,0,0.617,Alto
+Tecnología,Coordinación,Híbrido,4,5,46710,29,0,0.346,Medio
+Operaciones,Profesional,Híbrido,4,7,31800,16,0,0.366,Medio
+Logística,Profesional,Híbrido,3,7,28300,52,0,0.567,Medio
+Recursos Humanos,Profesional,Híbrido,5,6,39200,50,0,0.201,Bajo
+Logística,Profesional,Presencial,4,3,31772,24,0,0.262,Bajo
+Ventas,Profesional,Presencial,4,6,25110,25,0,0.345,Medio
+Servicio a Cliente,Profesional,Híbrido,3,5,34650,34,0,0.573,Medio
+Operaciones,Profesional,Presencial,3,11,39510,29,0,0.632,Alto
+Ventas,Profesional,Híbrido,4,13,25100,20,0,0.484,Medio
+Manufactura,Operativo,Híbrido,3,13,29800,14,0,0.656,Alto
+Servicio a Cliente,Profesional,Híbrido,4,6,22500,82,0,0.291,Bajo
+Tecnología,Profesional,Presencial,3,16,32800,26,1,0.598,Medio
+Recursos Humanos,Operativo,Presencial,3,9,32670,50,0,0.589,Medio
+Operaciones,Operativo,Remoto,4,15,21240,57,0,0.459,Medio
+Servicio a Cliente,Operativo,Remoto,3,13,25900,52,1,0.616,Alto
+Ventas,Gerencia,Presencial,3,7,63200,59,1,0.584,Medio
+Ventas,Coordinación,Remoto,3,12,33300,51,0,0.614,Alto
+Servicio a Cliente,Profesional,Remoto,3,15,31860,22,0,0.731,Alto
+Ventas,Profesional,Presencial,3,11,32130,30,0,0.626,Alto
+Ventas,Coordinación,Presencial,3,8,53820,80,0,0.707,Alto
+Tecnología,Profesional,Remoto,4,5,27700,25,0,0.411,Medio
+Operaciones,Gerencia,Híbrido,3,7,49860,38,0,0.596,Medio
+Manufactura,Operativo,Híbrido,4,13,19900,54,0,0.369,Medio
+Operaciones,Operativo,Remoto,4,9,21300,100,0,0.365,Medio
+Operaciones,Profesional,Remoto,4,8,44100,75,0,0.325,Medio
+Logística,Operativo,Presencial,4,11,21510,17,0,0.467,Medio
+Tecnología,Profesional,Presencial,3,11,29610,49,0,0.605,Alto
+Manufactura,Coordinación,Remoto,3,7,39510,45,0,0.582,Medio
+Ventas,Operativo,Presencial,4,15,18900,30,0,0.409,Medio
+Ventas,Profesional,Presencial,3,6,29610,39,0,0.647,Alto
+Tecnología,Profesional,Remoto,3,10,27400,22,0,0.623,Alto
+Servicio a Cliente,Coordinación,Híbrido,3,11,40410,33,0,0.698,Alto
+Servicio a Cliente,Profesional,Presencial,4,10,29700,26,0,0.379,Medio
+Ventas,Operativo,Presencial,3,11,18270,41,0,0.741,Alto
+Manufactura,Profesional,Híbrido,4,7,36200,29,0,0.356,Medio
+Ventas,Profesional,Presencial,2,13,40200,105,0,0.781,Alto
+Tecnología,Coordinación,Presencial,3,5,43600,42,0,0.571,Medio
+Ventas,Profesional,Remoto,3,7,34800,36,0,0.588,Medio
+Tecnología,Operativo,Híbrido,4,19,37400,32,0,0.532,Medio
+Tecnología,Coordinación,Presencial,3,6,59000,29,1,0.675,Alto
+Manufactura,Profesional,Híbrido,4,10,25470,13,0,0.465,Medio
+Manufactura,Operativo,Presencial,4,17,20500,66,0,0.39,Medio
+Manufactura,Profesional,Presencial,4,4,31800,92,0,0.339,Medio
+Operaciones,Gerencia,Remoto,4,6,57150,25,0,0.44,Medio
+Operaciones,Profesional,Híbrido,4,5,35200,80,0,0.361,Medio
+Finanzas,Operativo,Híbrido,3,10,31800,163,0,0.402,Medio
+Ventas,Profesional,Presencial,4,3,51700,126,0,0.312,Medio
+Manufactura,Operativo,Híbrido,4,12,24210,89,0,0.402,Medio
+Tecnología,Profesional,Presencial,3,12,38900,15,0,0.653,Alto
+Recursos Humanos,Profesional,Presencial,5,5,37800,14,0,0.171,Bajo
+Manufactura,Operativo,Híbrido,4,13,19890,59,0,0.364,Medio
+Logística,Operativo,Híbrido,3,11,27990,38,0,0.615,Alto
+Servicio a Cliente,Gerencia,Híbrido,4,6,45990,5,0,0.377,Medio
+Tecnología,Operativo,Presencial,4,13,29070,28,0,0.401,Medio
+Tecnología,Coordinación,Híbrido,3,10,41360,57,1,0.669,Alto
+Operaciones,Profesional,Presencial,4,10,32700,34,0,0.448,Medio
+Servicio a Cliente,Profesional,Híbrido,4,8,26280,38,1,0.422,Medio
+Ventas,Operativo,Remoto,4,15,16290,14,0,0.424,Medio
+Servicio a Cliente,Operativo,Híbrido,4,22,20398,27,0,0.474,Medio
+Tecnología,Operativo,Presencial,4,16,9990,59,0,0.458,Medio
+Operaciones,Profesional,Híbrido,5,5,33800,26,0,0.162,Bajo
+Operaciones,Gerencia,Presencial,4,6,51030,84,0,0.306,Medio
+Finanzas,Coordinación,Presencial,4,7,46350,39,0,0.352,Medio
+Tecnología,Operativo,Presencial,4,12,27800,51,0,0.369,Medio
+Operaciones,Operativo,Presencial,4,15,19260,58,0,0.311,Medio
+Finanzas,Operativo,Híbrido,3,9,22800,57,0,0.576,Medio
+Logística,Gerencia,Presencial,4,10,49860,17,0,0.329,Medio
+Ventas,Operativo,Híbrido,4,12,32800,20,0,0.48,Medio
+Ventas,Operativo,Presencial,3,19,18300,5,0,0.703,Alto
+Operaciones,Profesional,Híbrido,3,8,31000,30,1,0.6,Medio
+Recursos Humanos,Profesional,Presencial,3,9,25200,18,0,0.687,Alto
+Manufactura,Operativo,Presencial,4,13,15300,26,0,0.394,Medio
+Logística,Profesional,Híbrido,4,5,35062,32,0,0.271,Bajo
+Manufactura,Operativo,Presencial,4,16,23580,43,0,0.484,Medio
+Tecnología,Operativo,Presencial,3,13,28980,34,1,0.705,Alto
+Manufactura,Operativo,Híbrido,4,15,30800,34,0,0.49,Medio
+Operaciones,Operativo,Presencial,4,13,35640,49,0,0.46,Medio
+Recursos Humanos,Gerencia,Híbrido,5,5,57200,37,0,0.212,Bajo
+Ventas,Profesional,Presencial,5,6,35500,69,0,0.144,Bajo
+Tecnología,Coordinación,Híbrido,4,6,35010,37,0,0.339,Medio
+Servicio a Cliente,Operativo,Presencial,3,12,31700,100,0,0.485,Medio
+Servicio a Cliente,Profesional,Remoto,3,7,35400,16,1,0.609,Alto
+Logística,Gerencia,Presencial,4,6,55080,29,0,0.36,Medio
+Operaciones,Operativo,Remoto,4,11,17200,22,0,0.383,Medio
+Tecnología,Dirección,Presencial,4,9,63990,44,0,0.375,Medio
+Logística,Profesional,Híbrido,4,10,32400,16,1,0.391,Medio
+Manufactura,Coordinación,Presencial,4,11,46300,10,0,0.414,Medio
+Operaciones,Operativo,Presencial,4,14,17820,19,1,0.566,Medio
+Logística,Profesional,Presencial,5,8,41600,11,0,0.19,Bajo
+Ventas,Profesional,Presencial,4,13,43020,33,0,0.405,Medio
+Tecnología,Gerencia,Presencial,3,8,51300,43,0,0.601,Alto
+Servicio a Cliente,Gerencia,Híbrido,4,6,54630,9,0,0.455,Medio
+Tecnología,Operativo,Presencial,3,15,9000,28,0,0.645,Alto
+Ventas,Gerencia,Híbrido,4,6,63400,75,0,0.392,Medio
+Manufactura,Gerencia,Presencial,3,5,48800,90,0,0.601,Alto
+Ventas,Profesional,Híbrido,4,7,31584,62,0,0.393,Medio
+Operaciones,Operativo,Híbrido,5,14,15300,3,0,0.275,Bajo
+Recursos Humanos,Operativo,Presencial,3,21,23500,40,0,0.689,Alto
+Logística,Operativo,Híbrido,4,12,31700,81,1,0.416,Medio
+Manufactura,Operativo,Presencial,4,12,13000,26,0,0.46,Medio
+Manufactura,Gerencia,Presencial,3,9,54400,13,0,0.641,Alto
+Logística,Operativo,Híbrido,3,16,23400,77,0,0.685,Alto
+Operaciones,Profesional,Híbrido,3,11,42570,85,0,0.651,Alto
+Ventas,Profesional,Híbrido,4,4,38300,37,1,0.326,Medio
+Ventas,Profesional,Presencial,4,17,27500,13,1,0.374,Medio
+Finanzas,Operativo,Híbrido,3,11,18450,8,0,0.707,Alto
+Operaciones,Profesional,Híbrido,5,8,40950,47,0,0.128,Bajo
+Tecnología,Profesional,Remoto,5,6,39300,23,0,0.22,Bajo
+Manufactura,Profesional,Híbrido,4,10,27090,35,0,0.368,Medio
+Tecnología,Operativo,Presencial,4,12,20520,32,0,0.383,Medio
+Operaciones,Coordinación,Presencial,3,12,39960,18,0,0.651,Alto
+Ventas,Operativo,Híbrido,4,15,18090,7,1,0.51,Medio
+Ventas,Profesional,Híbrido,4,7,24900,26,0,0.351,Medio
+Manufactura,Profesional,Presencial,3,10,31800,41,0,0.606,Alto
+Operaciones,Operativo,Híbrido,4,15,31208,42,0,0.405,Medio
+Operaciones,Coordinación,Híbrido,5,6,43700,21,0,0.174,Bajo
+Manufactura,Operativo,Presencial,3,14,26200,84,0,0.592,Medio
+Operaciones,Gerencia,Presencial,4,10,51750,15,0,0.481,Medio
+Servicio a Cliente,Gerencia,Híbrido,4,19,72500,71,0,0.437,Medio
+Ventas,Operativo,Híbrido,4,15,22410,40,0,0.478,Medio
+Recursos Humanos,Operativo,Presencial,4,12,27720,27,0,0.322,Medio
+Servicio a Cliente,Operativo,Presencial,4,6,21800,52,0,0.254,Bajo
+Operaciones,Gerencia,Presencial,5,8,55800,31,0,0.183,Bajo
+Tecnología,Profesional,Presencial,4,3,31050,10,0,0.273,Bajo
+Logística,Operativo,Híbrido,4,17,19000,14,0,0.443,Medio
+Tecnología,Profesional,Presencial,4,10,34100,30,0,0.378,Medio
+Ventas,Operativo,Híbrido,3,8,26460,24,0,0.603,Alto
+Ventas,Profesional,Presencial,3,2,29070,70,0,0.583,Medio
+Operaciones,Profesional,Híbrido,4,5,31500,23,0,0.343,Medio
+Tecnología,Operativo,Remoto,3,16,28200,22,0,0.736,Alto
+Servicio a Cliente,Coordinación,Presencial,4,9,36900,20,0,0.457,Medio
+Servicio a Cliente,Operativo,Remoto,3,14,30400,18,0,0.727,Alto
+Operaciones,Profesional,Híbrido,3,7,31770,19,0,0.675,Alto
+Finanzas,Profesional,Remoto,4,5,33500,12,0,0.429,Medio
+Manufactura,Gerencia,Presencial,4,3,45800,41,0,0.319,Medio
+Logística,Profesional,Remoto,4,9,33200,33,0,0.366,Medio
+Operaciones,Gerencia,Presencial,4,6,53730,32,0,0.356,Medio
+Servicio a Cliente,Operativo,Presencial,3,11,33800,8,0,0.716,Alto
+Logística,Coordinación,Remoto,3,7,50600,48,0,0.587,Medio
+Operaciones,Operativo,Remoto,3,13,28890,52,0,0.689,Alto
+Operaciones,Profesional,Presencial,3,7,27990,97,0,0.669,Alto
+Logística,Operativo,Presencial,3,15,22050,50,0,0.632,Alto
+Operaciones,Dirección,Remoto,5,4,71370,110,0,0.127,Bajo
+Tecnología,Gerencia,Híbrido,4,11,46440,21,0,0.331,Medio
+Servicio a Cliente,Profesional,Presencial,3,17,39870,101,0,0.609,Alto
+Tecnología,Profesional,Presencial,4,3,36630,51,1,0.374,Medio
+Ventas,Profesional,Presencial,4,4,37800,47,0,0.316,Medio
+Ventas,Operativo,Presencial,3,13,20160,31,0,0.633,Alto
+Operaciones,Profesional,Híbrido,4,10,26370,27,0,0.451,Medio
+Servicio a Cliente,Profesional,Presencial,3,6,45600,22,0,0.673,Alto
+Manufactura,Profesional,Híbrido,4,13,38160,103,0,0.333,Medio
+Operaciones,Operativo,Presencial,4,17,23760,31,0,0.428,Medio
+Manufactura,Gerencia,Híbrido,4,7,50310,52,0,0.342,Medio
+Servicio a Cliente,Operativo,Presencial,3,19,23310,60,0,0.655,Alto
+Operaciones,Profesional,Híbrido,4,5,37600,59,0,0.313,Medio
+Logística,Operativo,Híbrido,4,11,24480,41,0,0.369,Medio
+Finanzas,Operativo,Híbrido,4,14,28710,100,0,0.411,Medio
+Logística,Operativo,Presencial,4,16,19270,49,0,0.398,Medio
+Servicio a Cliente,Operativo,Híbrido,4,12,15200,22,0,0.39,Medio
+Logística,Profesional,Presencial,3,7,32220,28,1,0.732,Alto
+Servicio a Cliente,Profesional,Presencial,4,7,21510,9,0,0.441,Medio
+Operaciones,Profesional,Híbrido,4,6,34100,45,0,0.403,Medio
+Recursos Humanos,Profesional,Presencial,4,9,33400,55,0,0.345,Medio
+Tecnología,Operativo,Presencial,4,13,28600,58,0,0.446,Medio
+Tecnología,Operativo,Remoto,4,16,33480,51,0,0.406,Medio
+Logística,Profesional,Presencial,4,15,21330,31,0,0.41,Medio
+Servicio a Cliente,Profesional,Híbrido,4,2,44370,36,0,0.315,Medio
+Finanzas,Profesional,Híbrido,3,9,34200,36,0,0.676,Alto
+Ventas,Operativo,Presencial,4,13,28200,70,0,0.291,Bajo
+Ventas,Coordinación,Presencial,3,12,33120,6,0,0.585,Medio
+Ventas,Operativo,Presencial,3,21,30100,25,0,0.767,Alto
+Manufactura,Profesional,Híbrido,3,5,31410,15,0,0.591,Medio
+Ventas,Operativo,Híbrido,4,14,28300,126,0,0.314,Medio
+Operaciones,Profesional,Presencial,3,8,26000,80,0,0.621,Alto
+Operaciones,Profesional,Híbrido,4,13,32040,26,0,0.482,Medio
+Recursos Humanos,Profesional,Híbrido,3,8,35640,11,0,0.622,Alto
+Ventas,Operativo,Híbrido,4,17,22200,14,0,0.445,Medio
+Servicio a Cliente,Profesional,Presencial,4,9,39780,70,1,0.407,Medio
+Tecnología,Operativo,Presencial,4,11,30200,9,0,0.405,Medio
+Operaciones,Profesional,Presencial,5,6,28620,36,0,0.159,Bajo
+Operaciones,Operativo,Híbrido,4,17,35400,62,0,0.404,Medio
+Manufactura,Operativo,Presencial,4,16,21510,13,0,0.437,Medio
+Servicio a Cliente,Profesional,Híbrido,5,5,32310,36,0,0.201,Bajo
+Manufactura,Operativo,Remoto,4,15,22320,26,0,0.57,Medio
+Ventas,Operativo,Presencial,3,26,22050,24,0,0.794,Alto
+Servicio a Cliente,Coordinación,Híbrido,5,5,27180,21,0,0.124,Bajo
+Servicio a Cliente,Coordinación,Presencial,4,7,46900,66,0,0.327,Medio
+Manufactura,Coordinación,Híbrido,4,12,36810,91,0,0.409,Medio
+Operaciones,Operativo,Presencial,4,11,30690,30,0,0.459,Medio
+Operaciones,Profesional,Remoto,3,5,41040,47,0,0.564,Medio
+Operaciones,Coordinación,Presencial,3,6,46620,37,0,0.587,Medio
+Operaciones,Operativo,Remoto,3,16,21900,7,1,0.745,Alto
+Tecnología,Coordinación,Presencial,4,7,40300,29,0,0.433,Medio
+Servicio a Cliente,Operativo,Híbrido,4,9,17370,5,0,0.459,Medio
+Tecnología,Gerencia,Presencial,4,10,68800,25,0,0.333,Medio
+Tecnología,Profesional,Presencial,5,7,31400,35,0,0.166,Bajo
+Manufactura,Profesional,Remoto,4,7,21150,59,0,0.465,Medio
+Recursos Humanos,Profesional,Presencial,4,10,37980,44,0,0.441,Medio
+Tecnología,Operativo,Híbrido,3,15,31500,67,0,0.621,Alto
+Logística,Operativo,Híbrido,4,17,30420,18,0,0.447,Medio
+Servicio a Cliente,Coordinación,Presencial,4,11,55000,84,1,0.346,Medio
+Manufactura,Profesional,Presencial,3,3,45300,91,0,0.581,Medio
+Operaciones,Profesional,Remoto,3,10,34500,5,0,0.712,Alto
+Manufactura,Operativo,Híbrido,4,8,9810,8,0,0.367,Medio
+Ventas,Profesional,Remoto,4,8,35700,35,0,0.358,Medio
+Servicio a Cliente,Operativo,Híbrido,3,11,27800,23,0,0.555,Medio
+Manufactura,Operativo,Híbrido,4,21,21060,26,0,0.466,Medio
+Recursos Humanos,Gerencia,Híbrido,4,6,56900,44,0,0.497,Medio
+Tecnología,Profesional,Presencial,3,11,28170,69,0,0.584,Medio
+Operaciones,Profesional,Remoto,4,8,28800,17,0,0.446,Medio
+Manufactura,Dirección,Híbrido,5,12,81400,76,0,0.237,Bajo
+Tecnología,Operativo,Híbrido,4,12,35100,20,0,0.405,Medio
+Finanzas,Gerencia,Remoto,5,6,62100,137,0,0.119,Bajo
+Ventas,Profesional,Presencial,3,10,35550,84,0,0.565,Medio
+Manufactura,Profesional,Presencial,3,5,26190,22,0,0.58,Medio
+Finanzas,Operativo,Presencial,3,11,24660,11,0,0.708,Alto
+Operaciones,Operativo,Híbrido,4,17,31050,22,0,0.443,Medio
+Servicio a Cliente,Profesional,Presencial,4,8,23130,19,0,0.365,Medio
+Operaciones,Operativo,Presencial,4,12,25380,54,0,0.365,Medio
+Operaciones,Operativo,Híbrido,4,15,23850,5,0,0.438,Medio
+Ventas,Profesional,Presencial,4,3,33750,8,0,0.343,Medio
+Ventas,Coordinación,Presencial,3,8,51480,53,1,0.59,Medio
+Ventas,Operativo,Presencial,3,12,36100,19,0,0.647,Alto
+Ventas,Coordinación,Presencial,3,5,40230,25,0,0.586,Medio
+Servicio a Cliente,Gerencia,Presencial,2,13,62800,62,1,0.862,Alto
+Ventas,Coordinación,Presencial,4,11,48700,71,0,0.355,Medio
+Ventas,Coordinación,Presencial,4,6,44900,81,0,0.374,Medio
+Ventas,Profesional,Presencial,4,10,34470,59,0,0.423,Medio
+Operaciones,Operativo,Remoto,3,12,25560,31,0,0.629,Alto
+Tecnología,Operativo,Presencial,4,22,25600,29,0,0.475,Medio
+Manufactura,Gerencia,Presencial,2,21,51900,26,0,0.872,Alto
+Tecnología,Profesional,Híbrido,4,8,28620,13,0,0.375,Medio
+Operaciones,Coordinación,Presencial,3,9,38700,17,1,0.627,Alto
+Servicio a Cliente,Gerencia,Presencial,4,9,54300,74,0,0.413,Medio
+Ventas,Operativo,Híbrido,4,11,23220,20,1,0.465,Medio
+Logística,Operativo,Presencial,4,10,26100,13,0,0.389,Medio
+Ventas,Profesional,Remoto,4,12,39060,79,0,0.423,Medio
+Operaciones,Operativo,Presencial,3,14,17730,42,0,0.629,Alto
+Logística,Profesional,Híbrido,5,4,35300,105,0,0.118,Bajo
+Tecnología,Coordinación,Remoto,5,6,52830,97,1,0.135,Bajo
+Recursos Humanos,Profesional,Remoto,3,14,33600,14,0,0.666,Alto
+Ventas,Operativo,Presencial,4,15,22230,33,0,0.485,Medio
+Tecnología,Coordinación,Híbrido,4,9,40140,15,0,0.464,Medio
+Logística,Operativo,Presencial,4,9,30500,15,0,0.312,Medio
+Tecnología,Gerencia,Híbrido,4,11,57780,26,0,0.406,Medio
+Manufactura,Operativo,Híbrido,3,17,28980,55,0,0.648,Alto
+Tecnología,Coordinación,Presencial,4,6,47600,55,0,0.33,Medio
+Finanzas,Profesional,Presencial,4,4,31100,51,0,0.309,Medio
+Servicio a Cliente,Profesional,Híbrido,5,9,46900,31,0,0.142,Bajo
+Manufactura,Profesional,Presencial,4,7,37530,57,0,0.402,Medio
+Ventas,Operativo,Híbrido,3,19,18720,12,1,0.759,Alto
+Logística,Profesional,Presencial,4,6,44400,42,0,0.274,Bajo
+Ventas,Coordinación,Híbrido,5,8,39060,36,0,0.173,Bajo
+Finanzas,Coordinación,Presencial,5,8,49320,29,0,0.181,Bajo
+Ventas,Operativo,Híbrido,4,16,33800,43,0,0.491,Medio
+Manufactura,Profesional,Presencial,3,9,26280,16,0,0.544,Medio
+Finanzas,Coordinación,Híbrido,4,13,45720,52,0,0.464,Medio
+Operaciones,Coordinación,Híbrido,4,6,46170,36,0,0.347,Medio
+Operaciones,Profesional,Presencial,4,11,45090,9,0,0.415,Medio
+Tecnología,Operativo,Híbrido,4,20,20100,35,0,0.525,Medio
+Finanzas,Gerencia,Híbrido,4,7,65600,23,0,0.456,Medio
+Logística,Operativo,Presencial,4,22,23850,76,0,0.351,Medio
+Manufactura,Operativo,Híbrido,4,11,14490,13,0,0.39,Medio
+Operaciones,Coordinación,Presencial,3,13,44900,14,1,0.731,Alto
+Servicio a Cliente,Operativo,Híbrido,3,10,22590,47,0,0.732,Alto
+Operaciones,Coordinación,Remoto,4,6,40100,32,0,0.347,Medio
+Operaciones,Operativo,Híbrido,4,21,26200,30,0,0.466,Medio
+Manufactura,Coordinación,Presencial,4,12,57000,138,0,0.305,Medio
+Ventas,Gerencia,Presencial,3,6,53910,56,0,0.646,Alto
+Logística,Dirección,Híbrido,4,7,61100,27,0,0.374,Medio
+Recursos Humanos,Gerencia,Presencial,4,8,49950,8,0,0.322,Medio
+Finanzas,Coordinación,Híbrido,5,5,46100,26,0,0.167,Bajo
+Operaciones,Operativo,Híbrido,3,12,24800,12,0,0.774,Alto
+Manufactura,Gerencia,Híbrido,4,3,63400,17,0,0.427,Medio
+Ventas,Gerencia,Presencial,4,6,58400,17,0,0.374,Medio
+Operaciones,Profesional,Híbrido,3,11,28800,72,0,0.581,Medio
+Manufactura,Profesional,Presencial,4,3,27990,10,0,0.337,Medio
+Manufactura,Operativo,Presencial,3,13,24300,67,0,0.672,Alto
+Operaciones,Profesional,Híbrido,5,7,42900,49,0,0.162,Bajo
+Tecnología,Profesional,Híbrido,5,13,43900,48,0,0.247,Bajo
+Finanzas,Profesional,Presencial,4,10,40860,16,0,0.473,Medio
+Operaciones,Profesional,Híbrido,4,10,37500,61,0,0.349,Medio
+Ventas,Profesional,Presencial,4,6,39200,14,0,0.295,Bajo
+Recursos Humanos,Operativo,Presencial,4,12,16560,92,1,0.394,Medio
+Finanzas,Gerencia,Presencial,4,12,55710,73,1,0.365,Medio
+Logística,Operativo,Presencial,3,15,19080,103,1,0.717,Alto
+Ventas,Operativo,Presencial,3,17,21780,36,1,0.661,Alto
+Logística,Operativo,Híbrido,3,12,38340,32,0,0.636,Alto
+Manufactura,Coordinación,Híbrido,5,10,43200,26,0,0.191,Bajo
+Manufactura,Coordinación,Presencial,3,8,41310,136,0,0.497,Medio
+Operaciones,Operativo,Presencial,4,17,25110,55,0,0.405,Medio
+Ventas,Operativo,Presencial,3,12,20400,12,0,0.57,Medio
+Ventas,Profesional,Presencial,3,11,28890,85,0,0.568,Medio
+Manufactura,Operativo,Híbrido,3,12,34780,31,0,0.704,Alto
+Recursos Humanos,Coordinación,Híbrido,4,9,51500,2,1,0.486,Medio
+Manufactura,Operativo,Híbrido,5,23,25900,19,0,0.333,Medio
+Manufactura,Profesional,Presencial,4,10,34900,73,0,0.336,Medio
+Operaciones,Operativo,Presencial,4,12,23300,49,0,0.368,Medio
+Ventas,Profesional,Híbrido,4,12,41220,56,0,0.373,Medio
+Manufactura,Profesional,Híbrido,4,12,39700,85,0,0.344,Medio
+Manufactura,Operativo,Presencial,3,11,9000,7,1,0.703,Alto
+Manufactura,Operativo,Presencial,3,17,38400,19,0,0.75,Alto
+Recursos Humanos,Operativo,Remoto,2,17,25800,37,1,0.84,Alto
+Servicio a Cliente,Operativo,Presencial,4,18,25560,74,0,0.47,Medio
+Ventas,Gerencia,Remoto,4,10,56880,14,0,0.409,Medio
+Tecnología,Operativo,Híbrido,5,9,27000,27,0,0.179,Bajo
+Logística,Operativo,Presencial,4,21,26190,35,1,0.46,Medio
+Servicio a Cliente,Operativo,Presencial,4,10,19170,19,0,0.454,Medio
+Tecnología,Coordinación,Remoto,3,8,35280,35,0,0.67,Alto
+Logística,Gerencia,Presencial,4,4,59100,31,0,0.278,Bajo
+Logística,Coordinación,Presencial,4,4,54600,23,1,0.282,Bajo
+Recursos Humanos,Profesional,Presencial,4,11,32900,61,0,0.429,Medio
+Ventas,Coordinación,Presencial,4,11,38700,53,0,0.366,Medio
+Operaciones,Profesional,Híbrido,4,9,39780,63,0,0.341,Medio
+Operaciones,Coordinación,Presencial,4,8,40770,67,0,0.265,Bajo
+Ventas,Coordinación,Híbrido,5,4,42900,9,0,0.171,Bajo
+Ventas,Operativo,Híbrido,5,13,21200,10,0,0.265,Bajo
+Ventas,Profesional,Presencial,5,7,36200,57,0,0.155,Bajo
+Tecnología,Operativo,Híbrido,4,14,13230,25,1,0.479,Medio
+Tecnología,Operativo,Presencial,4,13,20800,22,0,0.402,Medio
+Logística,Coordinación,Híbrido,4,4,42480,19,0,0.419,Medio
+Operaciones,Operativo,Presencial,4,12,27200,64,0,0.356,Medio
+Manufactura,Coordinación,Híbrido,4,8,57800,130,0,0.283,Bajo
+Recursos Humanos,Dirección,Híbrido,4,7,81000,66,0,0.422,Medio
+Logística,Profesional,Híbrido,3,8,44200,24,0,0.686,Alto
+Servicio a Cliente,Operativo,Presencial,3,8,31300,62,1,0.642,Alto
+Logística,Profesional,Presencial,3,9,30150,9,0,0.629,Alto
+Logística,Coordinación,Remoto,4,15,38340,30,0,0.422,Medio
+Manufactura,Operativo,Remoto,3,23,21060,7,1,0.788,Alto
+Ventas,Operativo,Híbrido,3,17,27600,25,0,0.675,Alto
+Manufactura,Profesional,Presencial,4,11,40700,40,0,0.534,Medio
+Tecnología,Gerencia,Presencial,5,12,66300,146,0,0.14,Bajo
+Servicio a Cliente,Operativo,Remoto,4,12,25800,78,0,0.342,Medio
+Manufactura,Operativo,Presencial,4,18,25200,7,0,0.463,Medio
+Tecnología,Dirección,Híbrido,4,6,74900,7,0,0.394,Medio
+Manufactura,Operativo,Presencial,4,12,29100,19,0,0.479,Medio
+Operaciones,Operativo,Híbrido,4,13,25020,111,0,0.389,Medio
+Operaciones,Profesional,Presencial,4,11,26370,7,0,0.481,Medio
+Operaciones,Operativo,Presencial,3,14,16920,20,0,0.65,Alto
+Servicio a Cliente,Operativo,Presencial,4,16,17820,20,0,0.427,Medio
+Ventas,Profesional,Remoto,3,5,37700,47,0,0.484,Medio
+Logística,Profesional,Híbrido,4,5,40000,63,0,0.311,Medio
+Finanzas,Profesional,Híbrido,4,8,27900,54,0,0.407,Medio
+Operaciones,Operativo,Remoto,5,16,19710,43,0,0.203,Bajo
+Operaciones,Profesional,Presencial,3,8,35900,9,0,0.625,Alto
+Logística,Profesional,Remoto,3,13,30300,38,1,0.633,Alto
+Manufactura,Coordinación,Presencial,3,10,46350,86,0,0.644,Alto

@@ -1,0 +1,321 @@
+id_colaborador,departamento,nivel_puesto,modalidad_trabajo,satisfaccion_laboral,horas_extra_mes,salario_vs_mercado,antiguedad_meses,rotacion,probabilidad_rotacion,prediccion_rotacion,riesgo
+10343,Recursos Humanos,Operativo,Presencial,3,11,0.77,10,1,0.41,0,Medio
+10247,Tecnología,Profesional,Remoto,4,8,0.92,26,0,0.03,0,Bajo
+11177,Ventas,Operativo,Híbrido,4,14,0.99,34,0,0.11,0,Bajo
+11139,Operaciones,Operativo,Presencial,4,15,1.04,28,0,0.12,0,Bajo
+10630,Recursos Humanos,Profesional,Híbrido,4,6,1.0,23,1,0.06,0,Bajo
+10569,Manufactura,Profesional,Híbrido,4,6,1.15,18,0,0.04,0,Bajo
+10029,Operaciones,Profesional,Remoto,3,7,0.87,61,0,0.05,0,Bajo
+10213,Operaciones,Operativo,Presencial,3,21,0.95,103,0,0.19,0,Bajo
+10172,Ventas,Gerencia,Presencial,4,5,0.91,29,0,0.13,0,Bajo
+10892,Servicio a Cliente,Gerencia,Remoto,3,8,0.66,21,0,0.2,0,Bajo
+10841,Operaciones,Coordinación,Presencial,4,6,1.14,66,0,0.02,0,Bajo
+11364,Operaciones,Coordinación,Presencial,3,12,0.95,18,0,0.11,0,Bajo
+11007,Servicio a Cliente,Operativo,Presencial,4,11,0.99,19,0,0.09,0,Bajo
+10670,Ventas,Gerencia,Híbrido,2,8,0.78,41,1,0.38,0,Medio
+10985,Operaciones,Profesional,Presencial,4,4,0.84,28,0,0.07,0,Bajo
+10232,Ventas,Coordinación,Presencial,4,7,1.11,49,0,0.12,0,Bajo
+10494,Manufactura,Profesional,Presencial,3,5,0.99,15,0,0.17,0,Bajo
+11209,Manufactura,Coordinación,Híbrido,4,8,1.06,50,0,0.06,0,Bajo
+11043,Tecnología,Profesional,Presencial,4,9,0.85,44,0,0.04,0,Bajo
+11387,Finanzas,Profesional,Remoto,4,5,0.95,12,0,0.04,0,Bajo
+11076,Manufactura,Gerencia,Remoto,5,14,0.93,40,0,0.01,0,Bajo
+10319,Manufactura,Coordinación,Híbrido,5,4,1.04,35,0,0.02,0,Bajo
+10960,Ventas,Coordinación,Remoto,4,8,0.9,16,0,0.04,0,Bajo
+11142,Recursos Humanos,Coordinación,Híbrido,4,6,0.96,41,0,0.04,0,Bajo
+11333,Tecnología,Coordinación,Híbrido,4,6,0.87,37,0,0.03,0,Bajo
+11339,Logística,Profesional,Híbrido,4,10,0.94,16,1,0.11,0,Bajo
+10373,Manufactura,Operativo,Remoto,4,13,1.08,14,0,0.03,0,Bajo
+10334,Logística,Operativo,Híbrido,4,20,0.95,30,0,0.2,0,Bajo
+11317,Tecnología,Operativo,Presencial,4,12,0.91,51,0,0.02,0,Bajo
+11354,Manufactura,Gerencia,Presencial,3,9,0.96,13,0,0.1,0,Bajo
+11443,Operaciones,Profesional,Remoto,3,5,0.84,47,0,0.18,0,Bajo
+11597,Operaciones,Operativo,Remoto,5,16,1.1,43,0,0.03,0,Bajo
+11238,Ventas,Profesional,Híbrido,4,10,0.94,63,0,0.01,0,Bajo
+11147,Finanzas,Coordinación,Híbrido,4,7,1.1,8,0,0.08,0,Bajo
+10867,Logística,Profesional,Presencial,4,6,0.85,27,0,0.18,0,Bajo
+10456,Operaciones,Profesional,Presencial,4,8,0.93,72,0,0.12,0,Bajo
+10510,Operaciones,Operativo,Remoto,3,21,0.94,51,0,0.23,0,Bajo
+11414,Servicio a Cliente,Profesional,Presencial,4,7,1.03,9,0,0.09,0,Bajo
+10470,Ventas,Operativo,Presencial,3,13,1.1,4,0,0.25,0,Bajo
+10332,Manufactura,Coordinación,Híbrido,4,16,0.86,49,0,0.08,0,Bajo
+11460,Manufactura,Operativo,Híbrido,4,21,1.12,26,0,0.11,0,Bajo
+11140,Finanzas,Profesional,Presencial,4,7,0.98,9,1,0.03,0,Bajo
+10312,Ventas,Gerencia,Híbrido,3,14,1.12,40,0,0.17,0,Bajo
+10519,Operaciones,Gerencia,Presencial,5,9,1.03,17,0,0.05,0,Bajo
+10770,Tecnología,Profesional,Híbrido,4,10,0.93,23,0,0.08,0,Bajo
+11267,Operaciones,Operativo,Remoto,4,15,1.2,57,0,0.11,0,Bajo
+11292,Tecnología,Operativo,Híbrido,4,19,0.97,32,0,0.04,0,Bajo
+11464,Manufactura,Dirección,Híbrido,5,12,1.26,76,0,0.08,0,Bajo
+10629,Tecnología,Coordinación,Presencial,3,10,0.98,27,0,0.24,0,Bajo
+10989,Manufactura,Profesional,Híbrido,4,4,1.13,24,0,0.07,0,Bajo
+11486,Operaciones,Coordinación,Presencial,3,9,0.82,17,1,0.27,0,Bajo
+11485,Tecnología,Profesional,Híbrido,4,8,1.01,13,0,0.03,0,Bajo
+11439,Servicio a Cliente,Coordinación,Híbrido,5,5,0.93,21,0,0.02,0,Bajo
+11423,Ventas,Coordinación,Presencial,3,12,1.18,6,0,0.08,0,Bajo
+10420,Servicio a Cliente,Profesional,Remoto,4,7,1.1,44,1,0.05,0,Bajo
+10724,Servicio a Cliente,Profesional,Remoto,4,12,0.93,35,0,0.08,0,Bajo
+10723,Operaciones,Profesional,Híbrido,4,2,1.09,59,0,0.01,0,Bajo
+10060,Operaciones,Operativo,Presencial,4,11,0.88,82,0,0.05,0,Bajo
+10166,Manufactura,Gerencia,Híbrido,4,3,1.05,77,0,0.03,0,Bajo
+10603,Logística,Coordinación,Híbrido,5,9,0.98,180,0,0.04,0,Bajo
+10032,Servicio a Cliente,Profesional,Presencial,3,10,1.03,84,1,0.17,0,Bajo
+10787,Logística,Operativo,Híbrido,3,13,0.95,13,0,0.27,0,Bajo
+11370,Manufactura,Operativo,Presencial,3,14,0.9,84,0,0.18,0,Bajo
+11160,Recursos Humanos,Operativo,Híbrido,4,21,1.02,73,0,0.07,0,Bajo
+10261,Operaciones,Coordinación,Presencial,4,8,1.1,20,0,0.03,0,Bajo
+11253,Operaciones,Coordinación,Híbrido,3,10,0.87,38,0,0.16,0,Bajo
+11006,Ventas,Operativo,Híbrido,5,14,1.0,10,0,0.07,0,Bajo
+10620,Operaciones,Operativo,Presencial,4,13,1.08,9,0,0.13,0,Bajo
+10866,Logística,Profesional,Remoto,4,9,0.82,40,0,0.13,0,Bajo
+10022,Manufactura,Profesional,Remoto,4,5,1.18,192,0,0.01,0,Bajo
+11416,Recursos Humanos,Profesional,Presencial,4,9,1.0,55,0,0.02,0,Bajo
+10184,Manufactura,Coordinación,Presencial,4,7,1.04,9,0,0.05,0,Bajo
+10703,Operaciones,Profesional,Presencial,4,15,0.95,64,0,0.11,0,Bajo
+11090,Ventas,Operativo,Remoto,4,6,0.9,15,0,0.15,0,Bajo
+10898,Manufactura,Operativo,Híbrido,4,14,0.85,76,0,0.08,0,Bajo
+10493,Tecnología,Operativo,Híbrido,3,18,1.03,56,1,0.21,0,Bajo
+10585,Servicio a Cliente,Operativo,Presencial,4,11,0.88,64,0,0.05,0,Bajo
+11150,Logística,Operativo,Presencial,3,16,1.14,53,0,0.08,0,Bajo
+10216,Finanzas,Operativo,Presencial,3,18,1.12,38,0,0.21,0,Bajo
+10438,Ventas,Profesional,Presencial,4,7,0.91,70,0,0.11,0,Bajo
+11501,Finanzas,Profesional,Presencial,4,4,1.21,51,0,0.05,0,Bajo
+11137,Ventas,Dirección,Híbrido,4,10,1.21,19,0,0.04,0,Bajo
+10015,Ventas,Operativo,Híbrido,3,9,0.81,12,0,0.18,0,Bajo
+10105,Recursos Humanos,Operativo,Presencial,3,13,1.03,60,0,0.08,0,Bajo
+10278,Ventas,Profesional,Híbrido,4,9,1.0,21,0,0.1,0,Bajo
+11269,Ventas,Gerencia,Presencial,3,7,0.76,59,1,0.13,0,Bajo
+11141,Manufactura,Operativo,Híbrido,5,14,0.98,26,1,0.05,0,Bajo
+10542,Tecnología,Coordinación,Híbrido,4,8,1.23,25,0,0.05,0,Bajo
+10966,Ventas,Dirección,Presencial,5,5,0.93,126,0,0.09,0,Bajo
+10814,Tecnología,Operativo,Presencial,2,15,0.77,49,0,0.37,0,Medio
+10380,Finanzas,Operativo,Remoto,4,15,1.04,17,0,0.02,0,Bajo
+10129,Operaciones,Coordinación,Híbrido,4,6,0.93,79,0,0.02,0,Bajo
+11559,Tecnología,Operativo,Híbrido,5,9,1.14,27,0,0.01,0,Bajo
+11198,Tecnología,Coordinación,Presencial,4,2,1.12,18,0,0.03,0,Bajo
+10449,Operaciones,Profesional,Híbrido,3,8,0.97,63,0,0.04,0,Bajo
+11045,Operaciones,Profesional,Presencial,4,10,0.98,41,0,0.05,0,Bajo
+10599,Servicio a Cliente,Coordinación,Presencial,3,6,0.83,54,1,0.25,0,Bajo
+11233,Operaciones,Operativo,Remoto,3,16,0.92,32,0,0.09,0,Bajo
+10250,Ventas,Operativo,Presencial,3,12,0.87,57,0,0.2,0,Bajo
+11073,Ventas,Dirección,Presencial,5,8,1.25,33,0,0.03,0,Bajo
+10870,Manufactura,Gerencia,Presencial,3,7,0.84,39,0,0.14,0,Bajo
+10551,Ventas,Profesional,Híbrido,4,12,1.2,51,0,0.0,0,Bajo
+11134,Finanzas,Operativo,Híbrido,4,16,0.97,39,0,0.04,0,Bajo
+10818,Tecnología,Profesional,Híbrido,4,4,1.17,80,0,0.05,0,Bajo
+10082,Ventas,Profesional,Presencial,3,8,0.84,22,1,0.32,0,Medio
+10717,Tecnología,Operativo,Presencial,3,8,0.82,113,0,0.13,0,Bajo
+10140,Operaciones,Operativo,Híbrido,3,17,1.01,30,0,0.13,0,Bajo
+10014,Logística,Operativo,Presencial,5,9,1.18,44,0,0.03,0,Bajo
+11450,Manufactura,Profesional,Remoto,4,7,1.03,59,0,0.06,0,Bajo
+11078,Ventas,Operativo,Presencial,3,13,0.8,27,0,0.2,0,Bajo
+10811,Operaciones,Operativo,Híbrido,3,8,0.91,15,1,0.07,0,Bajo
+11579,Servicio a Cliente,Operativo,Presencial,3,8,1.1,62,1,0.13,0,Bajo
+10767,Operaciones,Profesional,Presencial,4,7,0.99,43,0,0.0,0,Bajo
+10523,Operaciones,Profesional,Híbrido,4,7,0.85,22,0,0.05,0,Bajo
+10860,Ventas,Operativo,Presencial,4,14,1.16,38,0,0.04,0,Bajo
+10505,Ventas,Profesional,Híbrido,3,9,0.94,6,0,0.09,0,Bajo
+11360,Operaciones,Profesional,Híbrido,5,8,0.85,47,0,0.08,0,Bajo
+11352,Logística,Operativo,Híbrido,4,12,1.07,81,1,0.09,0,Bajo
+10631,Servicio a Cliente,Operativo,Presencial,4,10,1.0,19,0,0.08,0,Bajo
+10955,Servicio a Cliente,Gerencia,Presencial,3,7,1.15,62,1,0.14,0,Bajo
+10453,Finanzas,Profesional,Presencial,4,11,0.95,59,0,0.0,0,Bajo
+10831,Tecnología,Operativo,Presencial,4,13,1.03,133,0,0.04,0,Bajo
+10530,Manufactura,Operativo,Remoto,4,19,1.04,40,0,0.18,0,Bajo
+10935,Recursos Humanos,Operativo,Presencial,3,9,1.09,30,0,0.09,0,Bajo
+10327,Recursos Humanos,Coordinación,Presencial,3,6,0.74,22,0,0.28,0,Bajo
+11527,Manufactura,Gerencia,Híbrido,4,3,0.9,17,0,0.04,0,Bajo
+11281,Manufactura,Coordinación,Remoto,3,7,0.79,45,0,0.19,0,Bajo
+11136,Manufactura,Gerencia,Presencial,4,4,1.02,20,0,0.04,0,Bajo
+10047,Ventas,Coordinación,Presencial,4,6,0.99,36,0,0.16,0,Bajo
+11357,Ventas,Profesional,Híbrido,4,4,1.08,37,1,0.02,0,Bajo
+10771,Manufactura,Operativo,Presencial,3,14,1.11,28,0,0.16,0,Bajo
+11510,Finanzas,Coordinación,Híbrido,4,13,1.2,52,0,0.05,0,Bajo
+11074,Servicio a Cliente,Coordinación,Presencial,4,6,0.95,63,0,0.05,0,Bajo
+10009,Operaciones,Gerencia,Presencial,3,5,0.78,37,0,0.05,0,Bajo
+10088,Ventas,Gerencia,Presencial,3,11,1.1,17,1,0.26,0,Bajo
+10489,Tecnología,Profesional,Presencial,4,6,0.82,59,0,0.08,0,Bajo
+11599,Logística,Profesional,Remoto,3,13,0.75,38,1,0.16,0,Bajo
+10589,Operaciones,Profesional,Remoto,4,5,0.97,37,1,0.03,0,Bajo
+10532,Finanzas,Coordinación,Presencial,4,10,0.9,29,0,0.11,0,Bajo
+11373,Ventas,Operativo,Híbrido,4,15,0.91,40,0,0.17,0,Bajo
+10191,Servicio a Cliente,Profesional,Presencial,3,14,0.9,75,0,0.18,0,Bajo
+11401,Ventas,Operativo,Presencial,3,13,0.85,31,0,0.1,0,Bajo
+10445,Manufactura,Profesional,Presencial,4,6,1.0,31,0,0.05,0,Bajo
+11100,Operaciones,Operativo,Remoto,5,15,1.11,10,0,0.06,0,Bajo
+10230,Operaciones,Profesional,Presencial,4,7,1.21,21,0,0.04,0,Bajo
+10941,Manufactura,Operativo,Remoto,4,10,1.12,57,0,0.08,0,Bajo
+10002,Ventas,Operativo,Híbrido,4,6,0.89,41,0,0.04,0,Bajo
+11303,Recursos Humanos,Profesional,Presencial,5,5,1.0,14,0,0.03,0,Bajo
+11399,Tecnología,Profesional,Presencial,4,3,0.79,51,1,0.11,0,Bajo
+11502,Servicio a Cliente,Profesional,Híbrido,5,9,0.78,31,0,0.11,0,Bajo
+10837,Recursos Humanos,Profesional,Presencial,4,8,1.32,11,0,0.05,0,Bajo
+10674,Finanzas,Coordinación,Remoto,4,5,1.07,13,0,0.02,0,Bajo
+11187,Ventas,Operativo,Remoto,3,10,0.93,33,0,0.14,0,Bajo
+11288,Manufactura,Profesional,Híbrido,4,7,0.96,29,0,0.09,0,Bajo
+10315,Manufactura,Profesional,Presencial,4,8,1.04,53,0,0.03,0,Bajo
+11428,Operaciones,Profesional,Híbrido,4,13,0.91,26,0,0.09,0,Bajo
+11447,Servicio a Cliente,Operativo,Híbrido,4,9,1.01,5,0,0.07,0,Bajo
+10171,Manufactura,Profesional,Presencial,4,15,0.84,15,0,0.13,0,Bajo
+10257,Logística,Operativo,Presencial,4,11,0.89,131,0,0.14,0,Bajo
+10727,Manufactura,Coordinación,Presencial,4,7,1.01,110,0,0.09,0,Bajo
+10388,Servicio a Cliente,Operativo,Presencial,5,13,1.07,31,0,0.05,0,Bajo
+10214,Recursos Humanos,Gerencia,Híbrido,3,11,0.78,37,0,0.14,0,Bajo
+11191,Ventas,Coordinación,Remoto,5,6,1.13,42,0,0.01,0,Bajo
+11183,Operaciones,Operativo,Híbrido,4,12,1.0,35,0,0.1,0,Bajo
+10795,Operaciones,Gerencia,Remoto,4,12,0.93,39,0,0.09,0,Bajo
+10358,Recursos Humanos,Operativo,Remoto,5,8,1.31,14,0,0.02,0,Bajo
+11521,Manufactura,Coordinación,Presencial,4,12,1.07,138,0,0.11,0,Bajo
+11306,Servicio a Cliente,Gerencia,Híbrido,4,6,1.02,5,0,0.1,0,Bajo
+10611,Tecnología,Operativo,Híbrido,3,10,0.91,44,1,0.12,0,Bajo
+10547,Ventas,Operativo,Remoto,4,9,1.11,121,0,0.01,0,Bajo
+10183,Ventas,Profesional,Híbrido,4,7,0.83,15,0,0.41,0,Medio
+11573,Tecnología,Operativo,Presencial,4,13,0.91,22,0,0.1,0,Bajo
+10562,Manufactura,Operativo,Remoto,5,8,0.99,22,0,0.03,0,Bajo
+10432,Recursos Humanos,Operativo,Presencial,3,19,1.04,49,0,0.3,0,Bajo
+11407,Servicio a Cliente,Operativo,Presencial,3,19,1.03,60,0,0.26,0,Bajo
+10682,Manufactura,Coordinación,Híbrido,4,14,0.94,14,0,0.01,0,Bajo
+10570,Tecnología,Operativo,Híbrido,5,9,1.06,64,0,0.01,0,Bajo
+11094,Manufactura,Coordinación,Presencial,4,7,0.92,7,0,0.06,0,Bajo
+11257,Recursos Humanos,Profesional,Híbrido,5,6,1.08,50,0,0.0,0,Bajo
+11384,Servicio a Cliente,Coordinación,Presencial,4,9,0.9,20,0,0.11,0,Bajo
+10044,Manufactura,Profesional,Remoto,3,5,0.95,126,0,0.12,0,Bajo
+10993,Recursos Humanos,Profesional,Presencial,3,9,1.01,15,0,0.05,0,Bajo
+10356,Ventas,Operativo,Presencial,3,11,1.01,73,0,0.09,0,Bajo
+11167,Logística,Profesional,Presencial,4,7,0.94,30,0,0.07,0,Bajo
+11270,Ventas,Coordinación,Remoto,3,12,1.07,51,0,0.08,0,Bajo
+10163,Manufactura,Profesional,Presencial,4,10,0.96,15,0,0.11,0,Bajo
+10740,Ventas,Profesional,Remoto,5,7,1.03,97,0,0.05,0,Bajo
+10920,Tecnología,Operativo,Presencial,4,14,1.05,81,0,0.07,0,Bajo
+10627,Recursos Humanos,Gerencia,Presencial,4,10,1.0,31,0,0.06,0,Bajo
+11461,Recursos Humanos,Gerencia,Híbrido,4,6,1.12,44,0,0.06,0,Bajo
+10515,Manufactura,Profesional,Presencial,3,12,0.96,5,0,0.19,0,Bajo
+11442,Operaciones,Operativo,Presencial,4,11,0.99,30,0,0.1,0,Bajo
+11287,Ventas,Operativo,Presencial,3,11,0.9,41,0,0.21,0,Bajo
+11537,Recursos Humanos,Operativo,Presencial,4,12,0.87,92,1,0.1,0,Bajo
+10786,Manufactura,Profesional,Híbrido,4,10,0.76,40,1,0.08,0,Bajo
+10148,Ventas,Profesional,Presencial,5,9,1.07,26,0,0.02,0,Bajo
+10728,Operaciones,Operativo,Híbrido,3,14,0.89,19,0,0.17,0,Bajo
+11515,Logística,Operativo,Presencial,4,22,0.87,76,0,0.18,0,Bajo
+10930,Finanzas,Coordinación,Remoto,3,7,0.99,66,0,0.09,0,Bajo
+11213,Tecnología,Profesional,Híbrido,4,8,1.07,44,0,0.03,0,Bajo
+11001,Operaciones,Profesional,Presencial,4,11,1.03,69,0,0.05,0,Bajo
+10978,Ventas,Coordinación,Híbrido,4,3,0.89,30,0,0.02,0,Bajo
+10745,Ventas,Operativo,Híbrido,5,13,1.1,22,0,0.1,0,Bajo
+11497,Logística,Operativo,Presencial,4,9,1.0,15,0,0.13,0,Bajo
+11500,Tecnología,Coordinación,Presencial,4,6,0.89,55,0,0.06,0,Bajo
+11493,Tecnología,Coordinación,Remoto,5,6,1.09,97,1,0.07,0,Bajo
+10118,Finanzas,Coordinación,Presencial,4,4,1.0,39,0,0.05,0,Bajo
+10109,Operaciones,Coordinación,Híbrido,4,4,0.88,60,0,0.02,0,Bajo
+10806,Operaciones,Operativo,Presencial,3,10,0.95,7,0,0.21,0,Bajo
+10838,Servicio a Cliente,Profesional,Presencial,5,4,1.0,61,0,0.07,0,Bajo
+11550,Manufactura,Profesional,Presencial,4,10,1.29,73,0,0.22,0,Bajo
+10425,Tecnología,Coordinación,Presencial,4,6,1.04,89,0,0.09,0,Bajo
+11404,Manufactura,Profesional,Híbrido,4,13,0.97,103,0,0.06,0,Bajo
+11408,Operaciones,Profesional,Híbrido,4,5,1.11,59,0,0.01,0,Bajo
+11445,Operaciones,Operativo,Remoto,3,16,0.81,7,1,0.32,0,Medio
+10040,Tecnología,Operativo,Presencial,5,20,1.36,26,0,0.06,0,Bajo
+11474,Ventas,Profesional,Presencial,4,3,0.72,8,0,0.13,0,Bajo
+11338,Tecnología,Dirección,Presencial,4,9,0.87,44,0,0.08,0,Bajo
+10273,Operaciones,Coordinación,Presencial,4,7,1.01,15,0,0.01,0,Bajo
+10236,Recursos Humanos,Profesional,Híbrido,3,7,0.92,53,0,0.03,0,Bajo
+11297,Operaciones,Gerencia,Remoto,4,6,0.98,25,0,0.05,0,Bajo
+11337,Operaciones,Operativo,Remoto,4,11,0.98,22,0,0.09,0,Bajo
+11586,Servicio a Cliente,Operativo,Remoto,4,12,1.0,78,0,0.05,0,Bajo
+10074,Manufactura,Profesional,Híbrido,3,8,0.91,17,0,0.18,0,Bajo
+10783,Ventas,Gerencia,Presencial,3,5,0.97,84,0,0.1,0,Bajo
+10226,Servicio a Cliente,Profesional,Híbrido,3,10,0.94,26,0,0.22,0,Bajo
+10888,Operaciones,Operativo,Presencial,3,21,1.12,85,0,0.07,0,Bajo
+10739,Ventas,Operativo,Presencial,3,10,0.78,19,0,0.18,0,Bajo
+10708,Recursos Humanos,Operativo,Presencial,4,15,1.08,14,0,0.08,0,Bajo
+11411,Logística,Operativo,Presencial,4,16,1.19,49,0,0.23,0,Bajo
+11203,Logística,Coordinación,Presencial,4,9,1.05,23,0,0.03,0,Bajo
+10853,Logística,Profesional,Presencial,3,8,0.99,17,0,0.16,0,Bajo
+10113,Manufactura,Operativo,Presencial,3,19,0.94,92,0,0.16,0,Bajo
+10123,Operaciones,Operativo,Presencial,2,21,0.92,26,1,0.35,0,Medio
+11254,Tecnología,Coordinación,Híbrido,4,5,1.09,29,0,0.08,0,Bajo
+10902,Manufactura,Operativo,Presencial,4,13,1.11,86,0,0.09,0,Bajo
+10100,Servicio a Cliente,Gerencia,Híbrido,5,10,1.13,28,0,0.09,0,Bajo
+10718,Operaciones,Coordinación,Híbrido,4,8,0.95,7,0,0.03,0,Bajo
+10715,Recursos Humanos,Operativo,Presencial,3,13,0.79,21,1,0.53,1,Medio
+11173,Manufactura,Operativo,Presencial,4,10,0.99,28,1,0.07,0,Bajo
+11394,Operaciones,Profesional,Presencial,3,7,1.08,97,0,0.17,0,Bajo
+11114,Servicio a Cliente,Operativo,Presencial,4,16,0.92,31,0,0.06,0,Bajo
+11026,Manufactura,Operativo,Presencial,4,13,0.71,80,0,0.12,0,Bajo
+11492,Logística,Profesional,Híbrido,5,4,0.97,105,0,0.01,0,Bajo
+11451,Recursos Humanos,Profesional,Presencial,4,10,1.01,44,0,0.12,0,Bajo
+10839,Ventas,Coordinación,Híbrido,4,9,0.91,16,0,0.01,0,Bajo
+11349,Ventas,Profesional,Híbrido,4,7,0.92,62,0,0.11,0,Bajo
+11186,Logística,Profesional,Presencial,4,5,1.0,74,0,0.06,0,Bajo
+11523,Logística,Dirección,Híbrido,4,7,0.9,27,0,0.07,0,Bajo
+10614,Servicio a Cliente,Operativo,Remoto,5,12,1.28,84,0,0.09,0,Bajo
+10527,Servicio a Cliente,Operativo,Presencial,4,6,0.81,83,0,0.15,0,Bajo
+10969,Tecnología,Profesional,Presencial,4,6,1.01,26,0,0.09,0,Bajo
+11224,Tecnología,Coordinación,Híbrido,5,9,1.09,39,0,0.05,0,Bajo
+11560,Logística,Operativo,Presencial,4,21,0.94,35,1,0.13,0,Bajo
+11381,Ventas,Profesional,Presencial,3,2,1.11,70,0,0.11,0,Bajo
+10664,Operaciones,Gerencia,Híbrido,4,8,1.02,20,0,0.08,0,Bajo
+10452,Logística,Profesional,Presencial,5,9,1.29,166,0,0.04,0,Bajo
+11427,Operaciones,Profesional,Presencial,3,8,0.94,80,0,0.04,0,Bajo
+10173,Manufactura,Coordinación,Presencial,3,7,1.14,3,0,0.13,0,Bajo
+10262,Logística,Operativo,Presencial,4,9,1.03,65,0,0.04,0,Bajo
+10686,Manufactura,Operativo,Híbrido,4,8,0.8,28,0,0.11,0,Bajo
+10581,Ventas,Gerencia,Híbrido,3,8,0.85,24,0,0.14,0,Bajo
+11260,Servicio a Cliente,Profesional,Híbrido,3,5,0.9,34,0,0.2,0,Bajo
+11558,Ventas,Gerencia,Remoto,4,10,0.95,14,0,0.04,0,Bajo
+10977,Ventas,Gerencia,Híbrido,5,8,1.09,10,0,0.02,0,Bajo
+11071,Logística,Coordinación,Presencial,4,2,0.88,77,0,0.07,0,Bajo
+10138,Ventas,Operativo,Remoto,4,17,1.13,28,0,0.07,0,Bajo
+10568,Operaciones,Coordinación,Presencial,5,8,1.05,58,0,0.04,0,Bajo
+10450,Tecnología,Operativo,Híbrido,3,15,1.03,34,0,0.32,0,Medio
+10231,Operaciones,Profesional,Presencial,4,8,0.87,35,0,0.02,0,Bajo
+10698,Tecnología,Operativo,Presencial,4,9,1.03,11,0,0.11,0,Bajo
+10302,Operaciones,Profesional,Híbrido,4,4,0.82,21,0,0.08,0,Bajo
+10649,Finanzas,Coordinación,Presencial,3,11,0.95,34,0,0.3,0,Bajo
+11072,Tecnología,Dirección,Presencial,4,7,1.08,80,0,0.12,0,Bajo
+11286,Servicio a Cliente,Profesional,Presencial,4,10,1.0,26,0,0.08,0,Bajo
+11576,Manufactura,Coordinación,Híbrido,4,8,0.94,130,0,0.03,0,Bajo
+10763,Operaciones,Coordinación,Híbrido,5,8,1.13,17,0,0.02,0,Bajo
+10439,Finanzas,Operativo,Presencial,4,14,1.13,51,0,0.06,0,Bajo
+10426,Recursos Humanos,Profesional,Presencial,4,6,1.07,33,0,0.09,0,Bajo
+11131,Servicio a Cliente,Operativo,Presencial,5,15,1.08,29,0,0.02,0,Bajo
+11330,Operaciones,Operativo,Presencial,4,13,0.88,49,0,0.09,0,Bajo
+11471,Servicio a Cliente,Profesional,Presencial,4,8,1.15,19,0,0.01,0,Bajo
+10626,Ventas,Operativo,Presencial,3,12,0.78,51,0,0.2,0,Bajo
+11506,Ventas,Coordinación,Híbrido,5,8,1.14,36,0,0.03,0,Bajo
+10235,Servicio a Cliente,Profesional,Presencial,3,6,1.06,14,0,0.11,0,Bajo
+10958,Ventas,Profesional,Remoto,3,14,1.17,22,0,0.05,0,Bajo
+10451,Operaciones,Coordinación,Presencial,4,13,0.86,38,1,0.08,0,Bajo
+10720,Servicio a Cliente,Operativo,Remoto,4,11,1.11,45,0,0.1,0,Bajo
+10386,Servicio a Cliente,Profesional,Presencial,3,8,1.07,15,0,0.09,0,Bajo
+10856,Ventas,Coordinación,Híbrido,4,15,1.07,69,0,0.03,0,Bajo
+11466,Finanzas,Gerencia,Remoto,5,6,1.23,137,0,0.04,0,Bajo
+11068,Finanzas,Operativo,Remoto,3,9,0.83,29,0,0.23,0,Bajo
+10295,Logística,Operativo,Presencial,4,12,0.74,90,0,0.08,0,Bajo
+10636,Operaciones,Profesional,Remoto,3,3,0.84,44,1,0.24,0,Bajo
+11169,Logística,Profesional,Híbrido,4,14,0.9,50,0,0.08,0,Bajo
+11553,Manufactura,Profesional,Híbrido,4,12,0.92,85,0,0.02,0,Bajo
+11320,Logística,Gerencia,Presencial,4,10,1.04,17,0,0.04,0,Bajo
+10984,Ventas,Operativo,Presencial,4,19,1.05,29,0,0.03,0,Bajo
+11562,Tecnología,Coordinación,Remoto,3,8,0.98,35,0,0.14,0,Bajo
+11415,Operaciones,Profesional,Híbrido,4,6,0.91,45,0,0.08,0,Bajo
+10023,Servicio a Cliente,Gerencia,Híbrido,5,11,0.92,104,0,0.05,0,Bajo
+10323,Manufactura,Profesional,Presencial,3,5,0.83,128,1,0.25,0,Bajo
+10782,Servicio a Cliente,Coordinación,Presencial,4,5,1.02,45,0,0.07,0,Bajo
+10152,Logística,Profesional,Presencial,4,1,0.91,14,0,0.15,0,Bajo
+10431,Servicio a Cliente,Profesional,Presencial,4,9,0.94,18,0,0.13,0,Bajo
+10895,Recursos Humanos,Operativo,Híbrido,3,19,1.02,5,0,0.26,0,Bajo
+10893,Manufactura,Profesional,Híbrido,4,10,0.84,21,0,0.26,0,Bajo
+11143,Logística,Profesional,Presencial,3,10,0.88,97,0,0.25,0,Bajo
+10658,Manufactura,Operativo,Remoto,4,16,1.13,18,0,0.1,0,Bajo
+11403,Servicio a Cliente,Profesional,Presencial,3,6,0.95,22,0,0.14,0,Bajo
+11261,Operaciones,Profesional,Presencial,3,11,1.0,29,0,0.21,0,Bajo
+10284,Manufactura,Gerencia,Presencial,4,6,0.97,16,0,0.05,0,Bajo
+11321,Ventas,Operativo,Híbrido,4,12,1.19,20,0,0.03,0,Bajo
+10903,Operaciones,Profesional,Híbrido,4,5,1.04,29,0,0.08,0,Bajo
+11277,Operaciones,Operativo,Remoto,4,9,0.93,100,0,0.02,0,Bajo
+10913,Logística,Dirección,Híbrido,4,12,0.73,30,0,0.16,0,Bajo
+10719,Tecnología,Profesional,Remoto,5,11,1.0,14,0,0.03,0,Bajo
+10434,Logística,Profesional,Presencial,4,10,0.82,23,0,0.16,0,Bajo
+10237,Ventas,Profesional,Presencial,3,9,0.83,55,0,0.28,0,Bajo
+10285,Tecnología,Profesional,Presencial,4,7,0.78,70,0,0.03,0,Bajo

@@ -1,0 +1,20 @@
+variable,descripcion,tipo
+id_colaborador,Identificador único del colaborador,entero
+edad,Edad en años,entero
+genero,Género (F/M/No binario),categórica
+departamento,Área organizacional,categórica
+nivel_puesto,Nivel jerárquico,categórica ordinal
+antiguedad_meses,Meses en la organización,entero
+salario_mensual,Salario mensual bruto (MXN),entero
+salario_vs_mercado,Razón salario/mercado (1.0 = a mercado),decimal
+horas_extra_mes,Horas extra promedio al mes,entero
+dias_capacitacion_anio,Días de capacitación al año,decimal
+distancia_oficina_km,Distancia al centro de trabajo (km),decimal
+modalidad_trabajo,Presencial/Híbrido/Remoto,categórica
+num_proyectos,Proyectos activos asignados,entero
+ausencias_dias_anio,Días de ausencia al año,entero
+promociones_ult_3a,Promociones en los últimos 3 años,entero
+eval_desempeno,Evaluación de desempeño (1-5),ordinal
+eval_clima,Evaluación de clima (1-5),ordinal
+satisfaccion_laboral,Satisfacción laboral (1-5),ordinal
+rotacion,"VARIABLE OBJETIVO: 1=se fue, 0=permanece",binaria

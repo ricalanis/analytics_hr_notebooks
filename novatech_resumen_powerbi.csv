@@ -1,0 +1,9 @@
+﻿departamento,total_colaboradores,rotacion_real,tasa_rotacion_pct,prob_riesgo_promedio,riesgo_alto_count
+Finanzas,109,10,9.2,44.7,22
+Logística,163,19,11.7,44.1,42
+Manufactura,264,26,9.8,45.8,64
+Operaciones,341,31,9.1,44.7,86
+Recursos Humanos,103,12,11.7,46.8,31
+Servicio a Cliente,149,22,14.8,44.0,33
+Tecnología,221,24,10.9,44.9,62
+Ventas,250,26,10.4,46.1,57
